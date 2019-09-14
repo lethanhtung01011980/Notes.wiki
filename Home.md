@@ -1,6 +1,6 @@
 # METHODOLOGY
 
 * Scan
-* Search vulnerability
+* Search vulnerabilities
 * Exploit
 * Escalate privilege
