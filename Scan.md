@@ -12,3 +12,4 @@
 * ftp> ls
 * ftp> cd uploads
 * ftp> put index.html
+* ftp> delete index.html
