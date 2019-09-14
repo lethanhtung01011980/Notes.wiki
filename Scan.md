@@ -8,3 +8,7 @@
 * grep open anon-ftp-sweep.txt | cut -d" " -f2
 * ftp $ip ==> Username: anonymous ==> Password: blank
 * FTP command line: https://tecadmin.net/download-upload-files-using-ftp-command-line/
+* ftp -p $ip   => Passive mode
+* ftp> ls
+* ftp> cd uploads
+* ftp> put index.html
