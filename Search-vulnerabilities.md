@@ -1,6 +1,6 @@
 # Search vulnerabilities
 ## Search all exploits
-* nmap --script exploit -Pn 10.11.1.1-254
+* nmap -v --script exploit -Pn 10.11.1.1-254 -oG exploit-sweep.txt
 
 ## Search LFI for PHP
 * git clone https://github.com/kurobeats/fimap
