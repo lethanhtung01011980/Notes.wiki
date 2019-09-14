@@ -3,7 +3,7 @@
 * nmap --script exploit -Pn 10.11.1.1-254
 
 ## Search LFI for PHP
-https://github.com/kurobeats/fimap
+* git clone https://github.com/kurobeats/fimap
 * `./fimap.py -H -u 'http://10.11.1.71' -d 3 -w /tmp/urllist`
 * `./fimap.py -m -l /tmp/urllist`
 
