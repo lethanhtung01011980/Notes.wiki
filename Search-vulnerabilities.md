@@ -1,4 +1,3 @@
-# Search vulnerabilities
 ## Search all exploits
 * nmap -v --script exploit -Pn 10.11.1.1-254 -oG exploit-sweep.txt
 
