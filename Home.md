@@ -1,4 +1,4 @@
-Welcome to the Notes wiki!
+# METHODOLOGY
 
 * Scan
 * Search vulnerability
