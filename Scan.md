@@ -13,3 +13,6 @@
 * ftp> cd uploads
 * ftp> put index.html
 * ftp> delete index.html
+
+## Scan for SMB
+* nmap -v $ip --script smb-os-discovery.nse
