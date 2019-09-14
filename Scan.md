@@ -7,7 +7,7 @@
 * nmap -v -p 21 --script=ftp-anon.nse 10.11.1.1-254 -oG anon-ftp-sweep.txt
 * grep open anon-ftp-sweep.txt | cut -d" " -f2
 * ftp $ip ==> Username: anonymous ==> Password: blank
-* FTP command line: https://tecadmin.net/download-upload-files-using-ftp-command-line/
+* FTP command line: https://tecadmin.net/download-upload-files-using-ftp-command-line/ and https://www.cs.colostate.edu/helpdocs/ftp.html
 * ftp -p $ip   => Passive mode
 * ftp> ls
 * ftp> cd uploads
