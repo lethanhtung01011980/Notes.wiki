@@ -27,4 +27,10 @@ Search these files for clear-text passwords (or search the whole OS)
 * %WINDIR%\Panther\Unattend\Unattended.xml
 * %WINDIR%\Panther\Unattended.xml
 
+Search for passwords
+* Search for filenames: dir /s *pass* == *cred* == *vnc* == *.config*
+* Search for keywords in files: findstr /si password *.xml *.ini *.txt
+* Search for keywords in registry HKLM : reg query HKLM /f password /t REG_SZ /s
+* Search for keywords in registry HKCU: reg query HKCU /f password /t REG_SZ /s
+
 ### Linux
