@@ -1,3 +1,4 @@
+* Passing OSCP https://scund00r.com/all/oscp/2018/02/25/passing-oscp.html
 * OSCP Fun Guide https://anhtai.me/oscp-fun-guide/
 * Total OSCP Guide https://sushant747.gitbooks.io/total-oscp-guide
 * msfvenom https://www.offensive-security.com/metasploit-unleashed/msfvenom/
