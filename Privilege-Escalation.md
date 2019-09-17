@@ -11,6 +11,8 @@
 * Get interfaces: ipconfig /all
 * Get routes: route print
 * Get ARP: arp -A
-* Get active connection and firewall rules: netstat -ano
+* Get active connection: netstat -ano
+* (For WinXP SP2++) Get firewall rules: netsh firewall show state
+* (For WinXP SP2++) Get firewall config: netsh firewall show config
 
 ### Linux
