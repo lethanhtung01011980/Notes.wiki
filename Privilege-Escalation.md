@@ -8,5 +8,9 @@
 * Get username (Not working?): echo %username%
 * Get all users: net users
 * Get a user: net user [username]
+* Get interfaces: ipconfig /all
+* Get routes: route print
+* Get ARP: arp -A
+* Get active connection and firewall rules: netstat -ano
 
 ### Linux
