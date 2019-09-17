@@ -19,5 +19,6 @@
 * Get started services: net start
 * (For Win7 and 8 with normal user) Get Windows WMIC Command Line: wmic /?
 * (For Win7 and 8 with normal user) Get Hotfix from WMIC:  wmic qfe get Caption,Description,HotFixID,InstalledOn
+* (For Win7 and 8 with normal user) Get current Patches from WMIC: wmic qfe get Caption,Description,HotFixID,InstalledOn | findstr /C:"KB.." /C:"KB.."
 
 ### Linux
