@@ -21,4 +21,10 @@
 * (For Win7 and 8 with normal user) Get Hotfix from WMIC:  wmic qfe get Caption,Description,HotFixID,InstalledOn
 * (For Win7 and 8 with normal user) Get current Patches from WMIC: wmic qfe get Caption,Description,HotFixID,InstalledOn | findstr /C:"KB.." /C:"KB.."
 
+Search these files for clear-text passwords (or search the whole OS)
+* c:\sysprep.inf
+* c:\sysprep\sysprep.xml
+* %WINDIR%\Panther\Unattend\Unattended.xml
+* %WINDIR%\Panther\Unattended.xml
+
 ### Linux
