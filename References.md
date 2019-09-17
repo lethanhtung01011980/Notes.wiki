@@ -4,3 +4,4 @@
 * Metasploit alternatives (REALLY GOOD) https://medium.com/@hakluke/haklukes-guide-to-hacking-without-metasploit-1bbbe3d14f90
 * Windows Privilege Escalation Fundamentals http://www.fuzzysecurity.com/tutorials/16.html
 * Precompiled Windows Kernel exploits https://github.com/SecWiki/windows-kernel-exploits
+* OSCP Privilege Escalation https://www.offensive-security.com/metasploit-unleashed/privilege-escalation/
