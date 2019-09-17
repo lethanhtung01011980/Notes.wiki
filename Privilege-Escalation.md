@@ -17,5 +17,6 @@
 * Get scheduled tasks: schtasks /query /fo LIST /v
 * Get processes linking to sevices: tasklist /SVC
 * Get started services: net start
+* (For Win7 and 8 with normal user) Get Windows WMIC Command Line: wmic /?
 
 ### Linux
