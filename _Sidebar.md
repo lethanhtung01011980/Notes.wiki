@@ -5,4 +5,5 @@
 ## [1. Scan](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 ## [2. Search Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
 ## [3. Get Shell](https://github.com/lethanhtung01011980/Notes/wiki/Get-Shell)
+## [4. Escalate Privilege](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation)
 
