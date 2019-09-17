@@ -1,1 +1,2 @@
-To get admin / root
+# Goal:
+* To get admin / root privilege
