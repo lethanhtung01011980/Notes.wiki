@@ -1,9 +1,13 @@
 # METHODOLOGY
 
 ## 1. Scan
+* Scan ports
+* Target those with high number of open ports.
+
 
 ## 2. Search vulnerabilities
-### 
+* Find LFI and RFI from website
+* Find SQL Injection.
 
 ## 3. Get shell
 ### 3.1 Try to upload code 
@@ -13,7 +17,7 @@
 ### 3.2 Execute uploaded code to create reverse shell.
 * Execute uploaded code by browsing web page.
 * Execute RFI code
-* Execuite LRI code with contaminated web logs.
+* Execute LRI code with contaminated web logs.
 
 ## 4. Escalate privilege
 ### 4.1 Get more information about the OS version, scheduled tasks...
