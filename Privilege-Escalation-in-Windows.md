@@ -1,8 +1,7 @@
 # Goal:
-* To get admin / root privilege
+* To get admin / root privilege in Windows
 
 ## Get more info after getting low-privilege shell
-### Windows
 * Get OS: systeminfo | findstr /B /C:"OS Name" /C:"OS Version"
 * Get hostname: hostname
 * Get username (Not working?): echo %username%
@@ -32,5 +31,3 @@ Search for passwords
 * Search for keywords in files: `findstr /si password *.xml *.ini *.txt`
 * Search for keywords in registry HKLM : `reg query HKLM /f password /t REG_SZ /s`
 * Search for keywords in registry HKCU: `reg query HKCU /f password /t REG_SZ /s`
-
-### Linux
