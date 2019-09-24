@@ -33,7 +33,9 @@ Search for passwords
 * Search for keywords in registry HKCU: `reg query HKCU /f password /t REG_SZ /s`
 
 ## Exploit file with insecure permission
-Check the file permission for EVERYONE (Full permission)
+Check scheduled tasks and running processes and get related executing files. 
+
+Check the file permission executing files. Look for EVERYONE - Full permission
 * `c:\Program Files\Photodex\ProShow Producer>icacls scsiaccess.exe`
 * `scsiaccess.exe NT AUTHORITY\SYSTEM:(I)(F)`
 * `BUILTIN\Administrators:(I)(F)`
@@ -57,3 +59,5 @@ Compile useradd.c to unsecure permission file to run in Windows
 Replace the original scsiaccess.exe with evil scsiaccess.exe
 
 Wail for scsiaccess.exe to be executed.
+
+## 
