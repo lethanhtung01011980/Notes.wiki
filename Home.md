@@ -3,7 +3,8 @@
 ## 1. Scan
 * Scan ports
 * Target those with high number of open ports.
-
+* Target those websites with textboxes.
+* Target those with old OS.
 
 ## 2. Search vulnerabilities
 * Find LFI and RFI from website
