@@ -63,7 +63,13 @@ Wail for scsiaccess.exe to be executed.
 ## Use Kernel exploit
 Check https://www.exploit-db.com. Normally the scripts are in python.
 
-Convert python file to Windows exe
+In Windows, convert python file to Windows exe
 * `python pyinstaller.py --onefile ms11-080.py`
 
+Copy the above exe to victim machine.
+
+Execute the exe as low priviledged user to get SYSTEM shell.
+
+Add new admin user
+* `net user newuser newpass /add`
 
