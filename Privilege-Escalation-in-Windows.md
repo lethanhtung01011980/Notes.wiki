@@ -61,7 +61,8 @@ Replace the original scsiaccess.exe with evil scsiaccess.exe
 Wail for scsiaccess.exe to be executed.
 
 ## Use Kernel exploit
-Check https://www.exploit-db.com. Normally the scripts are in python.
+Check https://www.exploit-db.com. Normally the scripts are in python. 
+* Eg.: Windows 7 Sp1 escalation
 
 OR Scan for vulnerable exploits with nmap
 * `nmap --script exploit -Pn $ip`
