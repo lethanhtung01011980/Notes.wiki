@@ -6,9 +6,17 @@
 ### 
 
 ## 3. Get shell
-### 3.1 Try to upload code via Anonymous FTP or contaminate evil code in web logs ...
-### 3.2 Execute uploaded remote code or code from RFI to create shell via web page...
+### 3.1 Try to upload code 
+* Anonymous FTP
+* Contaminate evil code in web logs ...
+
+### 3.2 Execute uploaded code to create reverse shell.
+* Execute uploaded code by browsing web page.
+* Execute RFI code
+* Execuite LRI code with contaminated web logs.
 
 ## 4. Escalate privilege
 ### 4.1 Get more information about the OS version, scheduled tasks...
-### 4.2 Escalate using kernel exploits or replace files with high-privilege process permission but low-privilege file permission.
+### 4.2 Escalate to get root/admin shell or create root/admin users
+* Use kernel exploits
+* Replace files with high-privilege process permission but low-privilege file permission. And wait to be executed.
