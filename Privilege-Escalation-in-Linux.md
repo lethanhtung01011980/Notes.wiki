@@ -6,6 +6,9 @@
 ## Exploit file with insecure permission
 
 ## Use Kernel exploit
+Scan for vulnerable exploits with nmap
+* `nmap --script exploit -Pn $ip`
+
 Download exploit in C from http://www.exploit-db.com
 * wget -O exploit.c http://www.exploit-db.com/download/18411
 
