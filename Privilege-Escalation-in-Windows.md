@@ -60,4 +60,10 @@ Replace the original scsiaccess.exe with evil scsiaccess.exe
 
 Wail for scsiaccess.exe to be executed.
 
-## 
+## Use Kernel exploit
+Check https://www.exploit-db.com. Normally the scripts are in python.
+
+Convert python file to Windows exe
+* `python pyinstaller.py --onefile ms11-080.py`
+
+
