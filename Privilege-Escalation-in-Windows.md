@@ -31,3 +31,11 @@ Search for passwords
 * Search for keywords in files: `findstr /si password *.xml *.ini *.txt`
 * Search for keywords in registry HKLM : `reg query HKLM /f password /t REG_SZ /s`
 * Search for keywords in registry HKCU: `reg query HKCU /f password /t REG_SZ /s`
+
+## Exploit file with insecure permission
+`c:\Program Files\Photodex\ProShow Producer>icacls scsiaccess.exe`
+`scsiaccess.exe NT AUTHORITY\SYSTEM:(I)(F)`
+`BUILTIN\Administrators:(I)(F)`
+`BUILTIN\Users:(I)(RX)`
+`APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES:(I)(RX)`
+`Everyone:(I)(F)`
