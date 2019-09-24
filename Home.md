@@ -18,5 +18,6 @@
 ## 4. Escalate privilege
 ### 4.1 Get more information about the OS version, scheduled tasks...
 ### 4.2 Escalate to get root/admin shell or create root/admin users
-* Use kernel exploits
+* Use kernel exploits on kernel vulnerabilities.
+* Use software exploits on software vulnerabilities.
 * Replace files with high-privilege process permission but low-privilege file permission. And wait to be executed.
