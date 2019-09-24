@@ -4,7 +4,10 @@
 ## [1. Scan Info](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 ## [2. Search Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
 ## [3. Get Shell](https://github.com/lethanhtung01011980/Notes/wiki/Get-Shell)
-## [4. Escalate Privilege](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation)
+
+## 4. Escalate Privilege
+### [4.1 Escalate in Windows](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-Windows)
+### [4.2 Escalate in Linux](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-Linux)
 
 ## [8. Kali](https://github.com/lethanhtung01011980/Notes/wiki/Kali)
 ## [9. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
