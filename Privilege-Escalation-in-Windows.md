@@ -13,8 +13,8 @@
 * Get active connection: netstat -ano
 * (For WinXP SP2++) Get firewall rules: netsh firewall show state
 * (For WinXP SP2++) Get firewall config: netsh firewall show config
-* Get scheduled tasks: schtasks /query /fo LIST /v
-* Get processes linking to sevices: tasklist /SVC
+*** Get scheduled tasks: schtasks /query /fo LIST /v**
+*** Get processes linking to sevices: tasklist /SVC**
 * Get started services: net start
 * (For Win7 and 8 with normal user) Get Windows WMIC Command Line: wmic /?
 * (For Win7 and 8 with normal user) Get Hotfix from WMIC:  wmic qfe get Caption,Description,HotFixID,InstalledOn
