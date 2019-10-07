@@ -19,3 +19,6 @@
 
 ## Scan for SMB
 * nmap -v $ip --script smb-os-discovery.nse
+
+## Command line in Windows
+* Read a text file: more "C:\Program Files\freeSSHd\FreeSSHDService.ini"
