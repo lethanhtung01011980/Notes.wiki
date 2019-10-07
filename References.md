@@ -7,3 +7,4 @@
 * Precompiled Windows Kernel exploits https://github.com/SecWiki/windows-kernel-exploits
 * OSCP Privilege Escalation https://www.offensive-security.com/metasploit-unleashed/privilege-escalation/
 * 31 days of OSCP Experience https://0xdarkvortex.dev/index.php/2018/04/17/31-days-of-oscp-experience/
+* GOOD! Windows Privilege Escalation https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Windows%20-%20Privilege%20Escalation.md
