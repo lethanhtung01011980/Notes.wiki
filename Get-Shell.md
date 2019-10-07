@@ -1,5 +1,6 @@
 ## Notes
 * Avoid using 4444 as other students may use it also.
+* Set ftp to binary to upload exe file: ftp> binary
 
 ## Create shell listener FIRST
 * For UNSTAGED reversed shell: **nc -nlvp 4444**
