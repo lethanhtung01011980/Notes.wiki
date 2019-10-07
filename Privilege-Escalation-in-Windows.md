@@ -36,6 +36,7 @@ Search for passwords
 Check scheduled tasks and running processes and get related executing files. 
 
 Check the file permission executing files. Look for EVERYONE - Full permission
+* WinXP and lower use cacls instead of icacls!!!
 * `c:\Program Files\Photodex\ProShow Producer>icacls scsiaccess.exe`
 * `scsiaccess.exe NT AUTHORITY\SYSTEM:(I)(F)`
 * `BUILTIN\Administrators:(I)(F)`
