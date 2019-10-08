@@ -32,3 +32,6 @@ Add new user
 Add user to admin
 * Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c
 * Windows 32-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c -lws2_32
+
+## Put the exe files to admin proccesses
+To leverage the admin processes to run these exe files.
