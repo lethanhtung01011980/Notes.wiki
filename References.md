@@ -10,3 +10,4 @@
 * GOOD! Windows Privilege Escalation https://github.com/swisskyrepo/PayloadsAllTheThings/blob/master/Methodology%20and%20Resources/Windows%20-%20Privilege%20Escalation.md
 * Create a exe from python in Linux https://www.andreafortuna.org/2017/12/27/how-to-cross-compile-a-python-script-into-a-windows-executable-on-linux/
 * Script check Win Escalation: https://github.com/GDSSecurity/Windows-Exploit-Suggester
+* Windows Kernel Exploit list: https://pentestlab.blog/2017/04/24/windows-kernel-exploits/
