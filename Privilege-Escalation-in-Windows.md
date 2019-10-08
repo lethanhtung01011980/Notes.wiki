@@ -3,6 +3,7 @@
 
 ## Get more info after getting low-privilege shell
 * Get OS: systeminfo | findstr /B /C:"OS Name" /C:"OS Version"
+* Get OS 32 or 64 bit: set pro <========== Frequently used.
 * Get hostname: hostname
 * Get username (Not working?): echo %username%
 * Get all users: net users
