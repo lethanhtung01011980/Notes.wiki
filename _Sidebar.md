@@ -7,8 +7,8 @@
 
 ## 4. Escalate Privilege
 ### [4.1 Escalate in Windows](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Windows)
-#### [4.1.2 EoP WinXP](https://github.com/lethanhtung01011980/Notes/wiki/EoP-for-WinXP-SP0,-SP1)
-
+#### [4.1.1 EoP WinXP](https://github.com/lethanhtung01011980/Notes/wiki/EoP-for-WinXP-SP0,-SP1)
+#### [accesschk](https://github.com/lethanhtung01011980/Notes/wiki/accesschk)
 
 ### [4.2 Escalate in Linux](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
 
