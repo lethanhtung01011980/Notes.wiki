@@ -10,6 +10,7 @@
 #### [4.1.1 EoP WinXP](https://github.com/lethanhtung01011980/Notes/wiki/EoP-for-WinXP-SP0,-SP1)
 #### [4.1.10 accesschk](https://github.com/lethanhtung01011980/Notes/wiki/accesschk)
 #### [4.1.11 sc-Service Control](https://github.com/lethanhtung01011980/Notes/wiki/sc---Service-control)
+#### [4.1.12 Add admin user](https://github.com/lethanhtung01011980/Notes/wiki/Add-admin-user)
 
 ### [4.2 Escalate in Linux](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
 
