@@ -1,6 +1,9 @@
 # Goal:
 * To get admin / root privilege in Windows
 
+## Refences
+* https://guif.re/windowseop
+
 ## Get more info after getting low-privilege shell
 * Get OS: systeminfo | findstr /B /C:"OS Name" /C:"OS Version"
 * Get OS 32 or 64 bit: set pro <========== Frequently used.
