@@ -5,7 +5,7 @@
 * mkdir C:\test
 
 ## Add newuser with newpass
-* `vim addnewuser.c`
+vim addnewuser.c
 * `#include <stdlib.h> /* system, NULL, EXIT_FAILURE */`
 * `int main ()`
 * `{`
@@ -15,7 +15,7 @@
 * `}`
 
 ## Add newuser to admin group
-* `vim addusertoAdmin.c`
+vim addusertoAdmin.c
 * `#include <stdlib.h> /* system, NULL, EXIT_FAILURE */`
 * `int main ()`
 * `{`
