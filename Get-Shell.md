@@ -1,4 +1,12 @@
-## Notes
+## Netcat
+* Listen on TCP/UDP port
+nc -nlvp 4444
+* Connect to a netcat port
+nc -nv $ip 4444
+* Send a file using netcat
+nc -nv $ip 4444 < /usr/share/windows-binaries/wget.exe
+* Receive a file using netcat
+nc -nlvp 4444 > incoming.exe
 * Avoid using 4444 as other students may use it also.
 * Set ftp to binary to upload exe file: ftp> binary
 
