@@ -14,10 +14,6 @@
 * `return 0;`
 * `}`
 
-Compile to exe
-* Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addnewuser.exe addnewuser.c
-* Windows 32-bit target: root@kali:~# i686-w64-mingw32-gcc -o addnewuser.exe addnewuser.c -lws2_32
-
 ## Add newuser to admin group
 * `vim addusertoAdmin.c`
 * `#include <stdlib.h> /* system, NULL, EXIT_FAILURE */`
@@ -28,6 +24,11 @@ Compile to exe
 * `return 0;`
 * `}`
 
-Compile to exe
+## Compile to exe
+Add new user
+* Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addnewuser.exe addnewuser.c
+* Windows 32-bit target: root@kali:~# i686-w64-mingw32-gcc -o addnewuser.exe addnewuser.c -lws2_32
+
+Add user to admin
 * Windows 64-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c
 * Windows 32-bit target: root@kali:~# i686-w64-mingw32-gcc -o addusertoAdmin.exe addusertoAdmin.c -lws2_32
