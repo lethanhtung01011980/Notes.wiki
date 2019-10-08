@@ -12,3 +12,4 @@
 * Script check Win Escalation: https://github.com/GDSSecurity/Windows-Exploit-Suggester
 * Windows Kernel Exploit list: https://pentestlab.blog/2017/04/24/windows-kernel-exploits/
 * GOOD! PuckieStyle Windows Privilege Escalation: https://www.puckiestyle.nl/windows-privilege-escalation/
+* Accesschk: https://github.com/ankh2054/windows-pentest
