@@ -2,3 +2,7 @@ We restrict the use of Metasploit on some of the exam challenges, and require do
 * Using Metasploit to generate shellcode, or using the msf handler is NOT considered "using Metasploit".
 * You can use any payload you wish on any of the exam machines, including meterpreter.
 * You may only use 'getsystem' or similar privilege escalation commands inside meterpreter on machines which do not explicitly forbid Metasploit usage.
+
+Am I allowed to use Nessus or similar scanners in the Exam ?
+* Nessus, NeXpose, OpenVAS, or any other mass vulnerability scanners may NOT be used in the OSCP exam. This includes commercial exploit packs such as Metasploit Pro, Canvas, and Core Impact. We also prohibit the use of sqlmap, sqlninja, or any other similar tools.
+* Single-target scanners such as DirBuster, Nikto or Metasploit's auxiliary modules are permitted to be used in the exam.
