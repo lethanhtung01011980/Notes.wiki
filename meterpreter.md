@@ -1,5 +1,7 @@
 ## Note
 * Not allow in exam
+* Search vulnerabilites by `nmap -p 139,445 -script=smb-vuln*  victim_ip`
+
 
 ## MS17-010 - CVE-2017-0143
 * msfconsole
