@@ -1,5 +1,7 @@
 # Goals:
 - To use frequent features of Kali
+## Remote Desktop
+* rdesktop -u newuser -p newpass Windows_IP
 
 ## SSH
 * systemctl start ssh
