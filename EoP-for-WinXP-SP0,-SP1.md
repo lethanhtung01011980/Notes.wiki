@@ -24,6 +24,5 @@
 ## Attacker to execute exe to create new admin user
 * Create c files to create new admin user
 * Convert c files to exe files
-* Run the exe files
-** C:\Inetpub\wwwroot\addnewuser.exe
-** C:\Inetpub\wwwroot\addusertoAdmin.exe
+* Run C:\Inetpub\wwwroot\addnewuser.exe
+* Run C:\Inetpub\wwwroot\addusertoAdmin.exe
