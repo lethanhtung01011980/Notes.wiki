@@ -16,6 +16,8 @@
 
 ## [8. Kali](https://github.com/lethanhtung01011980/Notes/wiki/Kali)
 ### [8.1 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
+### [8.10 Tools](https://github.com/lethanhtung01011980/Notes/wiki/Tools)
+
 ## [9. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 ## [10. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
 
