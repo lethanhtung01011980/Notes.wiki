@@ -15,5 +15,6 @@
 ### [4.2 Escalate in Linux](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
 
 ## [8. Kali](https://github.com/lethanhtung01011980/Notes/wiki/Kali)
+### [8.1 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
 ## [9. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 
