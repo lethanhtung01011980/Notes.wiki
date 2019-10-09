@@ -1,9 +1,8 @@
 ## Note
 * Not allow in exam
-* Search vulnerabilites by `nmap -p 139,445 -script=smb-vuln*  victim_ip`
-
 
 ## MS17-010 - CVE-2017-0143
+* Search vulnerabilites by `nmap -p 139,445 -script=smb-vuln*  victim_ip`
 * msfconsole
 * search ms17-010
 * use windows/smb/ms17_010_psexec
