@@ -2,10 +2,22 @@
 Automate nmap scans. Always have some recon running in the background.
 * https://github.com/21y4d/nmapAutomator
 
+Installation:
+* wget https://github.com/21y4d/nmapAutomator/raw/master/nmapAutomator.sh
+* chmod 755 nmapAutomator.sh
+
+Installation for nmap_vulners
+* https://github.com/21y4d/nmapAutomator
+* https://github.com/vulnersCom/nmap-vulners
+* (For Vulns) cd /usr/share/nmap/scripts
+* (For Vulns) wget https://github.com/vulnersCom/nmap-vulners/raw/master/vulners.nse
+
+Sampe commmands
 * ./nmapAutomator.sh
 * ./nmapAutomator.sh victim_ip All
 * ./nmapAutomator.sh victim_ip Basic
 * ./nmapAutomator.sh victim_ip Recon
+* ./nmapAutomator.sh victim_ip Vulns
 
 If you want to use it anywhere on the system, create a shortcut using:
 * ln -s /PATH-TO-FOLDER/nmapAutomator.sh /usr/local/bin/
