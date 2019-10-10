@@ -14,6 +14,7 @@
 * mv index.html index.html.bak
 * mv index.nginx-debian.html index.nginx-debian.html.bak
 * Download and upload WinSCP to Windows client: https://winscp.net/download/WinSCP-5.15.4-Setup.exe
+* Copy nc files: cp nc.exe /var/www/html
 
 ## Search files
 * updatedb
