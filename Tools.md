@@ -10,6 +10,7 @@ Installation for nmap_vulners
 * https://github.com/vulnersCom/nmap-vulners
 * (For Vulns) cd /usr/share/nmap/scripts
 * (For Vulns) wget https://github.com/vulnersCom/nmap-vulners/raw/master/vulners.nse
+* nmap --script-updatedb
 
 Sampe commmands
 * ./nmapAutomator.sh
