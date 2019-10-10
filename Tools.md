@@ -5,6 +5,7 @@ Automate nmap scans. Always have some recon running in the background.
 Installation:
 * wget https://github.com/21y4d/nmapAutomator/raw/master/nmapAutomator.sh
 * chmod 755 nmapAutomator.sh
+* apt-get install gobuster --only-upgrade
 
 Installation for nmap_vulners
 * https://github.com/vulnersCom/nmap-vulners
