@@ -1,6 +1,10 @@
 ## Note
 * Not allow in exam
 
+Enable debug in msfconsole
+* set VERBOSE true
+* set DBGTRACE true
+
 ## MS17-010 - CVE-2017-0143 - For Windows
 * Search vulnerabilites by `nmap -p 139,445 -script=smb-vuln*  victim_ip`
 * msfconsole
