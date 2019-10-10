@@ -1,197 +1,591 @@
-acarsd-info.nse                       http-grep.nse                           nntp-ntlm-info.nse
-address-info.nse                      http-headers.nse                        nping-brute.nse
-afp-brute.nse                         http-huawei-hg5xx-vuln.nse              nrpe-enum.nse
-afp-ls.nse                            http-icloud-findmyiphone.nse            ntp-info.nse
-afp-path-vuln.nse                     http-icloud-sendmsg.nse                 ntp-monlist.nse
-afp-serverinfo.nse                    http-iis-short-name-brute.nse           omp2-brute.nse
-afp-showmount.nse                     http-iis-webdav-vuln.nse                omp2-enum-targets.nse
-ajp-auth.nse                          http-internal-ip-disclosure.nse         omron-info.nse
-ajp-brute.nse                         http-joomla-brute.nse                   openlookup-info.nse
-ajp-headers.nse                       http-jsonp-detection.nse                openvas-otp-brute.nse
-ajp-methods.nse                       http-litespeed-sourcecode-download.nse  openwebnet-discovery.nse
-ajp-request.nse                       http-ls.nse                             oracle-brute.nse
-allseeingeye-info.nse                 http-majordomo2-dir-traversal.nse       oracle-brute-stealth.nse
-amqp-info.nse                         http-malware-host.nse                   oracle-enum-users.nse
-asn-query.nse                         http-mcmp.nse                           oracle-sid-brute.nse
-auth-owners.nse                       http-methods.nse                        oracle-tns-version.nse
-auth-spoof.nse                        http-method-tamper.nse                  ovs-agent-version.nse
-backorifice-brute.nse                 http-mobileversion-checker.nse          p2p-conficker.nse
-backorifice-info.nse                  http-ntlm-info.nse                      path-mtu.nse
-bacnet-info.nse                       http-open-proxy.nse                     pcanywhere-brute.nse
-banner.nse                            http-open-redirect.nse                  pcworx-info.nse
-bitcoin-getaddr.nse                   http-passwd.nse                         pgsql-brute.nse
-bitcoin-info.nse                      http-phpmyadmin-dir-traversal.nse       pjl-ready-message.nse
-bitcoinrpc-info.nse                   http-phpself-xss.nse                    pop3-brute.nse
-bittorrent-discovery.nse              http-php-version.nse                    pop3-capabilities.nse
-bjnp-discover.nse                     http-proxy-brute.nse                    pop3-ntlm-info.nse
-broadcast-ataoe-discover.nse          http-put.nse                            pptp-version.nse
-broadcast-avahi-dos.nse               http-qnap-nas-info.nse                  puppet-naivesigning.nse
-broadcast-bjnp-discover.nse           http-referer-checker.nse                qconn-exec.nse
-broadcast-db2-discover.nse            http-rfi-spider.nse                     qscan.nse
-broadcast-dhcp6-discover.nse          http-robots.txt.nse                     quake1-info.nse
-broadcast-dhcp-discover.nse           http-robtex-reverse-ip.nse              quake3-info.nse
-broadcast-dns-service-discovery.nse   http-robtex-shared-ns.nse               quake3-master-getservers.nse
-broadcast-dropbox-listener.nse        http-security-headers.nse               rdp-enum-encryption.nse
-broadcast-eigrp-discovery.nse         http-server-header.nse                  rdp-vuln-ms12-020.nse
-broadcast-igmp-discovery.nse          http-shellshock.nse                     realvnc-auth-bypass.nse
-broadcast-listener.nse                http-sitemap-generator.nse              redis-brute.nse
-broadcast-ms-sql-discover.nse         http-slowloris-check.nse                redis-info.nse
-broadcast-netbios-master-browser.nse  http-slowloris.nse                      resolveall.nse
-broadcast-networker-discover.nse      http-sql-injection.nse                  reverse-index.nse
-broadcast-novell-locate.nse           http-stored-xss.nse                     rexec-brute.nse
-broadcast-ospf2-discover.nse          http-svn-enum.nse                       rfc868-time.nse
-broadcast-pc-anywhere.nse             http-svn-info.nse                       riak-http-info.nse
-broadcast-pc-duo.nse                  http-title.nse                          rlogin-brute.nse
-broadcast-pim-discovery.nse           http-tplink-dir-traversal.nse           rmi-dumpregistry.nse
-broadcast-ping.nse                    http-trace.nse                          rmi-vuln-classloader.nse
-broadcast-pppoe-discover.nse          http-traceroute.nse                     rpcap-brute.nse
-broadcast-rip-discover.nse            http-trane-info.nse                     rpcap-info.nse
-broadcast-ripng-discover.nse          http-unsafe-output-escaping.nse         rpc-grind.nse
-broadcast-sonicwall-discover.nse      http-useragent-tester.nse               rpcinfo.nse
-broadcast-sybase-asa-discover.nse     http-userdir-enum.nse                   rsa-vuln-roca.nse
-broadcast-tellstick-discover.nse      http-vhosts.nse                         rsync-brute.nse
-broadcast-upnp-info.nse               http-virustotal.nse                     rsync-list-modules.nse
-broadcast-versant-locate.nse          http-vlcstreamer-ls.nse                 rtsp-methods.nse
-broadcast-wake-on-lan.nse             http-vmware-path-vuln.nse               rtsp-url-brute.nse
-broadcast-wpad-discover.nse           http-vuln-cve2006-3392.nse              rusers.nse
-broadcast-wsdd-discover.nse           http-vuln-cve2009-3960.nse              s7-info.nse
-broadcast-xdmcp-discover.nse          http-vuln-cve2010-0738.nse              samba-vuln-cve-2012-1182.nse
-cassandra-brute.nse                   http-vuln-cve2010-2861.nse              script.db
-cassandra-info.nse                    http-vuln-cve2011-3192.nse              servicetags.nse
-cccam-version.nse                     http-vuln-cve2011-3368.nse              shodan-api.nse
-cics-enum.nse                         http-vuln-cve2012-1823.nse              sip-brute.nse
-cics-info.nse                         http-vuln-cve2013-0156.nse              sip-call-spoof.nse
-cics-user-brute.nse                   http-vuln-cve2013-6786.nse              sip-enum-users.nse
-cics-user-enum.nse                    http-vuln-cve2013-7091.nse              sip-methods.nse
-citrix-brute-xml.nse                  http-vuln-cve2014-2126.nse              skypev2-version.nse
-citrix-enum-apps.nse                  http-vuln-cve2014-2127.nse              smb2-capabilities.nse
-citrix-enum-apps-xml.nse              http-vuln-cve2014-2128.nse              smb2-security-mode.nse
-citrix-enum-servers.nse               http-vuln-cve2014-2129.nse              smb2-time.nse
-citrix-enum-servers-xml.nse           http-vuln-cve2014-3704.nse              smb2-vuln-uptime.nse
-clamav-exec.nse                       http-vuln-cve2014-8877.nse              smb-brute.nse
-clock-skew.nse                        http-vuln-cve2015-1427.nse              smb-double-pulsar-backdoor.nse
-coap-resources.nse                    http-vuln-cve2015-1635.nse              smb-enum-domains.nse
-couchdb-databases.nse                 http-vuln-cve2017-1001000.nse           smb-enum-groups.nse
-couchdb-stats.nse                     http-vuln-cve2017-5638.nse              smb-enum-processes.nse
-creds-summary.nse                     http-vuln-cve2017-5689.nse              smb-enum-services.nse
-cups-info.nse                         http-vuln-cve2017-8917.nse              smb-enum-sessions.nse
-cups-queue-info.nse                   http-vuln-misfortune-cookie.nse         smb-enum-shares.nse
-cvs-brute.nse                         http-vuln-wnr1000-creds.nse             smb-enum-users.nse
-cvs-brute-repository.nse              http-waf-detect.nse                     smb-flood.nse
-daap-get-library.nse                  http-waf-fingerprint.nse                smb-ls.nse
-daytime.nse                           http-webdav-scan.nse                    smb-mbenum.nse
-db2-das-info.nse                      http-wordpress-brute.nse                smb-os-discovery.nse
-deluge-rpc-brute.nse                  http-wordpress-enum.nse                 smb-print-text.nse
-dhcp-discover.nse                     http-wordpress-users.nse                smb-protocols.nse
-dict-info.nse                         http-xssed.nse                          smb-psexec.nse
-distcc-cve2004-2687.nse               iax2-brute.nse                          smb-security-mode.nse
-dns-blacklist.nse                     iax2-version.nse                        smb-server-stats.nse
-dns-brute.nse                         icap-info.nse                           smb-system-info.nse
-dns-cache-snoop.nse                   iec-identify.nse                        smb-vuln-conficker.nse
-dns-check-zone.nse                    ike-version.nse                         smb-vuln-cve2009-3103.nse
-dns-client-subnet-scan.nse            imap-brute.nse                          smb-vuln-cve-2017-7494.nse
-dns-fuzz.nse                          imap-capabilities.nse                   smb-vuln-ms06-025.nse
-dns-ip6-arpa-scan.nse                 imap-ntlm-info.nse                      smb-vuln-ms07-029.nse
-dns-nsec3-enum.nse                    impress-remote-discover.nse             smb-vuln-ms08-067.nse
-dns-nsec-enum.nse                     informix-brute.nse                      smb-vuln-ms10-054.nse
-dns-nsid.nse                          informix-query.nse                      smb-vuln-ms10-061.nse
-dns-random-srcport.nse                informix-tables.nse                     smb-vuln-ms17-010.nse
-dns-random-txid.nse                   ip-forwarding.nse                       smb-vuln-regsvc-dos.nse
-dns-recursion.nse                     ip-geolocation-geoplugin.nse            smtp-brute.nse
-dns-service-discovery.nse             ip-geolocation-ipinfodb.nse             smtp-commands.nse
-dns-srv-enum.nse                      ip-geolocation-map-bing.nse             smtp-enum-users.nse
-dns-update.nse                        ip-geolocation-map-google.nse           smtp-ntlm-info.nse
-dns-zeustracker.nse                   ip-geolocation-map-kml.nse              smtp-open-relay.nse
-dns-zone-transfer.nse                 ip-geolocation-maxmind.nse              smtp-strangeport.nse
-docker-version.nse                    ip-https-discover.nse                   smtp-vuln-cve2010-4344.nse
-domcon-brute.nse                      ipidseq.nse                             smtp-vuln-cve2011-1720.nse
-domcon-cmd.nse                        ipmi-brute.nse                          smtp-vuln-cve2011-1764.nse
-domino-enum-users.nse                 ipmi-cipher-zero.nse                    sniffer-detect.nse
-dpap-brute.nse                        ipmi-version.nse                        snmp-brute.nse
-drda-brute.nse                        ipv6-multicast-mld-list.nse             snmp-hh3c-logins.nse
-drda-info.nse                         ipv6-node-info.nse                      snmp-info.nse
-duplicates.nse                        ipv6-ra-flood.nse                       snmp-interfaces.nse
-eap-info.nse                          irc-botnet-channels.nse                 snmp-ios-config.nse
-enip-info.nse                         irc-brute.nse                           snmp-netstat.nse
-epmd-info.nse                         irc-info.nse                            snmp-processes.nse
-eppc-enum-processes.nse               irc-sasl-brute.nse                      snmp-sysdescr.nse
-fcrdns.nse                            irc-unrealircd-backdoor.nse             snmp-win32-services.nse
-finger.nse                            iscsi-brute.nse                         snmp-win32-shares.nse
-fingerprint-strings.nse               iscsi-info.nse                          snmp-win32-software.nse
-firewalk.nse                          isns-info.nse                           snmp-win32-users.nse
-firewall-bypass.nse                   jdwp-exec.nse                           socks-auth-info.nse
-flume-master-info.nse                 jdwp-info.nse                           socks-brute.nse
-fox-info.nse                          jdwp-inject.nse                         socks-open-proxy.nse
-freelancer-info.nse                   jdwp-version.nse                        ssh2-enum-algos.nse
-ftp-anon.nse                          knx-gateway-discover.nse                ssh-auth-methods.nse
-ftp-bounce.nse                        knx-gateway-info.nse                    ssh-brute.nse
-ftp-brute.nse                         krb5-enum-users.nse                     ssh-hostkey.nse
-ftp-libopie.nse                       ldap-brute.nse                          ssh-publickey-acceptance.nse
-ftp-proftpd-backdoor.nse              ldap-novell-getpass.nse                 ssh-run.nse
-ftp-syst.nse                          ldap-rootdse.nse                        sshv1.nse
-ftp-vsftpd-backdoor.nse               ldap-search.nse                         ssl-ccs-injection.nse
-ftp-vuln-cve2010-4221.nse             lexmark-config.nse                      ssl-cert-intaddr.nse
-ganglia-info.nse                      llmnr-resolve.nse                       ssl-cert.nse
-giop-info.nse                         lltd-discovery.nse                      ssl-date.nse
-gkrellm-info.nse                      maxdb-info.nse                          ssl-dh-params.nse
-gopher-ls.nse                         mcafee-epo-agent.nse                    ssl-enum-ciphers.nse
-gpsd-info.nse                         membase-brute.nse                       ssl-heartbleed.nse
-hadoop-datanode-info.nse              membase-http-info.nse                   ssl-known-key.nse
-hadoop-jobtracker-info.nse            memcached-info.nse                      ssl-poodle.nse
-hadoop-namenode-info.nse              metasploit-info.nse                     sslv2-drown.nse
-hadoop-secondary-namenode-info.nse    metasploit-msgrpc-brute.nse             sslv2.nse
-hadoop-tasktracker-info.nse           metasploit-xmlrpc-brute.nse             sstp-discover.nse
-hbase-master-info.nse                 mikrotik-routeros-brute.nse             stun-info.nse
-hbase-region-info.nse                 mmouse-brute.nse                        stun-version.nse
-hddtemp-info.nse                      mmouse-exec.nse                         stuxnet-detect.nse
-hnap-info.nse                         modbus-discover.nse                     supermicro-ipmi-conf.nse
-hostmap-bfk.nse                       mongodb-brute.nse                       svn-brute.nse
-hostmap-crtsh.nse                     mongodb-databases.nse                   targets-asn.nse
-hostmap-ip2hosts.nse                  mongodb-info.nse                        targets-ipv6-map4to6.nse
-hostmap-robtex.nse                    mqtt-subscribe.nse                      targets-ipv6-multicast-echo.nse
-http-adobe-coldfusion-apsa1301.nse    mrinfo.nse                              targets-ipv6-multicast-invalid-dst.nse
-http-affiliate-id.nse                 msrpc-enum.nse                          targets-ipv6-multicast-mld.nse
-http-apache-negotiation.nse           ms-sql-brute.nse                        targets-ipv6-multicast-slaac.nse
-http-apache-server-status.nse         ms-sql-config.nse                       targets-ipv6-wordlist.nse
-http-aspnet-debug.nse                 ms-sql-dac.nse                          targets-sniffer.nse
-http-auth-finder.nse                  ms-sql-dump-hashes.nse                  targets-traceroute.nse
-http-auth.nse                         ms-sql-empty-password.nse               targets-xml.nse
-http-avaya-ipoffice-users.nse         ms-sql-hasdbaccess.nse                  teamspeak2-version.nse
-http-awstatstotals-exec.nse           ms-sql-info.nse                         telnet-brute.nse
-http-axis2-dir-traversal.nse          ms-sql-ntlm-info.nse                    telnet-encryption.nse
-http-backup-finder.nse                ms-sql-query.nse                        telnet-ntlm-info.nse
-http-barracuda-dir-traversal.nse      ms-sql-tables.nse                       tftp-enum.nse
-http-bigip-cookie.nse                 ms-sql-xp-cmdshell.nse                  tls-alpn.nse
-http-brute.nse                        mtrace.nse                              tls-nextprotoneg.nse
-http-cakephp-version.nse              murmur-version.nse                      tls-ticketbleed.nse
-http-chrono.nse                       mysql-audit.nse                         tn3270-screen.nse
-http-cisco-anyconnect.nse             mysql-brute.nse                         tor-consensus-checker.nse
-http-coldfusion-subzero.nse           mysql-databases.nse                     traceroute-geolocation.nse
-http-comments-displayer.nse           mysql-dump-hashes.nse                   tso-brute.nse
-http-config-backup.nse                mysql-empty-password.nse                tso-enum.nse
-http-cookie-flags.nse                 mysql-enum.nse                          unittest.nse
-http-cors.nse                         mysql-info.nse                          unusual-port.nse
-http-cross-domain-policy.nse          mysql-query.nse                         upnp-info.nse
-http-csrf.nse                         mysql-users.nse                         url-snarf.nse
-http-date.nse                         mysql-variables.nse                     ventrilo-info.nse
-http-default-accounts.nse             mysql-vuln-cve2012-2122.nse             versant-info.nse
-http-devframework.nse                 nat-pmp-info.nse                        vmauthd-brute.nse
-http-dlink-backdoor.nse               nat-pmp-mapport.nse                     vmware-version.nse
-http-dombased-xss.nse                 nbd-info.nse                            vnc-brute.nse
-http-domino-enum-passwords.nse        nbstat.nse                              vnc-info.nse
-http-drupal-enum.nse                  ncp-enum-users.nse                      vnc-title.nse
-http-drupal-enum-users.nse            ncp-serverinfo.nse                      voldemort-info.nse
-http-enum.nse                         ndmp-fs-info.nse                        vtam-enum.nse
-http-errors.nse                       ndmp-version.nse                        vulners.nse
-http-exif-spider.nse                  nessus-brute.nse                        vuze-dht-info.nse
-http-favicon.nse                      nessus-xmlrpc-brute.nse                 wdb-version.nse
-http-feed.nse                         netbus-auth-bypass.nse                  weblogic-t3-info.nse
-http-fetch.nse                        netbus-brute.nse                        whois-domain.nse
-http-fileupload-exploiter.nse         netbus-info.nse                         whois-ip.nse
-http-form-brute.nse                   netbus-version.nse                      wsdd-discover.nse
-http-form-fuzzer.nse                  nexpose-brute.nse                       x11-access.nse
-http-frontpage-login.nse              nfs-ls.nse                              xdmcp-discover.nse
-http-generator.nse                    nfs-showmount.nse                       xmlrpc-methods.nse
-http-git.nse                          nfs-statfs.nse                          xmpp-brute.nse
-http-gitweb-projects-enum.nse         nje-node-brute.nse                      xmpp-info.nse
-http-google-malware.nse               nje-pass-brute.nse
+ls -1 /usr/share/nmap/scripts
+1. acarsd-info.nse
+1. address-info.nse
+1. afp-brute.nse
+1. afp-ls.nse
+1. afp-path-vuln.nse
+1. afp-serverinfo.nse
+1. afp-showmount.nse
+1. ajp-auth.nse
+1. ajp-brute.nse
+1. ajp-headers.nse
+1. ajp-methods.nse
+1. ajp-request.nse
+1. allseeingeye-info.nse
+1. amqp-info.nse
+1. asn-query.nse
+1. auth-owners.nse
+1. auth-spoof.nse
+1. backorifice-brute.nse
+1. backorifice-info.nse
+1. bacnet-info.nse
+1. banner.nse
+1. bitcoin-getaddr.nse
+1. bitcoin-info.nse
+1. bitcoinrpc-info.nse
+1. bittorrent-discovery.nse
+1. bjnp-discover.nse
+1. broadcast-ataoe-discover.nse
+1. broadcast-avahi-dos.nse
+1. broadcast-bjnp-discover.nse
+1. broadcast-db2-discover.nse
+1. broadcast-dhcp6-discover.nse
+1. broadcast-dhcp-discover.nse
+1. broadcast-dns-service-discovery.nse
+1. broadcast-dropbox-listener.nse
+1. broadcast-eigrp-discovery.nse
+1. broadcast-igmp-discovery.nse
+1. broadcast-listener.nse
+1. broadcast-ms-sql-discover.nse
+1. broadcast-netbios-master-browser.nse
+1. broadcast-networker-discover.nse
+1. broadcast-novell-locate.nse
+1. broadcast-ospf2-discover.nse
+1. broadcast-pc-anywhere.nse
+1. broadcast-pc-duo.nse
+1. broadcast-pim-discovery.nse
+1. broadcast-ping.nse
+1. broadcast-pppoe-discover.nse
+1. broadcast-rip-discover.nse
+1. broadcast-ripng-discover.nse
+1. broadcast-sonicwall-discover.nse
+1. broadcast-sybase-asa-discover.nse
+1. broadcast-tellstick-discover.nse
+1. broadcast-upnp-info.nse
+1. broadcast-versant-locate.nse
+1. broadcast-wake-on-lan.nse
+1. broadcast-wpad-discover.nse
+1. broadcast-wsdd-discover.nse
+1. broadcast-xdmcp-discover.nse
+1. cassandra-brute.nse
+1. cassandra-info.nse
+1. cccam-version.nse
+1. cics-enum.nse
+1. cics-info.nse
+1. cics-user-brute.nse
+1. cics-user-enum.nse
+1. citrix-brute-xml.nse
+1. citrix-enum-apps.nse
+1. citrix-enum-apps-xml.nse
+1. citrix-enum-servers.nse
+1. citrix-enum-servers-xml.nse
+1. clamav-exec.nse
+1. clock-skew.nse
+1. coap-resources.nse
+1. couchdb-databases.nse
+1. couchdb-stats.nse
+1. creds-summary.nse
+1. cups-info.nse
+1. cups-queue-info.nse
+1. cvs-brute.nse
+1. cvs-brute-repository.nse
+1. daap-get-library.nse
+1. daytime.nse
+1. db2-das-info.nse
+1. deluge-rpc-brute.nse
+1. dhcp-discover.nse
+1. dict-info.nse
+1. distcc-cve2004-2687.nse
+1. dns-blacklist.nse
+1. dns-brute.nse
+1. dns-cache-snoop.nse
+1. dns-check-zone.nse
+1. dns-client-subnet-scan.nse
+1. dns-fuzz.nse
+1. dns-ip6-arpa-scan.nse
+1. dns-nsec3-enum.nse
+1. dns-nsec-enum.nse
+1. dns-nsid.nse
+1. dns-random-srcport.nse
+1. dns-random-txid.nse
+1. dns-recursion.nse
+1. dns-service-discovery.nse
+1. dns-srv-enum.nse
+1. dns-update.nse
+1. dns-zeustracker.nse
+1. dns-zone-transfer.nse
+1. docker-version.nse
+1. domcon-brute.nse
+1. domcon-cmd.nse
+1. domino-enum-users.nse
+1. dpap-brute.nse
+1. drda-brute.nse
+1. drda-info.nse
+1. duplicates.nse
+1. eap-info.nse
+1. enip-info.nse
+1. epmd-info.nse
+1. eppc-enum-processes.nse
+1. fcrdns.nse
+1. finger.nse
+1. fingerprint-strings.nse
+1. firewalk.nse
+1. firewall-bypass.nse
+1. flume-master-info.nse
+1. fox-info.nse
+1. freelancer-info.nse
+1. ftp-anon.nse
+1. ftp-bounce.nse
+1. ftp-brute.nse
+1. ftp-libopie.nse
+1. ftp-proftpd-backdoor.nse
+1. ftp-syst.nse
+1. ftp-vsftpd-backdoor.nse
+1. ftp-vuln-cve2010-4221.nse
+1. ganglia-info.nse
+1. giop-info.nse
+1. gkrellm-info.nse
+1. gopher-ls.nse
+1. gpsd-info.nse
+1. hadoop-datanode-info.nse
+1. hadoop-jobtracker-info.nse
+1. hadoop-namenode-info.nse
+1. hadoop-secondary-namenode-info.nse
+1. hadoop-tasktracker-info.nse
+1. hbase-master-info.nse
+1. hbase-region-info.nse
+1. hddtemp-info.nse
+1. hnap-info.nse
+1. hostmap-bfk.nse
+1. hostmap-crtsh.nse
+1. hostmap-ip2hosts.nse
+1. hostmap-robtex.nse
+1. http-adobe-coldfusion-apsa1301.nse
+1. http-affiliate-id.nse
+1. http-apache-negotiation.nse
+1. http-apache-server-status.nse
+1. http-aspnet-debug.nse
+1. http-auth-finder.nse
+1. http-auth.nse
+1. http-avaya-ipoffice-users.nse
+1. http-awstatstotals-exec.nse
+1. http-axis2-dir-traversal.nse
+1. http-backup-finder.nse
+1. http-barracuda-dir-traversal.nse
+1. http-bigip-cookie.nse
+1. http-brute.nse
+1. http-cakephp-version.nse
+1. http-chrono.nse
+1. http-cisco-anyconnect.nse
+1. http-coldfusion-subzero.nse
+1. http-comments-displayer.nse
+1. http-config-backup.nse
+1. http-cookie-flags.nse
+1. http-cors.nse
+1. http-cross-domain-policy.nse
+1. http-csrf.nse
+1. http-date.nse
+1. http-default-accounts.nse
+1. http-devframework.nse
+1. http-dlink-backdoor.nse
+1. http-dombased-xss.nse
+1. http-domino-enum-passwords.nse
+1. http-drupal-enum.nse
+1. http-drupal-enum-users.nse
+1. http-enum.nse
+1. http-errors.nse
+1. http-exif-spider.nse
+1. http-favicon.nse
+1. http-feed.nse
+1. http-fetch.nse
+1. http-fileupload-exploiter.nse
+1. http-form-brute.nse
+1. http-form-fuzzer.nse
+1. http-frontpage-login.nse
+1. http-generator.nse
+1. http-git.nse
+1. http-gitweb-projects-enum.nse
+1. http-google-malware.nse
+1. http-grep.nse
+1. http-headers.nse
+1. http-huawei-hg5xx-vuln.nse
+1. http-icloud-findmyiphone.nse
+1. http-icloud-sendmsg.nse
+1. http-iis-short-name-brute.nse
+1. http-iis-webdav-vuln.nse
+1. http-internal-ip-disclosure.nse
+1. http-joomla-brute.nse
+1. http-jsonp-detection.nse
+1. http-litespeed-sourcecode-download.nse
+1. http-ls.nse
+1. http-majordomo2-dir-traversal.nse
+1. http-malware-host.nse
+1. http-mcmp.nse
+1. http-methods.nse
+1. http-method-tamper.nse
+1. http-mobileversion-checker.nse
+1. http-ntlm-info.nse
+1. http-open-proxy.nse
+1. http-open-redirect.nse
+1. http-passwd.nse
+1. http-phpmyadmin-dir-traversal.nse
+1. http-phpself-xss.nse
+1. http-php-version.nse
+1. http-proxy-brute.nse
+1. http-put.nse
+1. http-qnap-nas-info.nse
+1. http-referer-checker.nse
+1. http-rfi-spider.nse
+1. http-robots.txt.nse
+1. http-robtex-reverse-ip.nse
+1. http-robtex-shared-ns.nse
+1. http-security-headers.nse
+1. http-server-header.nse
+1. http-shellshock.nse
+1. http-sitemap-generator.nse
+1. http-slowloris-check.nse
+1. http-slowloris.nse
+1. http-sql-injection.nse
+1. http-stored-xss.nse
+1. http-svn-enum.nse
+1. http-svn-info.nse
+1. http-title.nse
+1. http-tplink-dir-traversal.nse
+1. http-trace.nse
+1. http-traceroute.nse
+1. http-trane-info.nse
+1. http-unsafe-output-escaping.nse
+1. http-useragent-tester.nse
+1. http-userdir-enum.nse
+1. http-vhosts.nse
+1. http-virustotal.nse
+1. http-vlcstreamer-ls.nse
+1. http-vmware-path-vuln.nse
+1. http-vuln-cve2006-3392.nse
+1. http-vuln-cve2009-3960.nse
+1. http-vuln-cve2010-0738.nse
+1. http-vuln-cve2010-2861.nse
+1. http-vuln-cve2011-3192.nse
+1. http-vuln-cve2011-3368.nse
+1. http-vuln-cve2012-1823.nse
+1. http-vuln-cve2013-0156.nse
+1. http-vuln-cve2013-6786.nse
+1. http-vuln-cve2013-7091.nse
+1. http-vuln-cve2014-2126.nse
+1. http-vuln-cve2014-2127.nse
+1. http-vuln-cve2014-2128.nse
+1. http-vuln-cve2014-2129.nse
+1. http-vuln-cve2014-3704.nse
+1. http-vuln-cve2014-8877.nse
+1. http-vuln-cve2015-1427.nse
+1. http-vuln-cve2015-1635.nse
+1. http-vuln-cve2017-1001000.nse
+1. http-vuln-cve2017-5638.nse
+1. http-vuln-cve2017-5689.nse
+1. http-vuln-cve2017-8917.nse
+1. http-vuln-misfortune-cookie.nse
+1. http-vuln-wnr1000-creds.nse
+1. http-waf-detect.nse
+1. http-waf-fingerprint.nse
+1. http-webdav-scan.nse
+1. http-wordpress-brute.nse
+1. http-wordpress-enum.nse
+1. http-wordpress-users.nse
+1. http-xssed.nse
+1. iax2-brute.nse
+1. iax2-version.nse
+1. icap-info.nse
+1. iec-identify.nse
+1. ike-version.nse
+1. imap-brute.nse
+1. imap-capabilities.nse
+1. imap-ntlm-info.nse
+1. impress-remote-discover.nse
+1. informix-brute.nse
+1. informix-query.nse
+1. informix-tables.nse
+1. ip-forwarding.nse
+1. ip-geolocation-geoplugin.nse
+1. ip-geolocation-ipinfodb.nse
+1. ip-geolocation-map-bing.nse
+1. ip-geolocation-map-google.nse
+1. ip-geolocation-map-kml.nse
+1. ip-geolocation-maxmind.nse
+1. ip-https-discover.nse
+1. ipidseq.nse
+1. ipmi-brute.nse
+1. ipmi-cipher-zero.nse
+1. ipmi-version.nse
+1. ipv6-multicast-mld-list.nse
+1. ipv6-node-info.nse
+1. ipv6-ra-flood.nse
+1. irc-botnet-channels.nse
+1. irc-brute.nse
+1. irc-info.nse
+1. irc-sasl-brute.nse
+1. irc-unrealircd-backdoor.nse
+1. iscsi-brute.nse
+1. iscsi-info.nse
+1. isns-info.nse
+1. jdwp-exec.nse
+1. jdwp-info.nse
+1. jdwp-inject.nse
+1. jdwp-version.nse
+1. knx-gateway-discover.nse
+1. knx-gateway-info.nse
+1. krb5-enum-users.nse
+1. ldap-brute.nse
+1. ldap-novell-getpass.nse
+1. ldap-rootdse.nse
+1. ldap-search.nse
+1. lexmark-config.nse
+1. llmnr-resolve.nse
+1. lltd-discovery.nse
+1. maxdb-info.nse
+1. mcafee-epo-agent.nse
+1. membase-brute.nse
+1. membase-http-info.nse
+1. memcached-info.nse
+1. metasploit-info.nse
+1. metasploit-msgrpc-brute.nse
+1. metasploit-xmlrpc-brute.nse
+1. mikrotik-routeros-brute.nse
+1. mmouse-brute.nse
+1. mmouse-exec.nse
+1. modbus-discover.nse
+1. mongodb-brute.nse
+1. mongodb-databases.nse
+1. mongodb-info.nse
+1. mqtt-subscribe.nse
+1. mrinfo.nse
+1. msrpc-enum.nse
+1. ms-sql-brute.nse
+1. ms-sql-config.nse
+1. ms-sql-dac.nse
+1. ms-sql-dump-hashes.nse
+1. ms-sql-empty-password.nse
+1. ms-sql-hasdbaccess.nse
+1. ms-sql-info.nse
+1. ms-sql-ntlm-info.nse
+1. ms-sql-query.nse
+1. ms-sql-tables.nse
+1. ms-sql-xp-cmdshell.nse
+1. mtrace.nse
+1. murmur-version.nse
+1. mysql-audit.nse
+1. mysql-brute.nse
+1. mysql-databases.nse
+1. mysql-dump-hashes.nse
+1. mysql-empty-password.nse
+1. mysql-enum.nse
+1. mysql-info.nse
+1. mysql-query.nse
+1. mysql-users.nse
+1. mysql-variables.nse
+1. mysql-vuln-cve2012-2122.nse
+1. nat-pmp-info.nse
+1. nat-pmp-mapport.nse
+1. nbd-info.nse
+1. nbstat.nse
+1. ncp-enum-users.nse
+1. ncp-serverinfo.nse
+1. ndmp-fs-info.nse
+1. ndmp-version.nse
+1. nessus-brute.nse
+1. nessus-xmlrpc-brute.nse
+1. netbus-auth-bypass.nse
+1. netbus-brute.nse
+1. netbus-info.nse
+1. netbus-version.nse
+1. nexpose-brute.nse
+1. nfs-ls.nse
+1. nfs-showmount.nse
+1. nfs-statfs.nse
+1. nje-node-brute.nse
+1. nje-pass-brute.nse
+1. nntp-ntlm-info.nse
+1. nping-brute.nse
+1. nrpe-enum.nse
+1. ntp-info.nse
+1. ntp-monlist.nse
+1. omp2-brute.nse
+1. omp2-enum-targets.nse
+1. omron-info.nse
+1. openlookup-info.nse
+1. openvas-otp-brute.nse
+1. openwebnet-discovery.nse
+1. oracle-brute.nse
+1. oracle-brute-stealth.nse
+1. oracle-enum-users.nse
+1. oracle-sid-brute.nse
+1. oracle-tns-version.nse
+1. ovs-agent-version.nse
+1. p2p-conficker.nse
+1. path-mtu.nse
+1. pcanywhere-brute.nse
+1. pcworx-info.nse
+1. pgsql-brute.nse
+1. pjl-ready-message.nse
+1. pop3-brute.nse
+1. pop3-capabilities.nse
+1. pop3-ntlm-info.nse
+1. pptp-version.nse
+1. puppet-naivesigning.nse
+1. qconn-exec.nse
+1. qscan.nse
+1. quake1-info.nse
+1. quake3-info.nse
+1. quake3-master-getservers.nse
+1. rdp-enum-encryption.nse
+1. rdp-vuln-ms12-020.nse
+1. realvnc-auth-bypass.nse
+1. redis-brute.nse
+1. redis-info.nse
+1. resolveall.nse
+1. reverse-index.nse
+1. rexec-brute.nse
+1. rfc868-time.nse
+1. riak-http-info.nse
+1. rlogin-brute.nse
+1. rmi-dumpregistry.nse
+1. rmi-vuln-classloader.nse
+1. rpcap-brute.nse
+1. rpcap-info.nse
+1. rpc-grind.nse
+1. rpcinfo.nse
+1. rsa-vuln-roca.nse
+1. rsync-brute.nse
+1. rsync-list-modules.nse
+1. rtsp-methods.nse
+1. rtsp-url-brute.nse
+1. rusers.nse
+1. s7-info.nse
+1. samba-vuln-cve-2012-1182.nse
+1. script.db
+1. servicetags.nse
+1. shodan-api.nse
+1. sip-brute.nse
+1. sip-call-spoof.nse
+1. sip-enum-users.nse
+1. sip-methods.nse
+1. skypev2-version.nse
+1. smb2-capabilities.nse
+1. smb2-security-mode.nse
+1. smb2-time.nse
+1. smb2-vuln-uptime.nse
+1. smb-brute.nse
+1. smb-double-pulsar-backdoor.nse
+1. smb-enum-domains.nse
+1. smb-enum-groups.nse
+1. smb-enum-processes.nse
+1. smb-enum-services.nse
+1. smb-enum-sessions.nse
+1. smb-enum-shares.nse
+1. smb-enum-users.nse
+1. smb-flood.nse
+1. smb-ls.nse
+1. smb-mbenum.nse
+1. smb-os-discovery.nse
+1. smb-print-text.nse
+1. smb-protocols.nse
+1. smb-psexec.nse
+1. smb-security-mode.nse
+1. smb-server-stats.nse
+1. smb-system-info.nse
+1. smb-vuln-conficker.nse
+1. smb-vuln-cve2009-3103.nse
+1. smb-vuln-cve-2017-7494.nse
+1. smb-vuln-ms06-025.nse
+1. smb-vuln-ms07-029.nse
+1. smb-vuln-ms08-067.nse
+1. smb-vuln-ms10-054.nse
+1. smb-vuln-ms10-061.nse
+1. smb-vuln-ms17-010.nse
+1. smb-vuln-regsvc-dos.nse
+1. smtp-brute.nse
+1. smtp-commands.nse
+1. smtp-enum-users.nse
+1. smtp-ntlm-info.nse
+1. smtp-open-relay.nse
+1. smtp-strangeport.nse
+1. smtp-vuln-cve2010-4344.nse
+1. smtp-vuln-cve2011-1720.nse
+1. smtp-vuln-cve2011-1764.nse
+1. sniffer-detect.nse
+1. snmp-brute.nse
+1. snmp-hh3c-logins.nse
+1. snmp-info.nse
+1. snmp-interfaces.nse
+1. snmp-ios-config.nse
+1. snmp-netstat.nse
+1. snmp-processes.nse
+1. snmp-sysdescr.nse
+1. snmp-win32-services.nse
+1. snmp-win32-shares.nse
+1. snmp-win32-software.nse
+1. snmp-win32-users.nse
+1. socks-auth-info.nse
+1. socks-brute.nse
+1. socks-open-proxy.nse
+1. ssh2-enum-algos.nse
+1. ssh-auth-methods.nse
+1. ssh-brute.nse
+1. ssh-hostkey.nse
+1. ssh-publickey-acceptance.nse
+1. ssh-run.nse
+1. sshv1.nse
+1. ssl-ccs-injection.nse
+1. ssl-cert-intaddr.nse
+1. ssl-cert.nse
+1. ssl-date.nse
+1. ssl-dh-params.nse
+1. ssl-enum-ciphers.nse
+1. ssl-heartbleed.nse
+1. ssl-known-key.nse
+1. ssl-poodle.nse
+1. sslv2-drown.nse
+1. sslv2.nse
+1. sstp-discover.nse
+1. stun-info.nse
+1. stun-version.nse
+1. stuxnet-detect.nse
+1. supermicro-ipmi-conf.nse
+1. svn-brute.nse
+1. targets-asn.nse
+1. targets-ipv6-map4to6.nse
+1. targets-ipv6-multicast-echo.nse
+1. targets-ipv6-multicast-invalid-dst.nse
+1. targets-ipv6-multicast-mld.nse
+1. targets-ipv6-multicast-slaac.nse
+1. targets-ipv6-wordlist.nse
+1. targets-sniffer.nse
+1. targets-traceroute.nse
+1. targets-xml.nse
+1. teamspeak2-version.nse
+1. telnet-brute.nse
+1. telnet-encryption.nse
+1. telnet-ntlm-info.nse
+1. tftp-enum.nse
+1. tls-alpn.nse
+1. tls-nextprotoneg.nse
+1. tls-ticketbleed.nse
+1. tn3270-screen.nse
+1. tor-consensus-checker.nse
+1. traceroute-geolocation.nse
+1. tso-brute.nse
+1. tso-enum.nse
+1. unittest.nse
+1. unusual-port.nse
+1. upnp-info.nse
+1. url-snarf.nse
+1. ventrilo-info.nse
+1. versant-info.nse
+1. vmauthd-brute.nse
+1. vmware-version.nse
+1. vnc-brute.nse
+1. vnc-info.nse
+1. vnc-title.nse
+1. voldemort-info.nse
+1. vtam-enum.nse
+1. vulners.nse
+1. vuze-dht-info.nse
+1. wdb-version.nse
+1. weblogic-t3-info.nse
+1. whois-domain.nse
+1. whois-ip.nse
+1. wsdd-discover.nse
+1. x11-access.nse
+1. xdmcp-discover.nse
+1. xmlrpc-methods.nse
+1. xmpp-brute.nse
+1. xmpp-info.nse
