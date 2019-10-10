@@ -1,4 +1,5 @@
-ls -1 /usr/share/nmap/scripts
+## ls -1 /usr/share/nmap/scripts
+
 1. acarsd-info.nse
 1. address-info.nse
 1. afp-brute.nse
