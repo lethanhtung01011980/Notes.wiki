@@ -2,8 +2,9 @@
 ## [HOME](https://github.com/lethanhtung01011980/Notes/wiki)
 
 ## [1. Scan Info](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
-## [2. Search Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
-### [2.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
+### [1.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
+
+## [2. Exploit Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Exploit-vulnerabilities)
 
 ## [3. Get Shell](https://github.com/lethanhtung01011980/Notes/wiki/Get-Shell)
 
