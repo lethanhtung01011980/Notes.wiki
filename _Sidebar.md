@@ -3,6 +3,8 @@
 
 ## [1. Scan Info](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 ## [2. Search Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
+### [2.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
+
 ## [3. Get Shell](https://github.com/lethanhtung01011980/Notes/wiki/Get-Shell)
 
 ## 4. Escalate Privilege
