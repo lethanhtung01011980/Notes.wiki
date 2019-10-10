@@ -7,7 +7,6 @@ Installation:
 * chmod 755 nmapAutomator.sh
 
 Installation for nmap_vulners
-* https://github.com/21y4d/nmapAutomator
 * https://github.com/vulnersCom/nmap-vulners
 * (For Vulns) cd /usr/share/nmap/scripts
 * (For Vulns) wget https://github.com/vulnersCom/nmap-vulners/raw/master/vulners.nse
