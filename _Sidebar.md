@@ -24,7 +24,8 @@
 ### 6.2 Linux Exploits
 
 ## [8. Kali](https://github.com/lethanhtung01011980/Notes/wiki/Kali)
-### [8.1 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
+### [8.1 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
+### [8.2 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
 ### [8.10 Tools](https://github.com/lethanhtung01011980/Notes/wiki/Tools)
 
 ## [9. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
