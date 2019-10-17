@@ -20,7 +20,7 @@
 ## 6. Exploits
 ### 6.1 Windows Exploits
 #### [6.1.1 ms17-010 - cve2017-0143](https://github.com/lethanhtung01011980/Notes/wiki/ms17_010-_cve2017_0143)
-#### [6.1.1 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
+#### [6.1.2 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
 
 ## [8. Kali](https://github.com/lethanhtung01011980/Notes/wiki/Kali)
 ### [8.1 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
