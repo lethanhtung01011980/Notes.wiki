@@ -7,7 +7,7 @@
 ## [2. Exploit Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Exploit-vulnerabilities)
 
 ## 3. Get Reverse Shell
-### [3.1 Create reverse shell](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
+### [3.1 Create reverse shell listener](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
 ### [3.2 Create reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload)
 ### [3.3 Create reverse shell connection](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-connection)
 
