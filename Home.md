@@ -15,7 +15,7 @@
 * Use nc.exe as reverse shell listener
 * Use msfvenom to create reverse shell payload
 
-### 3.1 Try to upload code 
+### 3.1 Try to upload reverse shell payload to victim
 * Anonymous FTP
 * SMB vulnerabilities (Eternal Blue...)
 * Contaminate evil code in web logs ...
