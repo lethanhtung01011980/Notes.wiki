@@ -37,6 +37,7 @@
 
 ## 9. Thirdparty scripts
 ### [9.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
+### [9.2 Impacket MS17-010](https://github.com/lethanhtung01011980/Notes/wiki/impacket_ms17_010)
 
 ## [10. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 ## [11. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
