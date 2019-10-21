@@ -1,6 +1,12 @@
 # Goal
 * Search for open ports and public services
 
+## Scan for OS
+* Seldom have good result: nmap -O -Pn victim_ip
+* Check output of SMB vulnerabilities
+* Windows 5.0 = Windows 2000
+* Windows 5.1 = Windows XP
+
 ## Scan for webmin
 * nmap -p 10000 10.11.1.1-254 -oG webmin-sweep.txt
 * grep open webmin-sweep.txt | cut -d" " -f2
