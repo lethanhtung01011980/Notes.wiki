@@ -9,6 +9,7 @@
 ## [3. Get Shell](https://github.com/lethanhtung01011980/Notes/wiki/Get-Shell)
 ### [3.1 Create reverse shell](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
 ### [3.2 Create reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload)
+### [3.3 Create reverse shell connection](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-connection)
 
 ## 4. Escalate Privilege
 ### [4.1 Escalate in Windows](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Windows)
