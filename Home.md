@@ -10,15 +10,21 @@
 * Find LFI and RFI from website
 * Find SQL Injection.
 
-## 3. Get shell
+## 3. Get reverse shell
+### 3.1 Create shell payload and listenner
+* Use nc.exe as reverse shell listener
+* Use msfvenom to create reverse shell payload
+
 ### 3.1 Try to upload code 
 * Anonymous FTP
+* SMB vulnerabilities (Eternal Blue...)
 * Contaminate evil code in web logs ...
 
 ### 3.2 Execute uploaded code to create reverse shell.
 * Execute uploaded code by browsing web page.
 * Execute RFI code
 * Execute LRI code with contaminated web logs.
+* Execute via SMB vulnerabilities 
 
 ## 4. Escalate privilege
 ### 4.1 Get more information about the OS version, scheduled tasks...
