@@ -29,10 +29,11 @@
 
 ## [7. Access taken servers](https://github.com/lethanhtung01011980/Notes/wiki/Access-taken-servers)
 
-## [8. Kali](https://github.com/lethanhtung01011980/Notes/wiki/Kali)
-### [8.1 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
-### [8.2 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
-### [8.3 Search exploit scripts](https://github.com/lethanhtung01011980/Notes/wiki/Search-exploits)
+## 8. Kali
+### [8.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common commands)
+### [8.2 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
+### [8.3 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
+### [8.4 Search exploit scripts](https://github.com/lethanhtung01011980/Notes/wiki/Search-exploits)
 
 ## 9. Thirdparty scripts
 ### [9.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
