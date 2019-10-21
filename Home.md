@@ -11,16 +11,18 @@
 * Find SQL Injection.
 
 ## 3. Get reverse shell
-### 3.1 Create shell payload and listenner
+### 3.1 Create reverse shell listener
 * Use nc.exe as reverse shell listener
+
+### 3.2 Create reverse shell payload 
 * Use msfvenom to create reverse shell payload
 
-### 3.2 Try to upload reverse shell payload to victim
+### 3.3 Upload reverse shell payload to victim
 * Anonymous FTP
 * SMB vulnerabilities (Eternal Blue...)
 * Contaminate evil code in web logs ...
 
-### 3.3 Execute uploaded code to create reverse shell.
+### 3.4 Execute uploaded code to create reverse shell.
 * Execute uploaded code by browsing web page.
 * Execute RFI code
 * Execute LRI code with contaminated web logs.
