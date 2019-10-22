@@ -27,8 +27,8 @@
 #### [6.1.2 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
 ### 6.2 Linux Exploits
 
-## 7. Access taken servers
-### [7.1 RDP & SSH](https://github.com/lethanhtung01011980/Notes/wiki/Access-taken-servers)
+## 7. Access and further attacks
+### [7.1 RDP & SSH](https://github.com/lethanhtung01011980/Notes/wiki/RDP_SSH)
 
 ## 8. Kali
 ### [8.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
