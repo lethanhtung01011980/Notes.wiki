@@ -29,6 +29,7 @@
 
 ## 7. Access and further attacks
 ### [7.1 RDP & SSH](https://github.com/lethanhtung01011980/Notes/wiki/RDP_SSH)
+### [7.2 Disable Firewall](https://github.com/lethanhtung01011980/Notes/wiki/Disable-Firewalls)
 
 ## 8. Kali
 ### [8.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
