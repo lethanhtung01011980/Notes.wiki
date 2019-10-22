@@ -1,3 +1,5 @@
+After added admin users
+
 ## Windows
 * rdesktop -u newuser -p newpass victim_ip <=========== May need to run this to open a dummy RDP if LoginError timeout
 
