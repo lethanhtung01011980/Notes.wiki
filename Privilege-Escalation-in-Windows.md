@@ -5,8 +5,8 @@
 * https://guif.re/windowseop
 
 ## Get more info after getting low-privilege shell
-* Get OS: systeminfo | findstr /B /C:"OS Name" /C:"OS Version"
-* Get OS 32 or 64 bit: set pro <========== Frequently used.
+* Get OS: **systeminfo | findstr /B /C:"OS Name" /C:"OS Version"**
+* Get OS 32 or 64 bit: **set pro** <========== Frequently used.
 * Get hostname: hostname
 * Get username (Not working?): echo %username%
 * Get all users: net users
@@ -15,7 +15,7 @@
 * Get routes: route print
 * Get ARP: arp -A
 * Get active connection: netstat -ano
-* (For WinXP SP2++) Get firewall rules: netsh firewall show state
+* (For WinXP SP2++) Get firewall rules: **netsh firewall show state**
 * (For WinXP SP2++) Get firewall config: netsh firewall show config
 * Get scheduled tasks: schtasks /query /fo LIST /v <================== FREQUENTLY USE
 * Get processes linking to sevices: tasklist /SVC  <================== FREQUENTLY USE
