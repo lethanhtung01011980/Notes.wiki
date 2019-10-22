@@ -7,6 +7,7 @@ Search for a file
 
 Read a file
 * `C:\>type "C:\Documents and Settings\Administrator\Desktop\proof.txt"`
+* `C:\>type "C:\Documents and Settings\Administrator\Desktop\network-secret.txt"`
 
 ## Linux
 * ssh -u root -p
