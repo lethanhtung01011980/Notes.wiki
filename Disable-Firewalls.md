@@ -1,5 +1,8 @@
 ## Windows
 https://www.windows-commandline.com/enable-disable-firewall-command-line/
+Windows 10 / Windows 8/ Windows 7 / Server 2008 /Vista:
+* Turn off for all: netsh advfirewall set  allprofiles state off
+* Turn on for all: netsh advfirewall set  allprofiles state on
 
 Older Windows versions – XP / Server 2003:
 * Turn off firewall is: netsh firewall set opmode mode=DISABLE
