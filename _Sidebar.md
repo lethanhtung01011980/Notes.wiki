@@ -28,7 +28,7 @@
 ### 6.2 Linux Exploits
 
 ## 7. Access and further attacks
-### [7.1 RDP & SSH](https://github.com/lethanhtung01011980/Notes/wiki/RDP_SSH)
+### [7.1 Access servers and get proofs](https://github.com/lethanhtung01011980/Notes/wiki/Access-servers-and-get-proofs)
 ### [7.2 Disable Firewall](https://github.com/lethanhtung01011980/Notes/wiki/Disable-Firewalls)
 
 ## 8. Kali
