@@ -11,4 +11,4 @@ Read a file
 
 ## Linux
 * ssh -u root -p
-* `cat `find / -name proof.txt -print``
+* find / -name proof.txt
