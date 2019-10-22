@@ -15,3 +15,6 @@ Btw, if you use staged payload and multi-handler, don't forget to specify the ne
 Am I allowed to use Nessus or similar scanners in the Exam ?
 * Nessus, NeXpose, OpenVAS, or any other mass vulnerability scanners may NOT be used in the OSCP exam. This includes commercial exploit packs such as Metasploit Pro, Canvas, and Core Impact. We also prohibit the use of sqlmap, sqlninja, or any other similar tools.
 * Single-target scanners such as DirBuster, Nikto or Metasploit's auxiliary modules are permitted to be used in the exam.
+
+Exam experience:
+* https://medium.com/@keplar20/my-experience-of-oscp-proctored-exam-8ce72f7159f9
