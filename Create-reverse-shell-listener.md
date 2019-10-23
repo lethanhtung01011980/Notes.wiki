@@ -1,3 +1,6 @@
+Refs:
+* Staged vs. non-stage handler: https://buffered.io/posts/staged-vs-stageless-handlers/
+
 ## Netcat to establish connection
 * Listen on TCP/UDP port: **nc -nlvp 4444**
 * Connect to a netcat port: **nc -nv $ip 4444**
