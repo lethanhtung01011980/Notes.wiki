@@ -22,6 +22,7 @@ Am I allowed to use Nessus or similar scanners in the Exam ?
 
 ## Exam experience 2
 * https://medium.com/@falconspy/oscp-exam-attempt-1-1893df5a0a00
+* https://medium.com/@falconspy/passing-oscp-exam-attempt-3-efce6b0d6f6c
 
 The OSCP Exam consists of 5 machines. You, the student, are provided with objectives and point values for each machine.
 * 25 point buffer overflow machine
