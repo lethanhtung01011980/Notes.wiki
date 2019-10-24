@@ -22,9 +22,10 @@ Exam experience 1:
 Exam experience 2
 * https://medium.com/@falconspy/oscp-exam-attempt-1-1893df5a0a00
 The OSCP Exam consists of 5 machines. You, the student, are provided with objectives and point values for each machine.
-25 point buffer overflow machine
-25 point behemoth riddled with rabbit holes
-2 x 20 point machines
-10 point machine
+* 25 point buffer overflow machine
+* 25 point behemoth riddled with rabbit holes
+* 2 x 20 point machines
+* 10 point machine
+
 You are provided a 6th machine to perform your debugging for the buffer overflow:
 * https://medium.com/@falconspy/oscp-exam-attempt-1-1893df5a0a00
