@@ -1,4 +1,5 @@
-Exam guide
+## Exam guide
+Ref:
 * https://support.offensive-security.com/oscp-exam-guide/
 
 We restrict the use of Metasploit on some of the exam challenges, and require documentation of your attack. You will be sent exam instructions with details on which challenges permit metasploit use.
@@ -16,10 +17,10 @@ Am I allowed to use Nessus or similar scanners in the Exam ?
 * Nessus, NeXpose, OpenVAS, or any other mass vulnerability scanners may NOT be used in the OSCP exam. This includes commercial exploit packs such as Metasploit Pro, Canvas, and Core Impact. We also prohibit the use of sqlmap, sqlninja, or any other similar tools.
 * Single-target scanners such as DirBuster, Nikto or Metasploit's auxiliary modules are permitted to be used in the exam.
 
-Exam experience 1:
+## Exam experience 1
 * https://medium.com/@keplar20/my-experience-of-oscp-proctored-exam-8ce72f7159f9
 
-Exam experience 2
+## Exam experience 2
 * https://medium.com/@falconspy/oscp-exam-attempt-1-1893df5a0a00
 
 The OSCP Exam consists of 5 machines. You, the student, are provided with objectives and point values for each machine.
