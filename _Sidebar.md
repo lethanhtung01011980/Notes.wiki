@@ -12,20 +12,20 @@
 ### [3.3 Upload reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Upload-reverse-shell-payload)
 ### [3.4 Execute reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Execute-reverse-shell-payload)
 
-## 4. Escalate Privilege
-### [4.1 Escalate in Windows](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Windows)
-#### [4.1.1 EoP WinXP](https://github.com/lethanhtung01011980/Notes/wiki/EoP-for-WinXP-SP0,-SP1)
-#### [4.1.10 accesschk](https://github.com/lethanhtung01011980/Notes/wiki/accesschk)
-#### [4.1.11 sc-Service Control](https://github.com/lethanhtung01011980/Notes/wiki/sc---Service-control)
-#### [4.1.12 Add admin user](https://github.com/lethanhtung01011980/Notes/wiki/Add-admin-user)
+## 4. Exploits
+### 4.1 Windows Exploits
+#### [4.1.1 ms17-010 - cve2017-0143](https://github.com/lethanhtung01011980/Notes/wiki/ms17_010-_cve2017_0143)
+#### [4.1.2 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
+### 4.2 Linux Exploits
 
-### [4.2 Escalate in Linux](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
+## 6. Escalate Privilege
+### [6.1 Escalate in Windows](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Windows)
+#### [6.1.1 EoP WinXP](https://github.com/lethanhtung01011980/Notes/wiki/EoP-for-WinXP-SP0,-SP1)
+#### [6.1.10 accesschk](https://github.com/lethanhtung01011980/Notes/wiki/accesschk)
+#### [6.1.11 sc-Service Control](https://github.com/lethanhtung01011980/Notes/wiki/sc---Service-control)
+#### [6.1.12 Add admin user](https://github.com/lethanhtung01011980/Notes/wiki/Add-admin-user)
 
-## 6. Exploits
-### 6.1 Windows Exploits
-#### [6.1.1 ms17-010 - cve2017-0143](https://github.com/lethanhtung01011980/Notes/wiki/ms17_010-_cve2017_0143)
-#### [6.1.2 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
-### 6.2 Linux Exploits
+### [6.2 Escalate in Linux](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
 
 ## 7. Access and further attacks
 ### [7.1 Access servers and get proofs](https://github.com/lethanhtung01011980/Notes/wiki/Access-servers-and-get-proofs)
