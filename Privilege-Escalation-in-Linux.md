@@ -2,6 +2,8 @@
 * To get admin / root privilege in Linux
 
 ## Get more info after getting low-privilege shell
+## Upload scripts to victim
+* scp script.c victim_user@victim_server:/home/victim_user
 
 ## Exploit file with insecure permission
 
