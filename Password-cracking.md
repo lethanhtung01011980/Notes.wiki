@@ -1,4 +1,5 @@
-Assumption
+##Assumption
+* Don't have root/SYSTEM privilege yet.
 * Already have hash of password via LFI or RFI
 
 ## Cracking password hash
