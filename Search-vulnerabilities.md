@@ -1,5 +1,5 @@
 # Goals
-* Exploit vulnerabilities from open ports and public services
+* Search vulnerabilities from open ports and public services
 
 ## Search all exploits
 * nmap -v --script exploit -Pn 10.11.1.1-254 -oG exploit-sweep.txt
