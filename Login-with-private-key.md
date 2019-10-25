@@ -11,3 +11,6 @@ Then login via private key.
  
 We login with the private key, no password needed:
 * ssh -i id_rsa.key root@victim_ip with password gustateamo
+
+Ref:
+* https://3mrgnc3.ninja/2017/04/d0not5top-ctf-walkthrough-by-digip/
