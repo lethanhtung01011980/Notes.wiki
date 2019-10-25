@@ -14,3 +14,4 @@
 * GOOD! PuckieStyle Windows Privilege Escalation: https://www.puckiestyle.nl/windows-privilege-escalation/
 * Accesschk: https://github.com/ankh2054/windows-pentest
 * GOOD! Windows Privilege Escalation https://guif.re/windowseop
+* Linux EoP: https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
