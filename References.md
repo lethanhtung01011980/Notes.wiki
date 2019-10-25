@@ -15,3 +15,5 @@
 * Accesschk: https://github.com/ankh2054/windows-pentest
 * GOOD! Windows Privilege Escalation https://guif.re/windowseop
 * Linux EoP: https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
+* From LFI to execution 1: https://outpost24.com/blog/from-local-file-inclusion-to-remote-code-execution-part-1
+* From LFI to execution 2: https://outpost24.com/blog/from-local-file-inclusion-to-remote-code-execution-part-2
