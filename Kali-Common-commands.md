@@ -5,6 +5,11 @@
 * systemctl start ssh
 * systemctl enable ssh
 
+Enable root login
+* vim /etc/ssh/sshd_config
+* PermitRootLogin yes
+* systemctl restart ssh
+
 ## Apache
 * systemctl start apache2
 * systemctl enable apache2
