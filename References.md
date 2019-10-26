@@ -17,3 +17,4 @@
 * Linux EoP: https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
 * From LFI to execution 1: https://outpost24.com/blog/from-local-file-inclusion-to-remote-code-execution-part-1
 * From LFI to execution 2: https://outpost24.com/blog/from-local-file-inclusion-to-remote-code-execution-part-2
+* Buffer overflow practice: https://forum.hackthebox.eu/discussion/1730/a-script-kiddie-s-guide-to-passing-oscp-on-your-first-attempt
