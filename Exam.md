@@ -32,3 +32,8 @@ The OSCP Exam consists of 5 machines. You, the student, are provided with object
 
 You are provided a 6th machine to perform your debugging for the buffer overflow:
 * https://medium.com/@falconspy/oscp-exam-attempt-1-1893df5a0a00
+
+What the Exam Machines are like
+* 1x10 pointer: this is easy boot to root machine. There will be a lot of ports open similar to Metasploitable but look for the unique service in a unique port. This took me 10 mins.
+* 2x20 pointer: These will be similar to HTB machines such as October, Popcorn, Shocker, Beep.
+* 2x25 pointer: One is Buffer Overflow and the other is a slightly harder, rabbit holed filled machine. Maybe Giddy, Jeeves.
