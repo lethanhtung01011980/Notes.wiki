@@ -32,3 +32,7 @@ Enable root login
 * gunzip rockyou.txt.gz
 * fcrackzip -u -D -p '/usr/share/wordlists/rockyou.txt' bank-account.zip
 * unzip bank-account.zip
+
+## Install OpenVAS
+* apt install openvas
+* openvas-setup
