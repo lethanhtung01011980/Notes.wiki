@@ -37,7 +37,7 @@
 1. broadcast-eigrp-discovery.nse
 1. broadcast-igmp-discovery.nse
 1. broadcast-listener.nse
-1. broadcast-ms-sql-discover.nse
+**1. broadcast-ms-sql-discover.nse**
 1. broadcast-netbios-master-browser.nse
 1. broadcast-networker-discover.nse
 1. broadcast-novell-locate.nse
