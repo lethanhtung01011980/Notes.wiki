@@ -21,6 +21,9 @@
 
 ### [4.3 Password crack](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
 
+### [4.3 Buffer Overflow](https://github.com/lethanhtung01011980/Notes/wiki/Buffer-Overflow)
+### 4.4 Web attacks
+
 ## 6. Escalate Privilege
 ### 6.1 Escalate in Windows
 #### [6.1.1 Overview](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Windows)
