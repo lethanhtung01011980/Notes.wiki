@@ -19,3 +19,4 @@
 * From LFI to execution 2: https://outpost24.com/blog/from-local-file-inclusion-to-remote-code-execution-part-2
 * Buffer overflow practice: https://forum.hackthebox.eu/discussion/1730/a-script-kiddie-s-guide-to-passing-oscp-on-your-first-attempt
 * Hack the box lab: https://www.hackthebox.eu/individuals
+* Writing Buffer Overflow: (GOOD) https://www.corelan.be/index.php/2009/07/19/exploit-writing-tutorial-part-1-stack-based-overflows/
