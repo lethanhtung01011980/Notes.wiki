@@ -1,7 +1,7 @@
 Exploit and execute attacking command at a specific address
 ## Sample SLMail exploit
 * URL: https://www.exploit-db.com/exploits/638. 
-* 0x783d6ddf is sample return address: `buffer = '\x41' * 4654 + struct.pack('<L', 0x783d6ddf) + '\x90'*32 + sc `
+* 0x783d6ddf is sample return address and sc is sample exploit code: `buffer = '\x41' * 4654 + struct.pack('<L', 0x783d6ddf) + '\x90'*32 + sc `
 
 ## Tools
 * Immunity Debugger (RECOMMENDED): http://www.immunityinc.com/products/debugger/index.html
