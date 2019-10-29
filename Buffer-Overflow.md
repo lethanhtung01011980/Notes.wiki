@@ -11,6 +11,12 @@ Exploit and execute attacking command at a specific address
 * d esp => The content of the stack.
 * d => Next content
 
+!pvefindaddr j -r esp -n -o
+* j = look for “jmp” (could be jmp, call, or push + ret)
+* -r = register to look for
+* -n = no null bytes
+* -o = no OS dll’s (aslr, but also… just OS dll’s -> transportability issue)
+
 ## WinDbg
 * WinDbg: https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/debugger-download-tools
 * Attach WinDbg to process id
