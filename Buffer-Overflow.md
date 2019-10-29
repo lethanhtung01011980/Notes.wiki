@@ -36,5 +36,5 @@ Exploit and execute attacking command at a specific address
 * Use above addresses to be overwritten for EIP.
 
 ## 3. Populate shell code
-* Use mfsnome to generate shellcode
+* Use msfvenom to generate shellcode
 
