@@ -16,6 +16,7 @@ Exploit and execute attacking command at a specific address
 * -r = register to look for
 * -n = no null bytes
 * -o = no OS dll’s (aslr, but also… just OS dll’s -> transportability issue)
+* Look for the Fixup column. If it says “NO”, then it will most likely be reliable
 
 ## WinDbg
 * WinDbg: https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/debugger-download-tools
