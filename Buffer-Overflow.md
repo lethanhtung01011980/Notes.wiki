@@ -37,4 +37,5 @@ Exploit and execute attacking command at a specific address
 
 ## 3. Populate shell code
 * Use msfvenom to generate shellcode
+* Can split code to smaller chunks https://code.google.com/archive/p/w32-seh-omelet-shellcode/
 
