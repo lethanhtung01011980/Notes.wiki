@@ -1,5 +1,6 @@
 Exploit and execute attacking command at a specific address
 * ASCII: From Hex to character https://en.wikipedia.org/wiki/ASCII => 41 ~ A, 42 ~ B
+* 0xcc: Instruction for further debug. 0x90: NOP (No Operation)
 
 ## Sample SLMail exploit
 * URL: https://www.exploit-db.com/exploits/638. 
