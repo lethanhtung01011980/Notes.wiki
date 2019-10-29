@@ -8,9 +8,16 @@ Exploit and execute attacking command at a specific address
 ## Immunity Debugger
 * Immunity Debugger (RECOMMENDED): http://www.immunityinc.com/products/debugger/index.html
 * d esp => The content of the stack.
+* d => Next content
 
 ## WinDbg
 * WinDbg: https://docs.microsoft.com/en-us/windows-hardware/drivers/debugger/debugger-download-tools
+* Attach WinDbg to process id
+* Assemble: a and enter
+* Jump to esp: jmp esp and enter  => Get the address before "jmp esp"
+* Unassemble: u <address before jmp esp> => Check for op code for jmp esp
+* Look at the top of WinDbp for dlls of the program, check their start and end address.
+* Search for op code: s start-address end-address op-code (ff e4)
 
 ## Locate EIP address
 * Create data with 5000 characters in ASCII: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000
