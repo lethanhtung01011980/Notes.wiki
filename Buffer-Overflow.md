@@ -23,15 +23,18 @@ Exploit and execute attacking command at a specific address
 * Check again if address-for-EIP contains jmp esp: u address-for-EIP
 
 
-## Locate EIP address
+## 1. Locate EIP address
 * Create data with 5000 characters in ASCII: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000
 * Lookup the offset in HEX: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000 -q 12345678 (Hex address)
 
 ![image](https://user-images.githubusercontent.com/55306768/67738257-763beb00-fa40-11e9-986d-4561e4b8d4c9.png)
 
-## Overwrite EIP with ESP address
-* Not reliable
+## 2. Overwrite EIP with ESP address
+* ESP address is may be changed. => Not reliable.
 * Can not use address with 00 to overwrite ESP address
 * Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). Must avoid addresses with 00.
 * Use above addresses to be overwritten for EIP.
+
+## 3. Populate shell code
+* Use mfsnome to generate shellcode
 
