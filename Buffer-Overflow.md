@@ -18,7 +18,7 @@ Exploit and execute attacking command at a specific address
 * Unassemble: u <address before jmp esp> => Check for op code for jmp esp
 * Look at the top of WinDbp for dlls of the program, check their start and end address.
 * Search for op code: s start-address end-address op-code (ff e4)
-* Select an address: Avoid address with 0 (null byte) to avoid string termination.
+* Select an address: Avoid address with 00 (null byte) to avoid string termination.
 
 ## Locate EIP address
 * Create data with 5000 characters in ASCII: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000
