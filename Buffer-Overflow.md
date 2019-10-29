@@ -32,7 +32,7 @@ Exploit and execute attacking command at a specific address
 ## 2. Overwrite EIP with ESP address
 * ESP address is may be changed. => Not reliable.
 * Can not use address with 00 to overwrite ESP address
-* Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). Must avoid addresses with 00.
+* Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of dll’s are randomized in Win 7+. Must avoid addresses with 00.
 * Use above addresses to be overwritten for EIP.
 
 ## 3. Populate shell code
