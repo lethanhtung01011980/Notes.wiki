@@ -10,6 +10,7 @@ Exploit and execute attacking command at a specific address
 * Immunity Debugger (RECOMMENDED): http://www.immunityinc.com/products/debugger/index.html
 * d esp => The content of the stack.
 * d => Next content
+* Mona.py addon to detect "jmp esp" https://github.com/corelan/mona and https://www.youtube.com/watch?v=AkUJ35f6yfI
 
 !pvefindaddr j -r esp -n -o
 * j = look for “jmp” (could be jmp, call, or push + ret)
