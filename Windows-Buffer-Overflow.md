@@ -10,7 +10,7 @@ Exploit and execute attacking command at a specific address
 * Immunity Debugger (RECOMMENDED): http://www.immunityinc.com/products/debugger/index.html
 * d esp => The content of the stack.
 * d => Next content
-* Mona.py addon to detect "jmp esp" https://github.com/corelan/mona and https://www.youtube.com/watch?v=AkUJ35f6yfI
+* mona.py addon to detect "jmp esp" https://github.com/corelan/mona and https://www.youtube.com/watch?v=AkUJ35f6yfI
 
 !pvefindaddr j -r esp -n -o
 * j = look for “jmp” (could be jmp, call, or push + ret)
@@ -44,6 +44,10 @@ Exploit and execute attacking command at a specific address
 * Can not use address with 00 to overwrite ESP address
 * Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of Windows DLLs are randomized in Win 7+. Must avoid addresses with 00.
 * Use above addresses to be overwritten for EIP.
+
+OR
+* Use mona.py add on for Immunity Debugger
+* !mona modules to search for jmp esp without DEP / ASLR and bas memory address range without bad characters.
 
 ## 3. Check for bad characters to avoid in shell code
 * 0x00 is NULL and must be avoided
