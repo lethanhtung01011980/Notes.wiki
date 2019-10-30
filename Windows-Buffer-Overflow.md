@@ -91,6 +91,8 @@ Sample msfvenom
 
 ## 5. Sample BO code
 * Use 25 x NOP (x90) to allow paddings to small changes of offsets due to x86/shikata_ga_nai encoder...
+* Can use address with format "\xaa\xbb\xcc\xdd" in payload.
+
 ![image](https://user-images.githubusercontent.com/55306768/67758875-11e54f80-fa71-11e9-80e1-d9d1b5c756d1.png)
 ![image](https://user-images.githubusercontent.com/55306768/67758902-1b6eb780-fa71-11e9-8b94-a753fe76c7d3.png)
 ![image](https://user-images.githubusercontent.com/55306768/67759048-583aae80-fa71-11e9-9ddb-259f35e21116.png)
