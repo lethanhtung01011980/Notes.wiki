@@ -98,4 +98,6 @@ Sample msfvenom
 ![image](https://user-images.githubusercontent.com/55306768/67758902-1b6eb780-fa71-11e9-8b94-a753fe76c7d3.png)
 ![image](https://user-images.githubusercontent.com/55306768/67759048-583aae80-fa71-11e9-9ddb-259f35e21116.png)
 
-
+## 6. Get Reverse shell
+* Reverse shell listener: nc -nlvp 443
+* Hopefully has SYSTEM privilege shell.
