@@ -40,14 +40,19 @@ Exploit and execute attacking command at a specific address
 ![image](https://user-images.githubusercontent.com/55306768/67738257-763beb00-fa40-11e9-986d-4561e4b8d4c9.png)
 
 ## 2. Overwrite EIP with ESP address
+### Method 1: WinDbp
 * ESP address is may be changed. => Not reliable.
 * Can not use address with 00 to overwrite ESP address
 * Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of Windows DLLs are randomized in Win 7+. Must avoid addresses with 00.
 * Use above addresses to be overwritten for EIP.
 
-OR
+### Method 2: Kali's tools
 * Use mona.py add on for Immunity Debugger
-* !mona modules to search for jmp esp without DEP / ASLR (Rebase, safeSEH, ASLR and NXCompat are FALSE) and bas memory address range without bad characters.
+* !mona modules to search for DLLs containing jmp esp. And DLLs must have no DEP / ASLR (Rebase, safeSEH, ASLR and NXCompat are FALSE)
+* /usr/share/metasploit-framework/tools/exploit/nasm_shell.rb to know "jmp esp" is FFE4
+* `!mona find -s "\xff\xe4" - m target_dll.dll` to find memory address of "jmp esp". Select the address without bad characters.
+![image](https://user-images.githubusercontent.com/55306768/67840536-b080b780-fb28-11e9-8215-8e967be03eac.png)
+
 
 ## 3. Check for bad characters to avoid in shell code
 * 0x00 is NULL and must be avoided
