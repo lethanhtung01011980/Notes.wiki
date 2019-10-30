@@ -47,7 +47,7 @@ Exploit and execute attacking command at a specific address
 
 OR
 * Use mona.py add on for Immunity Debugger
-* !mona modules to search for jmp esp without DEP / ASLR and bas memory address range without bad characters.
+* !mona modules to search for jmp esp without DEP / ASLR (Rebase, safeSEH, ASLR and NXCompat are FALSE) and bas memory address range without bad characters.
 
 ## 3. Check for bad characters to avoid in shell code
 * 0x00 is NULL and must be avoided
