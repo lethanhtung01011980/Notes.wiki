@@ -1,5 +1,5 @@
 ## Remote Desktop
-* rdesktop -u newuser -p newpass Windows_IP
+* rdesktop -u newuser -p newpass -g 1280x768 Windows_IP
 
 ## SSH
 * systemctl start ssh
