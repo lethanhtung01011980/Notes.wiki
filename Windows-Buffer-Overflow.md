@@ -5,7 +5,8 @@ Exploit and execute attacking command at a specific address
 ## Sample SLMail exploit
 * URL: https://www.exploit-db.com/exploits/638. 
 * 0x783d6ddf is sample return address and sc is sample exploit code: `buffer = '\x41' * 4654 + struct.pack('<L', 0x783d6ddf) + '\x90'*32 + sc `
-* Reference: https://medium.com/@loopspell/10-easy-steps-to-exploit-basic-stack-based-buffer-overflow-3a0472a8a80e
+* Reference 1: https://medium.com/@loopspell/10-easy-steps-to-exploit-basic-stack-based-buffer-overflow-3a0472a8a80e
+* Reference 2: https://www.whitelist1.com/2016/11/xstack-overflow-1-exploiting-slmail.html
 
 ## Immunity Debugger
 * Immunity Debugger (RECOMMENDED): http://www.immunityinc.com/products/debugger/index.html
