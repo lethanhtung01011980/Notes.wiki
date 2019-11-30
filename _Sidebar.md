@@ -13,19 +13,20 @@
 ### [3.4 Execute reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Execute-reverse-shell-payload)
 
 ## 4. Exploits
-### 4.1 Windows Exploits
-#### [4.1.1 ms17-010 - cve2017-0143](https://github.com/lethanhtung01011980/Notes/wiki/ms17_010-_cve2017_0143)
-#### [4.1.2 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
-### 4.2 Linux Exploits
-#### [4.2.1 Login via private key](https://github.com/lethanhtung01011980/Notes/wiki/Login-with-private-key)
+### [4.1 Search exploit scripts](https://github.com/lethanhtung01011980/Notes/wiki/Search-exploits)
+### 4.2 Windows Exploits
+#### [4.2.1 ms17-010 - cve2017-0143](https://github.com/lethanhtung01011980/Notes/wiki/ms17_010-_cve2017_0143)
+#### [4.2.2 ms09-050 - cve2009-3103](https://github.com/lethanhtung01011980/Notes/wiki/ms09_-050_-cve2009_3103)
+### 4.3 Linux Exploits
+#### [4.3.1 Login via private key](https://github.com/lethanhtung01011980/Notes/wiki/Login-with-private-key)
 
-### [4.3 Password crack](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
+### [4.4 Password crack](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
 
-### 4.4 Buffer Overflow
-#### [4.4.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
-#### [4.4.2 Linux BO](https://github.com/lethanhtung01011980/Notes/wiki/Linux-Buffer-Overflow)
+### 4.5 Buffer Overflow
+#### [4.5.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
+#### [4.5.2 Linux BO](https://github.com/lethanhtung01011980/Notes/wiki/Linux-Buffer-Overflow)
 
-### 4.5 Web attacks
+### 4.6 Web attacks
 
 ## 6. Escalate Privilege
 ### 6.1 Escalate in Windows
@@ -47,7 +48,6 @@
 ### [8.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
 ### [8.2 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
 ### [8.3 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
-### [8.4 Search exploit scripts](https://github.com/lethanhtung01011980/Notes/wiki/Search-exploits)
 
 ## 9. Thirdparty scripts
 ### [9.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
