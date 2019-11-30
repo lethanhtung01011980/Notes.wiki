@@ -1,3 +1,6 @@
+## VPN
+* openvpn --config VPN/OS-XXXX-PWK.ovpn --auth-user-pass <(echo -e "vpnuser\nvpnpass")
+
 ## Remote Desktop
 * rdesktop -u newuser -p newpass -g 1280x720 Windows_IP
 
