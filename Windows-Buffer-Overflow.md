@@ -44,7 +44,7 @@ Exploit and execute attacking command at a specific address
 ## 2. Overwrite EIP with ESP address
 ### Method 1: Immunity Debugger (Recommended)
 * Use mona.py add on for Immunity Debugger
-* !mona modules to search for DLLs containing jmp esp. **Rebase, safeSEH, ASLR and NXCompat are FALSE. OS DLL should be TRUE.**
+* `!mona modules` to search for DLLs containing jmp esp. **Rebase, safeSEH, ASLR and NXCompat are FALSE. OS DLL should be TRUE.**
 * /usr/share/metasploit-framework/tools/exploit/nasm_shell.rb to know "jmp esp" is FFE4
 ![image](https://user-images.githubusercontent.com/55306768/69898661-e23aa780-138e-11ea-8244-6d94132db403.png)
 
