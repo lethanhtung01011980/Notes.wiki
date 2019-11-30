@@ -51,6 +51,12 @@ Exploit and execute attacking command at a specific address
 * `!mona find -s "\xff\xe4" - m target_dll.dll` to find memory address of "jmp esp". Select the address without bad characters.
 ![image](https://user-images.githubusercontent.com/55306768/67840536-b080b780-fb28-11e9-8215-8e967be03eac.png)
 
+* If this application were compiled with DEP support, our JMP ESP address would have
+to be located in the code (.text) segment of the module, as that is the only segment with
+both Read (R) and Executable (E) permissions.
+![image](https://user-images.githubusercontent.com/55306768/69898776-5295f880-1390-11ea-8593-901240674c3a.png)
+
+
 ### Method 2: WinDbp
 * ESP address is may be changed. => Not reliable.
 * Can not use address with 00 to overwrite ESP address
