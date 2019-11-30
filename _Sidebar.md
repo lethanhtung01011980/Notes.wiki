@@ -23,7 +23,7 @@
 
 ### 4.4 Buffer Overflow
 #### [4.4.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
-#### 4.4.2 Linux BO
+#### [4.4.2 Linux BO]((https://github.com/lethanhtung01011980/Notes/wiki/Linux-Buffer-Overflow)
 
 ### 4.5 Web attacks
 
