@@ -113,5 +113,5 @@ Sample msfvenom with Unstaged payload ( so can use nc to listen)
 ![image](https://user-images.githubusercontent.com/55306768/67759048-583aae80-fa71-11e9-9ddb-259f35e21116.png)
 
 ## 6. Get Reverse shell
-* Reverse shell listener: nc -nlvp 443
+* Reverse shell listener: nc -nlvp 4444
 * Hopefully has SYSTEM privilege shell.
