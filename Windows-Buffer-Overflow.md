@@ -8,7 +8,7 @@ Exploit and execute attacking command at a specific address
 * Reference 1: https://medium.com/@loopspell/10-easy-steps-to-exploit-basic-stack-based-buffer-overflow-3a0472a8a80e
 * Reference 2: https://www.whitelist1.com/2016/11/xstack-overflow-1-exploiting-slmail.html
 
-## Immunity Debugger
+## Immunity Debugger (Recommended)
 * Immunity Debugger (RECOMMENDED): http://www.immunityinc.com/products/debugger/index.html
 * d esp => The content of the stack.
 * d => Next content
@@ -42,19 +42,18 @@ Exploit and execute attacking command at a specific address
 ![image](https://user-images.githubusercontent.com/55306768/67738257-763beb00-fa40-11e9-986d-4561e4b8d4c9.png)
 
 ## 2. Overwrite EIP with ESP address
-### Method 1: WinDbp
-* ESP address is may be changed. => Not reliable.
-* Can not use address with 00 to overwrite ESP address
-* Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of Windows DLLs are randomized in Win 7+. Must avoid addresses with 00.
-* Use above addresses to be overwritten for EIP.
-
-### Method 2: Kali's tools
+### Method 1: Immunity Debugger (Recommended)
 * Use mona.py add on for Immunity Debugger
 * !mona modules to search for DLLs containing jmp esp. And DLLs must have no DEP / ASLR (Rebase, safeSEH, ASLR and NXCompat are FALSE)
 * /usr/share/metasploit-framework/tools/exploit/nasm_shell.rb to know "jmp esp" is FFE4
 * `!mona find -s "\xff\xe4" - m target_dll.dll` to find memory address of "jmp esp". Select the address without bad characters.
 ![image](https://user-images.githubusercontent.com/55306768/67840536-b080b780-fb28-11e9-8215-8e967be03eac.png)
 
+### Method 2: WinDbp
+* ESP address is may be changed. => Not reliable.
+* Can not use address with 00 to overwrite ESP address
+* Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of Windows DLLs are randomized in Win 7+. Must avoid addresses with 00.
+* Use above addresses to be overwritten for EIP.
 
 ## 3. Check for bad characters to avoid in shell code
 * 0x00 is NULL and must be avoided
