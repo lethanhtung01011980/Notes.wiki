@@ -32,39 +32,7 @@ Exploit and execute attacking command at a specific address
 * Select an address-for-EIP: Avoid address with 00 (null byte) to avoid string termination.
 * Check again if address-for-EIP contains jmp esp: u address-for-EIP
 
-
-## 1. Locate EIP address
-* Create data with 5000-character UNIQUE string in ASCII: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000
-* Lookup the offset in HEX: /usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l 5000 -q 12345678 (Hex address)
-
-![image](https://user-images.githubusercontent.com/55306768/67830335-d26c4100-fb0c-11e9-8eed-1716982f7307.png)
-
-![image](https://user-images.githubusercontent.com/55306768/67738257-763beb00-fa40-11e9-986d-4561e4b8d4c9.png)
-
-## 2. Overwrite EIP with ESP address
-### Method 1: Immunity Debugger (Recommended)
-* Use mona.py add on for Immunity Debugger
-* `!mona modules` to search for DLLs containing jmp esp. **Rebase, safeSEH, ASLR and NXCompat are FALSE. OS DLL should be TRUE.**
-* /usr/share/metasploit-framework/tools/exploit/nasm_shell.rb to know "jmp esp" is FFE4
-![image](https://user-images.githubusercontent.com/55306768/69898661-e23aa780-138e-11ea-8244-6d94132db403.png)
-
-* `!mona find -s "\xff\xe4" - m target_dll.dll` to find memory address of "jmp esp". Select the address without bad characters.
-![image](https://user-images.githubusercontent.com/55306768/67840536-b080b780-fb28-11e9-8215-8e967be03eac.png)
-
-* If this application were compiled with DEP support, our JMP ESP address would have
-to be located in the code (.text) segment of the module, as that is the only segment with
-both Read (R) and Executable (E) permissions.
-* If no DEP, we are free to use instructions from any address in this module.
-![image](https://user-images.githubusercontent.com/55306768/69898776-5295f880-1390-11ea-8593-901240674c3a.png)
-
-
-### Method 2: WinDbp
-* ESP address is may be changed. => Not reliable.
-* Can not use address with 00 to overwrite ESP address
-* Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of Windows DLLs are randomized in Win 7+. Must avoid addresses with 00.
-* Use above addresses to be overwritten for EIP.
-
-## 3. Check for bad characters to avoid in shell code
+## 1. Check for bad characters to avoid in shell code
 * 0x00 is NULL and must be avoided
 * Put buffer from 0x01 to 0xff to check bad characters
 `badchars = (
@@ -85,8 +53,39 @@ both Read (R) and Executable (E) permissions.
 "\xe1\xe2\xe3\xe4\xe5\xe6\xe7\xe8\xe9\xea\xeb\xec\xed\xee\xef\xf0"
 "\xf1\xf2\xf3\xf4\xf5\xf6\xf7\xf8\xf9\xfa\xfb\xfc\xfd\xfe\xff" )`
 
+## 2. Locate EIP address
+* Create data with 5000-character UNIQUE string in ASCII: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000
+* Lookup the offset in HEX: /usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l 5000 -q 12345678 (Hex address)
+
+![image](https://user-images.githubusercontent.com/55306768/67830335-d26c4100-fb0c-11e9-8eed-1716982f7307.png)
+
+![image](https://user-images.githubusercontent.com/55306768/67738257-763beb00-fa40-11e9-986d-4561e4b8d4c9.png)
+
+## 3. Find JMP ESP
+### Method 1: Immunity Debugger (Recommended)
+* Use mona.py add on for Immunity Debugger
+* `!mona modules` to search for DLLs containing jmp esp. **Rebase, safeSEH, ASLR and NXCompat are FALSE. OS DLL should be TRUE.**
+* /usr/share/metasploit-framework/tools/exploit/nasm_shell.rb to know "jmp esp" is FFE4
+![image](https://user-images.githubusercontent.com/55306768/69898661-e23aa780-138e-11ea-8244-6d94132db403.png)
+
+* `!mona find -s "\xff\xe4" - m target_dll.dll` to find memory address of "jmp esp". Select the address without bad characters.
+![image](https://user-images.githubusercontent.com/55306768/67840536-b080b780-fb28-11e9-8215-8e967be03eac.png)
+
+* If this application were compiled with DEP support, our JMP ESP address would have
+to be located in the code (.text) segment of the module, as that is the only segment with
+both Read (R) and Executable (E) permissions.
+* If no DEP, we are free to use instructions from any address in this module.
+![image](https://user-images.githubusercontent.com/55306768/69898776-5295f880-1390-11ea-8593-901240674c3a.png)
+
+### Method 2: WinDbp
+* ESP address is may be changed. => Not reliable.
+* Can not use address with 00 to overwrite ESP address
+* Use WinDbp to search for an address with "jmp esp" in dlls (which normally use static address). The base addresses of Windows DLLs are randomized in Win 7+. Must avoid addresses with 00.
+* Use above addresses to be overwritten for EIP.
+
 ## 4. Populate shell code
-* Use msfvenom to generate shellcode
+Use msfvenom to generate shellcode
+* See sample msfvenom
 * Can use Encoder: x86/alpha_upper to avoid invalid characters in shell code (bigger size payload, btw)
 
 Sample msfvenom
