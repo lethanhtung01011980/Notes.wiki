@@ -26,5 +26,8 @@
 ## Scan for SMB
 * nmap -v $ip --script smb-os-discovery.nse
 
+## Check SMTP name and version
+* nc victim_ip 25
+
 ## Command line in Windows
 * Read a text file: more "C:\Program Files\freeSSHd\FreeSSHDService.ini"
