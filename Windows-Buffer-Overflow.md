@@ -34,7 +34,7 @@ Exploit and execute attacking command at a specific address
 
 ## 1. Check for bad characters to avoid in shell code
 * 0x00 is NULL and must be avoided
-* Put buffer from 0x01 to 0xff to check bad characters
+* Put buffer from 0x01 to 0xff to check bad characters => 255 characters + 1 \0 character.
 `badchars = (
 "\x01\x02\x03\x04\x05\x06\x07\x08\x09\x0a\x0b\x0c\x0d\x0e\x0f\x10"
 "\x11\x12\x13\x14\x15\x16\x17\x18\x19\x1a\x1b\x1c\x1d\x1e\x1f\x20"
