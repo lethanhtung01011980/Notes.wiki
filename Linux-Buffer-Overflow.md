@@ -1,3 +1,7 @@
+## Goals
+* EIP => JMP ESP => ESP containing payload
+* **In Crossfire: EIP => JMP ESP => EAX + 12 bytes containing payload**
+
 ## Tools
 * Evans debugger: edb --run /usr/games/crossfire/bin/crossfire
 * Click RUN twice to run
