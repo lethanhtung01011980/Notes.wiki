@@ -77,7 +77,7 @@ both Read (R) and Executable (E) permissions.
 * If no DEP, we are free to use instructions from any address in this module.
 ![image](https://user-images.githubusercontent.com/55306768/69898776-5295f880-1390-11ea-8593-901240674c3a.png)
 
-* To put JMP ESP address in the reversed way 0x5f4a358f,
+* To put JMP ESP address in the reversed way 0x5f4a358f. **JMP ESP address is always reversed.**
 ![image](https://user-images.githubusercontent.com/55306768/69898942-70fcf380-1392-11ea-896e-63f950b47803.png)
 
 ### Method 2: WinDbp
