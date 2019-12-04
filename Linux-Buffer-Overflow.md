@@ -28,6 +28,9 @@
 
 Hence need \x83\xc0\x0c\xff\xe0 in payload to jump 12 characters.
 
+* We updated our script to JMP ESP.
+![image](https://user-images.githubusercontent.com/55306768/70130569-5b9a0900-16b3-11ea-8c5c-8a22587dc6dd.png)
+
 ## Tracing if data in ESP is reached.
 * Before running crossfire, put a breakpoint at JMP ESP address
 ![image](https://user-images.githubusercontent.com/55306768/70129312-1543aa80-16b1-11ea-9c66-78881ed259c1.png)
