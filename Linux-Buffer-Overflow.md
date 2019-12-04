@@ -35,8 +35,10 @@ Hence need \x83\xc0\x0c\xff\xe0 in payload to jump 12 characters.
 * EIP is pointing at x08134596 as expected. It is a JMP ESP.
 ![image](https://user-images.githubusercontent.com/55306768/70129531-808d7c80-16b1-11ea-92aa-ec36d29762ad.png)
 
-* Press F8 to execute JMP ESP (at EIP address).  The program will execute first stage shell code to jump to EAX + 12. 0xc is 12 in decimal.
+* Press F8 Step over to execute JMP ESP (at EIP address).  The program will execute first stage shell code to jump to EAX + 12. 0xc is 12 in decimal.
 ![image](https://user-images.githubusercontent.com/55306768/70129998-525c6c80-16b2-11ea-8c22-ee28f54b71bf.png)
 
+* Step over again to see EAX is now AAAAAAAAA…as expected. “Setup sound” is removed.
+![image](https://user-images.githubusercontent.com/55306768/70130148-9d767f80-16b2-11ea-84ad-ce83e0c95552.png)
 
 
