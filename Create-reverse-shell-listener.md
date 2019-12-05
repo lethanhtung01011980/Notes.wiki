@@ -2,7 +2,7 @@ Refs:
 * Staged vs. non-stage handler: https://buffered.io/posts/staged-vs-stageless-handlers/
 
 ## Netcat to establish connection
-* Listen on TCP/UDP port: **nc -nlvp 5678**
+* Listen on TCP/UDP port for reverse shell: **nc -nlvp 5678**
 * Connect to a netcat port: **nc -nv $ip 5678**
 * Send a file using netcat: nc -nv $ip 5678 < /usr/share/windows-binaries/wget.exe
 * Receive a file using netcat: nc -nlvp 5678 > incoming.exe
