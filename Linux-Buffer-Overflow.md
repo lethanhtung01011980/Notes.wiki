@@ -2,6 +2,12 @@
 * EIP => JMP ESP => ESP containing payload
 * **In Crossfire: EIP => JMP ESP => EAX + 12 bytes containing payload**
 
+## Default bad characters
+* 0x00 (Null)
+* 0x0A (New Line '\n')
+* 0x0D (Carriage Return '\r')
+* 0x20 (ASCII Space)
+
 ## Tools
 * Evans debugger: edb --run /usr/games/crossfire/bin/crossfire
 * Click RUN twice to run
