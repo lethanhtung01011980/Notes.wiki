@@ -9,6 +9,14 @@ Refs:
 * Avoid using 4444 as other students may use it also.
 * Set ftp to binary to upload exe file: ftp> binary
 
+root@kali:~# nc -h
+* -c shell commands       as `-e'; use /bin/sh to exec [dangerous!!]
+* -l                      listen mode, for inbound connects
+* -n                      numeric-only IP addresses, no DNS
+* -p port                 local port number
+* -v                      verbose [use twice to be more verbose]
+
+
 ## Create shell listener FIRST
 * For UNSTAGED reversed shell: **nc -nlvp 5678**
 * For STAGED reversed shell: (Ref: this https://blog.rapid7.com/2009/12/28/exploiting-microsoft-iis-with-metasploit)
