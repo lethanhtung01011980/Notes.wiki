@@ -3,7 +3,8 @@
 * Ref: https://www.offensive-security.com/metasploit-unleashed/msfvenom/
 * msfvenom -a x86 --platform Windows ...
 * **List payload: msfvenom -l payloads**
-* -i 10: 10 iteration: 
+* -i 10: 10 iterations
+* -s maximum_bytes.
 
 Refs:
 * https://medium.com/@PenTest_duck/offensive-msfvenom-from-generating-shellcode-to-creating-trojans-4be10179bb86
