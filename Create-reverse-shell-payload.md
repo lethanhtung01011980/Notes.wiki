@@ -5,6 +5,7 @@
 * **List payload: msfvenom -l payloads**
 * -i 10: 10 iterations
 * -s maximum_bytes.
+* -v shell_code_variable
 
 Refs:
 * https://medium.com/@PenTest_duck/offensive-msfvenom-from-generating-shellcode-to-creating-trojans-4be10179bb86
