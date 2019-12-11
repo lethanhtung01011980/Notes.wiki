@@ -4,7 +4,9 @@
 ## [1. Scan Info](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 ### [1.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
 
-## [2. Scan Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
+## 2. Pre-attack
+### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
+### [2.2 File transfer](https://github.com/lethanhtung01011980/Notes/wiki/File_transfer)
 
 ## 3. Get Reverse Shell
 ### [3.1 Create reverse shell listener](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
