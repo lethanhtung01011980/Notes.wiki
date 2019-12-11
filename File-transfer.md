@@ -8,6 +8,7 @@
 ## 3. Windows victims
 ### 3.1 Use TFTP to transfer files 
 * Pre-installed: Up to WinXP, 2003 
+* UDP port 69.
 * Need to install: Win7 and 2008 and above
 
 In attacker, to install TFTP server in Kali
