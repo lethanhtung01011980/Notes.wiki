@@ -1,12 +1,12 @@
-## Goals
+## 1. Goals
 * To use legitimate administrative tools
 * To upload reverse shell code to victim 
 
-## Linux victims
+## 2. Linux victims
 * To use pre-installed netcat, curl or wget
 
-## Windows victims
-### Uploading Files With TFTP
+## 3. Windows victims
+### 3.1 Use TFTP to transfer files 
 * Pre-installed: Up to WinXP, 2003 
 * Need to install: Win7 and 2008 and above
 
@@ -14,3 +14,11 @@ To install TFTP server in Kali
 * mkdir /tftp
 * atftpd --daemon --port 69 /tftp
 * cp /usr/share/windows-binaries/nc.exe /tftp/
+
+### 3.2 Use FTP to transfer files 
+
+### 3.3 Use VBScript to transfer files
+
+### 3.4 Use PowerShell to transfer files
+
+### 3.5 Use debug.exe to transfer files
