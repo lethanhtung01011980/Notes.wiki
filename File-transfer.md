@@ -1,2 +1,3 @@
 ## Goals
-* To upload reverse shell code to victim
+* To use legitimate administrative tools
+* To upload reverse shell code to victim 
