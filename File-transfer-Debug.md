@@ -17,3 +17,7 @@ To make nc.exe smaller
 * head nc.txt
 ![image](https://user-images.githubusercontent.com/55306768/70700623-a2b07b80-1cfd-11ea-9aae-9e15d2bf84b0.png)
 
+## Copy and paste to non-interactive remote shell
+* To copy content of the above file in a non-interactive remote shell 
+* To execute and download a file
+
