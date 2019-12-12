@@ -35,7 +35,7 @@ In Attacker PC, create "setup-ftp"
 * pure-pw mkdb
 * cd /etc/pure-ftpd/auth/
 * ln -s ../conf/PureDB 60pdb
-* mkdir -p /ftphome
+* **mkdir -p /ftphome**
 * chown -R ftpuser:ftpgroup /ftphome/
 * /etc/init.d/pure-ftpd restart
 
