@@ -10,6 +10,7 @@ To make nc.exe smaller
 * upx -9 nc.exe
 
 ## Convert transmitted file to TEXT file
+* debug.exe is used by exe2bat
 * locate exe2bat
 * /usr/share/windows-binaries/exe2bat.exe
 * wine /usr/share/windows-binaries/exe2bat.exe nc.exe nc.txt
