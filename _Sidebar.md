@@ -7,6 +7,11 @@
 ## 2. Pre-attack
 ### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Search-vulnerabilities)
 ### [2.2 File transfer](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer)
+#### [2.2.1 TFTP](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-TFTP)
+#### [2.2.2 FTP](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-FTP)
+#### [2.2.3 VBScript](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-VBScript)
+#### [2.2.4 PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-PowerShell)
+#### [2.2.5 Debug.exe](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-Debug)
 
 ## 3. Get Reverse Shell
 ### [3.1 Create reverse shell listener](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
