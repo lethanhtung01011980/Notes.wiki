@@ -16,6 +16,9 @@ root@kali:~# nc -h
 * -p port                 local port number
 * -v                      verbose [use twice to be more verbose]
 
+### Create reverse shell using nc.exe
+
+### Create direct shell using nc.exe
 
 ## Create shell listener FIRST
 * For UNSTAGED reversed shell: **nc -nlvp 5678**
