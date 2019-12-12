@@ -6,7 +6,7 @@
 In Attacker PC, to install ftp server
 * apt-get update && apt-get install pure-ftpd
 
-In Attacker PC, create "setup-ftp"
+In Attacker PC, create setupftp.sh
 * #!/bin/bash
 * groupadd ftpgroup
 * useradd -g ftpgroup -d /dev/null -s /etc ftpuser
@@ -18,7 +18,7 @@ In Attacker PC, create "setup-ftp"
 * chown -R ftpuser:ftpgroup /ftphome/
 * /etc/init.d/pure-ftpd restart
 
-In attacker PC, run "setup-ftp"
+In attacker PC, run setupftp.sh
 * chmod 755 setupftp.sh
 * /setupftp.sh
 
