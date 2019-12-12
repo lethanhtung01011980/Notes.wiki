@@ -12,7 +12,7 @@ To make nc.exe smaller
 ## Convert transmitted file to TEXT file
 * locate exe2bat
 * /usr/share/windows-binaries/exe2bat.exe
-* wine exe2bat.exe nc.exe nc.txt
+* wine /usr/share/windows-binaries/exe2bat.exe nc.exe nc.txt
 * head nc.txt
 ![image](https://user-images.githubusercontent.com/55306768/70700623-a2b07b80-1cfd-11ea-9aae-9e15d2bf84b0.png)
 
