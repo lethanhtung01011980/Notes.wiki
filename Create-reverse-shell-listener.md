@@ -10,11 +10,12 @@ Refs:
 * Set ftp to binary to upload exe file: ftp> binary
 
 root@kali:~# nc -h
-* -c shell commands       as `-e'; use /bin/sh to exec [dangerous!!]
+* -c shell commands       as `-e'; use /bin/sh to exec [dangerous!!]  
 * -l                      listen mode, for inbound connects
 * -n                      numeric-only IP addresses, no DNS
 * -p port                 local port number
 * -v                      verbose [use twice to be more verbose]
+* **-e /bin/bash for Linux victim and -e cmd.exe for Windows victim**
 
 ### Create reverse shell using nc.exe
 
