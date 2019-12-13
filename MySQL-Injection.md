@@ -2,7 +2,8 @@
 * To attack on non-validated user inputs
 
 ## Authentication Bypass
-![image](https://user-images.githubusercontent.com/55306768/70786552-807f3200-1dbf-11ea-8abb-61685193a752.png)
+Attack on non-validated password
+![image](https://user-images.githubusercontent.com/55306768/70786768-f2f01200-1dbf-11ea-989e-6c14c4de5e0b.png)
 
 
 ## Enumerating the database
