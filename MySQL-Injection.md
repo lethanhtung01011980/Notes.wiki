@@ -1,21 +1,22 @@
 ## Goals
+* Mainly for PHP and MySQL
 * To attack on non-validated user inputs
 * To know the database
 * To execute remote code
-
-Basic check for SQL injection
-* Key in ' or " in text input to see if any error.
-* Key in ' or " in GET parameters to see if any error.
 
 ## 1. Authentication Bypass
 Attack on non-validated username and password
 * Key in username as `wronguser' or 1=1 LIMIT 1;#`
 ![image](https://user-images.githubusercontent.com/55306768/70786768-f2f01200-1dbf-11ea-989e-6c14c4de5e0b.png)
 
-
 ## 2. Enumerating the database
+Basic check for SQL injection
+* Key in ' or " in text input to see if any debug error.
+* Key in ' or " in GET parameters to see if any debug error.
 
 ## 3. Column Number Enumeration
+Check if 7th column exists
+* http://victim_ip/comment.php?id=738 order by 7
 
 ## 4. Understanding the layout of the output
 
