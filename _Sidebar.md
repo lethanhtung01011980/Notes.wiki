@@ -37,9 +37,10 @@
 ### 4.6 Web attacks
 #### [4.6.1 Tools](https://github.com/lethanhtung01011980/Notes/wiki/Web_tools)
 #### [4.6.2 XSS](https://github.com/lethanhtung01011980/Notes/wiki/Web_XSS)
-#### [4.6.3 LFI and RFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_LFI_RFI)
-#### [4.6.4 MySQL Injection](https://github.com/lethanhtung01011980/Notes/wiki/MySQL_Injection)
-#### [4.6.5 Automated SQL Injection Tools](https://github.com/lethanhtung01011980/Notes/wiki/Automated_Sql_Injection_Tools)
+#### [4.6.3 LFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_LFI)
+#### [4.6.4 LFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_RFI)
+#### [4.6.5 MySQL Injection](https://github.com/lethanhtung01011980/Notes/wiki/MySQL_Injection)
+#### [4.6.6 Automated SQL Injection Tools](https://github.com/lethanhtung01011980/Notes/wiki/Automated_Sql_Injection_Tools)
 
 ## 6. Escalate Privilege
 ### 6.1 Escalate in Windows
