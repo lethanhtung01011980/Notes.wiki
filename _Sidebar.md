@@ -38,7 +38,7 @@
 #### [4.6.1 Tools](https://github.com/lethanhtung01011980/Notes/wiki/Web_tools)
 #### [4.6.2 XSS](https://github.com/lethanhtung01011980/Notes/wiki/Web_XSS)
 #### [4.6.3 LFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_LFI)
-#### [4.6.4 LFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_RFI)
+#### [4.6.4 RFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_RFI)
 #### [4.6.5 MySQL Injection](https://github.com/lethanhtung01011980/Notes/wiki/MySQL_Injection)
 #### [4.6.6 Automated SQL Injection Tools](https://github.com/lethanhtung01011980/Notes/wiki/Automated_Sql_Injection_Tools)
 
