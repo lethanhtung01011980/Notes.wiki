@@ -1,18 +1,20 @@
 ## Goals
 * To attack on non-validated user inputs
+* To know the database
+* To execute remote code
 
-## Authentication Bypass
+## 1. Authentication Bypass
 Attack on non-validated username and password
 * `wronguser' or 1=1 LIMIT 1;#`
 ![image](https://user-images.githubusercontent.com/55306768/70786768-f2f01200-1dbf-11ea-989e-6c14c4de5e0b.png)
 
 
-## Enumerating the database
+## 2. Enumerating the database
 
-## Column Number Enumeration
+## 3. Column Number Enumeration
 
-## Understanding the layout of the output
+## 4. Understanding the layout of the output
 
-## Extracting the data form the database
+## 5. Extracting the data form the database
 
-## Use SQL Injection for code execution
+## 6. Use SQL Injection for code execution
