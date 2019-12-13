@@ -5,6 +5,7 @@
 
 Basic check for SQL injection
 * Key in ' or " in text input to see if any error.
+* Key in ' or " in GET parameters to see if any error.
 
 ## 1. Authentication Bypass
 Attack on non-validated username and password
