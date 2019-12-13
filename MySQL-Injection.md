@@ -1,3 +1,6 @@
+## Goals
+* To attack on non-validated user inputs
+
 ## Authentication Bypass
 
 ## Enumerating the database
