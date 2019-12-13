@@ -3,6 +3,9 @@
 * To know the database
 * To execute remote code
 
+Basic check for SQL injection
+* Key in ' or " in text input to see if any error.
+
 ## 1. Authentication Bypass
 Attack on non-validated username and password
 * Key in username as `wronguser' or 1=1 LIMIT 1;#`
