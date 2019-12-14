@@ -13,6 +13,7 @@ Attack on non-validated username and password
 Basic check for SQL injection
 * Key in ' or " in text input to see if any debug error.
 * Key in ' or " in GET parameters to see if any debug error.
+* Key in  **and 1 = 1** and **and 1 = 2** behind the suspected parameter to see the output difference.
 
 ## 3. Column Number Enumeration
 Check if 7th column exists
