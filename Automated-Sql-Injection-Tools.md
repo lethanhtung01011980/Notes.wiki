@@ -8,3 +8,5 @@ Scan target with depth 1
 * Output directory: /root/.sqlmap/output/
 * --batch uses default answer without asking.
 * --threads=THREADS
+
+![image](https://user-images.githubusercontent.com/55306768/70881230-75feab80-1ffe-11ea-8889-fbadfc95471b.png)
