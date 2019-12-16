@@ -3,6 +3,9 @@
 * Prohibited in exam.
 
 ## SQLMAP
+Ref:
+* https://www.scanforsecurity.com/scanning-techniques/sqlmap-advanced-guide.html
+
 Scan target
 * Scan GET URLs: sqlmap -u http://victim-ip --crawl=3 --batch --threads=5
 * Scan forms: sqlmap -u http://victim-ip --crawl=3 --batch --forms --threads=5
