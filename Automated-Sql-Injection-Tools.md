@@ -10,6 +10,8 @@ Scan target
 * Scan GET URLs: sqlmap -u http://victim-ip --crawl=3 --batch --threads=5
 * Scan GET URLs and forms: sqlmap -u http://victim-ip --crawl=3 --batch --forms --threads=5
 * SQL injection points: /root/.sqlmap/output/result*
+![image](https://user-images.githubusercontent.com/55306768/70891855-aa806080-201a-11ea-811a-66836df7ff9f.png)
+* Dump result is at /root/.sqlmap/output/victim-ip/dump
 * --batch uses default answer without asking.
 * --threads=THREADS
 
