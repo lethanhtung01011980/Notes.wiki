@@ -5,7 +5,7 @@
 ## SQLMAP
 Scan target with depth 1
 * sqlmap -u http://victim-ip --crawl=1 ----batch
-* Output directory: /root/.sqlmap/output/
+* SQL injection points: /root/.sqlmap/output/victim-ip/log
 * --batch uses default answer without asking.
 * --threads=THREADS
 
