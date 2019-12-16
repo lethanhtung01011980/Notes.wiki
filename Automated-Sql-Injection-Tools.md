@@ -9,7 +9,7 @@ Ref:
 Scan target
 * Scan GET URLs: sqlmap -u http://victim-ip --crawl=3 --batch --threads=5
 * Scan GET URLs and forms: sqlmap -u http://victim-ip --crawl=3 --batch --forms --threads=5
-* SQL injection points: /root/.sqlmap/output/victim-ip/log
+* SQL injection points: /root/.sqlmap/output/result*
 * --batch uses default answer without asking.
 * --threads=THREADS
 
