@@ -41,7 +41,7 @@
 #### [4.6.4 RFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_RFI)
 #### [4.6.5 MySQL Injection](https://github.com/lethanhtung01011980/Notes/wiki/MySQL-Injection)
 #### [4.6.6 Web application proxies](https://github.com/lethanhtung01011980/Notes/wiki/Webapp-proxies)
-#### [4.6.7 Automated SQL Injection Tools](https://github.com/lethanhtung01011980/Notes/wiki/Automated_Sql_Injection_Tools)
+#### [4.6.7 Automated SQL Injection Tools](https://github.com/lethanhtung01011980/Notes/wiki/Automated-Sql-Injection-Tools)
 
 ## 6. Escalate Privilege
 ### 6.1 Escalate in Windows
