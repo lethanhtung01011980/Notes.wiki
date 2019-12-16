@@ -3,8 +3,8 @@
 * Prohibited in exam.
 
 ## SQLMAP
-Scan target with depth 1
-* sqlmap -u http://victim-ip --crawl=1 ----batch
+Scan target
+* sqlmap -u http://10.11.21.27 --crawl=3 --batch --forms --threads=5 -a
 * SQL injection points: /root/.sqlmap/output/victim-ip/log
 * --batch uses default answer without asking.
 * --threads=THREADS
