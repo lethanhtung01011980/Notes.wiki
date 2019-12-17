@@ -7,6 +7,9 @@ Ref:
 * https://www.scanforsecurity.com/scanning-techniques/sqlmap-advanced-guide.html
 
 ### Scan target
+Notes:
+* For long URLs, put '' : sqlmap -u 'http://victim-ip'
+
 * Scan GET URLs: sqlmap -u http://victim-ip --crawl=3 --batch --threads=5
 * Scan GET URLs and forms: sqlmap -u http://victim-ip --crawl=3 --batch --forms --threads=5
 * SQL injection points: /root/.sqlmap/output/result*
