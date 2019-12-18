@@ -14,3 +14,6 @@ Special charater placeholders
 In-memory attack to get password hash
 * Pwdump
 * fgdump: Pwdump + Kill local antivirus
+
+Use "type" to view the file
+* type 127.0.0.1.pwdump
