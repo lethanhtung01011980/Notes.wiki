@@ -30,3 +30,7 @@ To obtain clear text password and hashes from DLL files or memory
 * /usr/share/wce/wce-universial.exe
 * To dump cleartext passwords: `wce-universial.exe -w`
 
+## Password profiling
+To get common words from website
+* Min words 6:  `cewl xyz.com -m 6 -w output.txt`
+
