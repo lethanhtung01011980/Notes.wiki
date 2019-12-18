@@ -3,7 +3,7 @@
 * To get passwords and password hashes
 
 
-## Generate password files
+## 1. Generate random password files to bruce force
 Sample password files
 * /usr/share/wordlists/
 
@@ -15,7 +15,12 @@ Special charater placeholders
 * `crunch 8 8 -t ,@@^^%%%`: [Capital Letter] [2 x lower case letters] [2 x special chars] [3 x numeric]
 ![image](https://user-images.githubusercontent.com/55306768/71057583-c0636200-218f-11ea-810e-48b1d40ee6f7.png)
 
-## Get Windows password hash - FgDump
+## 2. Generate "guessed" password file
+To get common words from website
+* Min words 6:  `cewl xyz.com -m 6 -w output.txt`
+
+## 3. Attempt to get clear text or break hashes 
+### 3.1 Get Windows password hash - FgDump
 In-memory attack to get password hash
 * Pwdump: `/usr/share/windows-binaries/fgdump/PwDump.exe`
 * fgdump: Pwdump + Kill local antivirus. `/usr/share/windows-binaries/fgdump/fgdump.exe`
@@ -23,14 +28,12 @@ In-memory attack to get password hash
 Use "type" to view the file
 * type 127.0.0.1.pwdump
 
-## Get Windows Cleartext password - WCE
+### 3.2 Get Windows Cleartext password - WCE
 To obtain clear text password and hashes from DLL files or memory
 * /usr/share/wce/wce32.exe
 * /usr/share/wce/wce64.exe
 * /usr/share/wce/wce-universial.exe
 * To dump cleartext passwords: `wce-universial.exe -w`
 
-## Password profiling
-To get common words from website
-* Min words 6:  `cewl xyz.com -m 6 -w output.txt`
+
 
