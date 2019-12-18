@@ -15,9 +15,11 @@ In-memory attack to get password hash
 * Pwdump: `/usr/share/windows-binaries/fgdump/PwDump.exe`
 * fgdump: Pwdump + Kill local antivirus. `/usr/share/windows-binaries/fgdump/fgdump.exe`
 
-## Get Windows Cleartext password - WCE
-To obtain clear text password and hashes from DLL files or memory
-
-
 Use "type" to view the file
 * type 127.0.0.1.pwdump
+
+## Get Windows Cleartext password - WCE
+To obtain clear text password and hashes from DLL files or memory
+* /usr/share/wce/wce32.exe
+* /usr/share/wce/wce64.exe
+
