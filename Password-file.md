@@ -27,4 +27,6 @@ Use "type" to view the file
 To obtain clear text password and hashes from DLL files or memory
 * /usr/share/wce/wce32.exe
 * /usr/share/wce/wce64.exe
+* /usr/share/wce/wce-universial.exe
+* To dump cleartext passwords: `wce-universial.exe -w`
 
