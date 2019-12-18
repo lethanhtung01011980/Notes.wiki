@@ -18,9 +18,12 @@ Special charater placeholders
 Password profile: To get common words from website
 * Min words 6:  `cewl xyz.com -m 6 -w pwd-profile.txt`
 
+Password mutation: To mix guessed words from password profile with random words
+* Change the config file of "john": `vim /etc/john/john.conf`
+![image](https://user-images.githubusercontent.com/55306768/71074299-996b5700-21b4-11ea-83e5-612181eebb25.png)
+* Generate mixed passwords: john --wordlist=pwd-profile.txt --rules --stdout > mutated.txt
 
-
-## 3. Attempt to get clear text or break hashes 
+## 3. Attempt to get clear text or hashes 
 Already got shell or remote code execution.
 
 ### 3.1 Get Windows password hash - FgDump
