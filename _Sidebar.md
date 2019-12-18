@@ -29,10 +29,9 @@
 #### [4.3.1 Login via private key](https://github.com/lethanhtung01011980/Notes/wiki/Login-with-private-key)
 
 ### 4.4 Password crack
-#### [4.4.1 Quick start](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
-#### [4.4.2 Password file](https://github.com/lethanhtung01011980/Notes/wiki/Password-file)
-#### [4.4.3 Brute force networked services](https://github.com/lethanhtung01011980/Notes/wiki/Brute-force-networked-services)
-#### [4.4.4 Password hash attack](https://github.com/lethanhtung01011980/Notes/wiki/Password-hash-attack)
+#### [4.4.1 Password file](https://github.com/lethanhtung01011980/Notes/wiki/Password-file)
+#### [4.4.2 Brute force networked services](https://github.com/lethanhtung01011980/Notes/wiki/Brute-force-networked-services)
+#### [4.4.3 Password hash attack](https://github.com/lethanhtung01011980/Notes/wiki/Password-hash-attack)
 
 ### 4.5 Buffer Overflow
 #### [4.5.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
