@@ -1,3 +1,8 @@
+## Goals
+* Already had shell
+* To get passwords and password hashes
+
+
 ## Generate password files
 Sample password files
 * /usr/share/wordlists/
