@@ -26,9 +26,10 @@ Have the content of /etc/passwd and /etc/shadow in password.txt and shadow.txt
 
 ## Passing the hash in Windows
 NTLM/LM password hashes are not salted and remain static between sessions and copmuters
-* We copy the local administrator NTLM hash 
-* Use this discovered hash instead of a password with a patched version of pth-winexe to gain a shell on a different machine
+* We copy the local administrator NTLM hash of hacked machine
+* Use this discovered hash with a patched pth-winexe to gain a shell on a different machine
 * which has the same local administrator / password combination.
+* /usr/bin/pth-winexe
 
 
 
