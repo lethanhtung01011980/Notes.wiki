@@ -5,6 +5,9 @@
 * In Kali, `hash-identifier`
 * Then key in hash
 
-## Crack the hash dump
+## Windows - Crack the hash dump
 * pwdump from Windows: `john 127.0.0.1.pwdump`
+* Use with wordlist: `john --wordlist=/usr/share/wordlists/rockyou.txt 127.0.0.1.pwdump`
+* Use with wordlist + mutation: `john --rules --wordlist=/usr/share/wordlists/rockyou.txt
+127.0.0.1.pwdump`
 
