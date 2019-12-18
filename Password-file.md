@@ -2,12 +2,11 @@
 * Already had shell
 * To get passwords and password hashes
 
-
 ## 1. Generate random password files to bruce force
-Sample password files
-* /usr/share/wordlists/
+No shell or remote code execution yet.
 
 Generate password file
+* Sample password files: /usr/share/wordlists/
 * crunch min-chars max-chars allow-charset -o output.txt. `crunch 6 6 0123456789ABCDEF -o crunch1.txt`
 * Pre-defined character-set: `crunch 4 4 -f /usr/share/crunch/charset.lst mixalpha -o crunch1.txt`
 
@@ -16,10 +15,14 @@ Special charater placeholders
 ![image](https://user-images.githubusercontent.com/55306768/71057583-c0636200-218f-11ea-810e-48b1d40ee6f7.png)
 
 ## 2. Generate "guessed" password file
-To get common words from website
-* Min words 6:  `cewl xyz.com -m 6 -w output.txt`
+Password profile: To get common words from website
+* Min words 6:  `cewl xyz.com -m 6 -w pwd-profile.txt`
+
+
 
 ## 3. Attempt to get clear text or break hashes 
+Already got shell or remote code execution.
+
 ### 3.1 Get Windows password hash - FgDump
 In-memory attack to get password hash
 * Pwdump: `/usr/share/windows-binaries/fgdump/PwDump.exe`
