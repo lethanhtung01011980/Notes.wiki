@@ -28,7 +28,11 @@
 ### 4.3 Linux Exploits
 #### [4.3.1 Login via private key](https://github.com/lethanhtung01011980/Notes/wiki/Login-with-private-key)
 
-### [4.4 Password crack](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
+### 4.4 Password crack
+#### [4.4.1 Quick start](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
+#### [4.4.2 Preparation](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking-Preparation)
+#### [4.4.3 Online password attack](https://github.com/lethanhtung01011980/Notes/wiki/Online-password=attack)
+#### [4.4.4 Password hash attack](https://github.com/lethanhtung01011980/Notes/wiki/Password-hash-attack)
 
 ### 4.5 Buffer Overflow
 #### [4.5.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
