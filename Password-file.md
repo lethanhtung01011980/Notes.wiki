@@ -1,3 +1,4 @@
+## Generate password files
 Sample password files
 * /usr/share/wordlists/
 
@@ -9,3 +10,7 @@ Special charater placeholders
 * `crunch 8 8 -t ,@@^^%%%`: [Capital Letter] [2 x lower case letters] [2 x special chars] [3 x numeric]
 ![image](https://user-images.githubusercontent.com/55306768/71057583-c0636200-218f-11ea-810e-48b1d40ee6f7.png)
 
+## Get password hash
+In-memory attack to get password hash
+* Pwdump
+* fgdump: Pwdump + Kill local antivirus
