@@ -10,10 +10,14 @@ Special charater placeholders
 * `crunch 8 8 -t ,@@^^%%%`: [Capital Letter] [2 x lower case letters] [2 x special chars] [3 x numeric]
 ![image](https://user-images.githubusercontent.com/55306768/71057583-c0636200-218f-11ea-810e-48b1d40ee6f7.png)
 
-## Get Windows password hash
+## Get Windows password hash - FgDump
 In-memory attack to get password hash
 * Pwdump: `/usr/share/windows-binaries/fgdump/PwDump.exe`
 * fgdump: Pwdump + Kill local antivirus. `/usr/share/windows-binaries/fgdump/fgdump.exe`
+
+## Get Windows Cleartext password - WCE
+To obtain clear text password and hashes from DLL files or memory
+
 
 Use "type" to view the file
 * type 127.0.0.1.pwdump
