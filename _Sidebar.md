@@ -30,7 +30,7 @@
 
 ### 4.4 Password crack
 #### [4.4.1 Quick start](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking)
-#### [4.4.2 Preparation](https://github.com/lethanhtung01011980/Notes/wiki/Password-cracking-Preparation)
+#### [4.4.2 Password file](https://github.com/lethanhtung01011980/Notes/wiki/Password-file)
 #### [4.4.3 Online password attack](https://github.com/lethanhtung01011980/Notes/wiki/Online-password=attack)
 #### [4.4.4 Password hash attack](https://github.com/lethanhtung01011980/Notes/wiki/Password-hash-attack)
 
