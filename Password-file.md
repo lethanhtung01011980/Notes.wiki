@@ -12,8 +12,8 @@ Special charater placeholders
 
 ## Get Windows password hash
 In-memory attack to get password hash
-* Pwdump
-* fgdump: Pwdump + Kill local antivirus
+* Pwdump: `/usr/share/windows-binaries/fgdump/PwDump.exe`
+* fgdump: Pwdump + Kill local antivirus. `/usr/share/windows-binaries/fgdump/fgdump.exe`
 
 Use "type" to view the file
 * type 127.0.0.1.pwdump
