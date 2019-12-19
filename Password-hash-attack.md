@@ -1,21 +1,21 @@
 ## Goals
 * To crack obtained password hash
 
-## Identify hash type
+## 1. Identify hash type
 * In Kali, `hash-identifier`
 * Then key in hash
 
-## Windows - Crack the hash dump
+## 2. Crack the hash dump
+Don't have root/SYSTEM privilege yet. Already have hash of password via LFI or RFI.
+
+### 2.1 Crack Windows hash dump
 Need to get hash dump from pwdump and fgdump
 * pwdump from Windows: `john 127.0.0.1.pwdump`
 * Use with wordlist: `john --wordlist=/usr/share/wordlists/rockyou.txt 127.0.0.1.pwdump`
 * Use with wordlist + mutation: `john --rules --wordlist=/usr/share/wordlists/rockyou.txt
 127.0.0.1.pwdump`
 
-## Linux - crack hash in shadow.
-Don't have root/SYSTEM privilege yet. Already have hash of password via LFI or RFI
-
-## Cracking password hash
+### 2.2 Crack Linux shadow hash
 Have the content of /etc/passwd and /etc/shadow in password.txt and shadow.txt
 * Should be MD5 ($1 in /etc/shadow)
 * unshadow 141-password.txt 141-shadow.txt > 141-unshadow.txt
@@ -24,7 +24,7 @@ Have the content of /etc/passwd and /etc/shadow in password.txt and shadow.txt
 
 * 25 nodes: john --rules --fork=25 --wordlist=/usr/share/wordlists/rockyou.txt 141-unshadow.txt
 
-## Passing the hash in Windows
+## 3. Passing the hash in Windows
 NTLM/LM password hashes are not salted and remain static between sessions and copmuters
 * We copy the local administrator NTLM hash of hacked machine
 * Use this discovered hash with a patched pth-winexe to gain a shell on a different machine
@@ -40,6 +40,8 @@ pth in Kali
 * **pth-winexe**: executes interactively a command on remote computers
 * pth-wmic: executes WMI queries on remote computers
 * pth-wmis: executes a command using WMI on remote computers
+
+### 3.1 Remote command in Windows
 
 
 
