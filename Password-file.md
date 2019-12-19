@@ -35,7 +35,7 @@ Use "type" to view the file
 * type 127.0.0.1.pwdump
 
 ### 3.2 Get Windows Cleartext password - WCE
-To obtain clear text password and hashes from DLL files or memory
+**Not working in WinXP**. To obtain clear text password and hashes from DLL files or memory
 * /usr/share/wce/wce32.exe
 * /usr/share/wce/wce64.exe
 * /usr/share/wce/wce-universial.exe
