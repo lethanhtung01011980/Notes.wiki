@@ -31,5 +31,16 @@ NTLM/LM password hashes are not salted and remain static between sessions and co
 * which has the same local administrator / password combination.
 * /usr/bin/pth-winexe
 
+pth in Kali
+* Ref: https://www.hacklikeapornstar.com/all-pth-techniques/
+* /usr/bin/pth*
+* pth-net: executes net commands (net user, net share) on remote hosts
+* pth-rpcclient: opens an interactive session to execute RPC commands
+* pth-smbclient: browses available shares on remote computers
+* **pth-winexe**: executes interactively a command on remote computers
+* pth-wmic: executes WMI queries on remote computers
+* pth-wmis: executes a command using WMI on remote computers
+
+
 
 
