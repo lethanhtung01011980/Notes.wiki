@@ -1,6 +1,9 @@
 # Goals
 * Scan vulnerabilities from open ports and public services
 
+## Scan using nmapAutomator
+* https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator
+
 ## Scan all exploits
 * nmap -v --script exploit -Pn 10.11.1.1-254 -oG exploit-sweep.txt
 * nmap -Pn -n -sV --script vuln victim_ip ===> Read the OS version, too.
