@@ -63,15 +63,22 @@
 ### [7.2 Disable Firewall](https://github.com/lethanhtung01011980/Notes/wiki/Disable-Firewalls)
 ### [7.3 Enable RDP & SSH](https://github.com/lethanhtung01011980/Notes/wiki/Enable-RDP-and-SSH)
 
-## 8. Kali
-### [8.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
-### [8.2 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
-### [8.3 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
+## 8. Port redirection and Tunnelling
+### [8.1 Port Forwading & Redirection](https://github.com/lethanhtung01011980/Notes/wiki/Port-forwarding)
+### [8.2 SSH Tunneling](https://github.com/lethanhtung01011980/Notes/wiki/SSH-tunneling)
+### [8.3 Proxychains](https://github.com/lethanhtung01011980/Notes/wiki/Proxychains)
+### [8.4 HTTP Tunneling](https://github.com/lethanhtung01011980/Notes/wiki/HTTP-Tunneling)
+### [8.5 Traffic Encapsulation](https://github.com/lethanhtung01011980/Notes/wiki/Traffic-encapsulation)
 
-## 9. Thirdparty scripts
-### [9.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
-### [9.2 Impacket MS17-010](https://github.com/lethanhtung01011980/Notes/wiki/impacket_ms17_010)
+## 10. Kali
+### [10.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
+### [10.2 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
+### [10.3 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
 
-## [10. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
-## [11. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
+## 11. Thirdparty scripts
+### [11.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
+### [11.2 Impacket MS17-010](https://github.com/lethanhtung01011980/Notes/wiki/impacket_ms17_010)
+
+## [12. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
+## [14. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
 
