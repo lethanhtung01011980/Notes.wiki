@@ -12,6 +12,8 @@ For reverse shell listenner
 * Attacker outside NAT: `nc 127.0.0.1 remote-attacker-port`
 
 ## Dynamic port forwarding
+SSH server as remote tunnel server
+
 ### For Linux victim
 To tunnel all incoming traffic to any host in the DMZ network, through the compromised web server.
 * `ssh -D <local proxy port> -p <remote port> <target>`
