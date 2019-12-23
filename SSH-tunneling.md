@@ -3,4 +3,5 @@
 
 ## Local port forwarding
 Similar to the port forwarding effects
-* `ssh <gateway> -L <local port to listen>:<remote host>:<remote port>`
+* In restricted PC: `ssh <tunnel-gateway> -p <tunnel-gateway-port> -L <local PC port>:<remote target host>:<remote target port>`
+* Then access `localhost` with port `<local PC port>`
