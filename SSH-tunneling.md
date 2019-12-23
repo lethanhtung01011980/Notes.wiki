@@ -28,3 +28,6 @@ tunnel
 ![image](https://user-images.githubusercontent.com/55306768/71355792-b20fae80-25b2-11ea-9852-83830cb4e197.png)
 * To use SOCKS
 ![image](https://user-images.githubusercontent.com/55306768/71356076-b25c7980-25b3-11ea-9a36-0cfe3f66078c.png)
+* To enable Proxy DNS
+* ![image](https://user-images.githubusercontent.com/55306768/71362024-69aebb80-25c7-11ea-98fc-5c81c4fa6ae3.png)
+
