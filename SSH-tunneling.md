@@ -14,4 +14,4 @@ For reverse shell listenner
 ## Dynamic port forwarding
 To tunnel all incoming traffic to any host in the DMZ network, through the compromised web server.
 * `ssh -D <local proxy port> -p <remote port> <target>`
-* Need proxy chains
+* Need [proxy chains](https://github.com/lethanhtung01011980/Notes/wiki/Proxychains)
