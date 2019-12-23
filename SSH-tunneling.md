@@ -1,5 +1,6 @@
 ## Goals
 * Bi-directional communications
+* Can use **Plink.exe** in Windows as command-line ssh client
 
 ## Local port forwarding
 Access to local-PC-port, then being forward to tunnel-gateway-port of tunnel-gateway. Then to <remote target port> of <remote target>
@@ -29,5 +30,5 @@ tunnel
 * To use SOCKS
 ![image](https://user-images.githubusercontent.com/55306768/71356076-b25c7980-25b3-11ea-9a36-0cfe3f66078c.png)
 * To enable Proxy DNS
-* ![image](https://user-images.githubusercontent.com/55306768/71362024-69aebb80-25c7-11ea-98fc-5c81c4fa6ae3.png)
+![image](https://user-images.githubusercontent.com/55306768/71362024-69aebb80-25c7-11ea-98fc-5c81c4fa6ae3.png)
 
