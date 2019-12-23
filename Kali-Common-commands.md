@@ -13,6 +13,10 @@ Enable root login
 * PermitRootLogin yes
 * systemctl restart ssh
 
+## SSH - Windows client
+* Can use plink.exe in Windows as command-line ssh client 
+* /usr/share/windows-binaries/plink.exe
+
 ## Apache
 * systemctl start apache2
 * systemctl enable apache2
