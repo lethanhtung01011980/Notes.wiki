@@ -21,4 +21,4 @@ To check for listening port
 * `proxychains nmap --top-ports=20 -sT -Pn 172.16.40.0/24`
 * proxychain will listen to port 8080
 * SSH tunnel acts as a SOCKS server.
-* 172.16.40.0/24 is DMZ network
+* 172.16.40.0/24 is sample DMZ network
