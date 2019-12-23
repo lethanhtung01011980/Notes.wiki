@@ -16,3 +16,9 @@ To check for listening port
 
 **In attacker PC**, to create dynamic port forwarding from port 8080 to SSH tunnel at port 2222
 * `ssh -f -N -D 127.0.0.1:8080 -p 2222 victim-DMZ-user@127.0.0.1`
+
+**In attacker PC**, to use proxychains to connect to all DMZ network
+* `proxychains nmap --top-ports=20 -sT -Pn 172.16.40.0/24`
+* proxychain will listen to port 8080
+* SSH tunnel acts as a SOCKS server.
+* 172.16.40.0/24 is DMZ network
