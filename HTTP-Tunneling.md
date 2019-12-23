@@ -4,5 +4,5 @@
 * Payload is store in HTTP GET / POST request
 
 Sample
-* Coonect to local proxy: `nc -vvn 192.168.1.130 8888`
-* Ask the proxy to connect to other server: `CONNECT 10.11.1.203:80 HTTP/1.0`
+* Coonect to local proxy: `nc -vvn local-proxy 8888`
+* Ask the proxy to connect to other server: `CONNECT other-target:80 HTTP/1.0`
