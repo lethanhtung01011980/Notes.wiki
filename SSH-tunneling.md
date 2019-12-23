@@ -15,3 +15,6 @@ For reverse shell listenner
 To tunnel all incoming traffic to any host in the DMZ network, through the compromised web server.
 * `ssh -D <local proxy port> -p <remote port> <target>`
 * Need [proxy chains](https://github.com/lethanhtung01011980/Notes/wiki/Proxychains)
+
+For Windows victim:
+* https://www.digitalocean.com/community/tutorials/how-to-route-web-traffic-securely-without-a-vpn-using-a-socks-tunnel
