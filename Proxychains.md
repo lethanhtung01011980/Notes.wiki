@@ -1,6 +1,7 @@
 ## Goals
 * To complement the [dynamic port forwarding](https://github.com/lethanhtung01011980/Notes/wiki/SSH-tunneling#dynamic-port-forwarding)
 * To run any network tool through HTTP, SOCKS4, and SOCKS5 proxies.
+* Attacker traffics ====> port 8080 of attacker =====> SSH reverse shell =======> auto-select port in victim PC.
 
 ## Connect to DMZ networks via compromised DMZ PC
 Create reverse SSH tunnel from compromised DMZ PC to attacker PC
