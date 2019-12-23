@@ -1,6 +1,7 @@
 ## Goals
 * Bi-directional communications
 * Can use **plink.exe** in Windows as command-line ssh client at `/usr/share/windows-binaries/plink.exe`
+* `plink root@abc.com`
 
 ## Local port forwarding
 Access to local-PC-port, then being forward to tunnel-gateway-port of tunnel-gateway. Then to <remote target port> of <remote target>
