@@ -8,3 +8,4 @@ rinetd
 * bindadress bindport connectaddress connectport
 * dummy-trusted-ip trusted-port real-server-ip real-server-port
 * Any bindaddress = 0.0.0.0
+* systemctl restart rinetd
