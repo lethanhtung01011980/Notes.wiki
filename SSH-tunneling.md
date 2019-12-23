@@ -12,15 +12,17 @@ For reverse shell listenner
 * Attacker outside NAT: `nc 127.0.0.1 remote-attacker-port`
 
 ## Dynamic port forwarding
+### For Linux victim
 To tunnel all incoming traffic to any host in the DMZ network, through the compromised web server.
 * `ssh -D <local proxy port> -p <remote port> <target>`
 * Need [proxy chains](https://github.com/lethanhtung01011980/Notes/wiki/Proxychains)
 
-For Windows victim:
+### For Windows victim:
 * Ref: https://www.digitalocean.com/community/tutorials/how-to-route-web-traffic-securely-without-a-vpn-using-a-socks-
 tunnel
 * From the Session section, add the Host Name (or IP address) of your server, and the SSH Port (typically 22)
 ![image](https://user-images.githubusercontent.com/55306768/71355763-a1f7cf00-25b2-11ea-8c5e-f7ea33c86930.png)
 * Enter any Source port number between 1025-65536. In this example we’ve used port 1337
 ![image](https://user-images.githubusercontent.com/55306768/71355792-b20fae80-25b2-11ea-9852-83830cb4e197.png)
-
+* To use SOCKS
+![image](https://user-images.githubusercontent.com/55306768/71356076-b25c7980-25b3-11ea-9a36-0cfe3f66078c.png)
