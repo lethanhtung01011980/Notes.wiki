@@ -3,6 +3,11 @@
 
 ## Commands
 * show auxiliary
-* use auxiliary/scanner/smb/smb_ms17_010
 * set THREADS 10
 * set RHOSTS 10.0.0.1-254
+
+Common scanners
+* use auxiliary/scanner/smb/smb_ms17_010
+* use auxiliary/scanner/smb/smb_version
+* use auxiliary/scanner/ftp/anonymous
+
