@@ -14,3 +14,8 @@ Common scanners
 
 Brute force
 * use auxiliary/scanner/ftp/ftp_login
+
+Host info
+* To display host database: `hosts`
+* db_nmap [nmap options] `db_nmap 10.x.x.x-254`
+
