@@ -10,4 +10,5 @@ Common scanners
 * use auxiliary/scanner/smb/smb_ms17_010
 * use auxiliary/scanner/smb/smb_version
 * use auxiliary/scanner/ftp/anonymous
+* use auxiliary/scanner/http/webdav_scanner
 
