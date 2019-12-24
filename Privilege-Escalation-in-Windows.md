@@ -3,6 +3,7 @@
 
 ## Refences
 * https://guif.re/windowseop
+* Windows 2000 commands: http://www.cs.toronto.edu/~simon/howto/win2kcommands.html
 
 ## Get more info after getting low-privilege shell
 * Get OS: **systeminfo | findstr /B /C:"OS Name" /C:"OS Version"**
