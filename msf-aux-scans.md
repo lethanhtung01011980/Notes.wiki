@@ -19,3 +19,8 @@ Host info
 * To display host database: `hosts`
 * db_nmap [nmap options] `db_nmap 10.x.x.x-254`
 
+Search database info
+* services -p port_number
+* services -p 443 --rhosts  (To use current RHOSTS)
+* Output to file: RHOSTS => file:/tmp/msf-db-rhosts-20131224-29724-iraymn
+
