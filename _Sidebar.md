@@ -70,6 +70,14 @@
 ### [8.4 HTTP Tunneling](https://github.com/lethanhtung01011980/Notes/wiki/HTTP-Tunneling)
 ### [8.5 Traffic Encapsulation](https://github.com/lethanhtung01011980/Notes/wiki/Traffic-encapsulation)
 
+## 9. Metasploit
+### [9.1 UI+Basic commands](https://github.com/lethanhtung01011980/Notes/wiki/msf-basic)
+### [9.2 Aux scans](https://github.com/lethanhtung01011980/Notes/wiki/msf-aux-scans)
+### [9.3 Exploit attacks](https://github.com/lethanhtung01011980/Notes/wiki/msf-exploit-attacks)
+### [9.4 MSF payloads](https://github.com/lethanhtung01011980/Notes/wiki/msf-payloads)
+### [9.5 DIY MSF Module](https://github.com/lethanhtung01011980/Notes/wiki/msf-diy-module)
+### [9.6 Post exploit](https://github.com/lethanhtung01011980/Notes/wiki/msf-post-exploit)
+
 ## 10. Kali
 ### [10.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
 ### [10.2 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
