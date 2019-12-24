@@ -12,3 +12,5 @@ Common scanners
 * use auxiliary/scanner/ftp/anonymous
 * use auxiliary/scanner/http/webdav_scanner
 
+Brute force
+* use auxiliary/scanner/ftp/ftp_login
