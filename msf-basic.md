@@ -7,3 +7,6 @@
 used to run regular tasks.
 * armitage - a third party add-on to the MSF providing a graphical user interface
 to the MSF.
+
+## Basic commands
+* show -h
