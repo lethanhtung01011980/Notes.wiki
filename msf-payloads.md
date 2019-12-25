@@ -3,6 +3,7 @@
 * Allowed in exam
 
 ## Staged vs. non-staged payloads
+* List payload: `msfvenom -l payload`
 * Default in MSF is staged payload.
 
 Non-staged: Payload in one go. windows/shell_reverse_tcp
