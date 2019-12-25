@@ -79,6 +79,9 @@ OR Scan for vulnerable exploits with nmap
 In Windows, convert python file to Windows exe
 * `python pyinstaller.py --onefile ms11-080.py`
 
+OR in Linux, convert python file to Windows exe
+* https://medium.com/ethical-hacking-blog/converting-python-into-exe-files-on-kali-fdff53b81aad
+
 Copy the above exe to victim machine.
 
 Execute the exe as low priviledged user to get SYSTEM shell.
