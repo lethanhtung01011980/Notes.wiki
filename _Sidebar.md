@@ -82,6 +82,9 @@
 ### [10.1 Common commands](https://github.com/lethanhtung01011980/Notes/wiki/Kali-Common-commands)
 ### [10.2 Useful directories](https://github.com/lethanhtung01011980/Notes/wiki/Useful-directories)
 ### [10.3 Meterpreter](https://github.com/lethanhtung01011980/Notes/wiki/meterpreter)
+### [10.4 Ncat](https://github.com/lethanhtung01011980/Notes/wiki/ncat)
+### [10.5 Wireshark](https://github.com/lethanhtung01011980/Notes/wiki/wireshark)
+### [10.6 TCPDump](https://github.com/lethanhtung01011980/Notes/wiki/tcpdump)
 
 ## 11. Thirdparty scripts
 ### [11.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
