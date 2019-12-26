@@ -3,6 +3,7 @@
 
 ## [1. Scan Info](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 ### [1.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
+### [1.2 Info harvesting](https://github.com/lethanhtung01011980/Notes/wiki/info-harvesting)
 
 ## 2. Pre-attack
 ### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Scan-vulnerabilities)
