@@ -7,3 +7,8 @@
 * filetype
 * inurl:"admin/login"
 * intitle:"Web admin"
+
+## Search for emails
+* theharvester -d offensive-security.com -b google
+* -b: google, bing
+* -l 10: Limit to 10
