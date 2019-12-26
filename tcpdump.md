@@ -1,3 +1,6 @@
+To create pcap
+* `tcpdump -s 0 port ftp or ssh -i eth0 -w mycap.pcap`
+
 To read from pcap
 * `tcpdump -r password_cracking_filtered.pcap`
 * `tcpdump -n src host victim-ip -r password_cracking_filtered.pcap`
