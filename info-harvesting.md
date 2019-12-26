@@ -4,5 +4,5 @@
 ## Google
 * site:abc.com
 * filetype
-* inurl
-* intitle
+* inurl:"exam"
+* intitle:"Web admin"
