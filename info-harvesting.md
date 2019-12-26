@@ -3,3 +3,6 @@
 
 ## Google
 * site:abc.com
+* filetype
+* inurl
+* intitle
