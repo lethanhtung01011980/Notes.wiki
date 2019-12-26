@@ -1,3 +1,3 @@
 ## Goals
-* Improved and encrypted version of nc
+* Improved, authenticated and encrypted version of nc
 * Preferred.
