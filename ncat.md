@@ -1,6 +1,7 @@
 ## Goals
 * Improved, authenticated and encrypted version of nc
 * Preferred.
+* **Unsecure nc can connect and get shell sessions from unsecured ncat.**
 
 ## Direct shell binding
 B connects and controls A with SSL encryption enabled, preventing eavesdropping, and possibly even IDS detection
