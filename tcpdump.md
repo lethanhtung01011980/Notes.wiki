@@ -7,3 +7,6 @@ To read from pcap
 * `tcpdump -n src host victim-ip -r password_cracking_filtered.pcap`
 * `tcpdump -n dst host victim-ip -r password_cracking_filtered.pcap`
 * `tcpdump -n port 81 -r password_cracking_filtered.pcap`
+
+To read from pcap and view the content of packet
+* `tcpdump -X -r password_cracking_filtered.pcap`
