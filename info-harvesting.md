@@ -12,3 +12,6 @@
 * theharvester -d offensive-security.com -b google
 * -b: google, bing
 * -l 10: Limit to 10
+
+## Web research
+* https://searchdns.netcraft.com/
