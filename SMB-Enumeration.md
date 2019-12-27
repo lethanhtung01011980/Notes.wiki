@@ -11,4 +11,4 @@ Scanning for the NetBIOS
 Null Session Enumeration.
 * in SMB1
 * To allow unauthenticated hackers to obtain large amounts of information
-* `enum4linux -a victim-ip`
+* `enum4linux -a victim-ip` **<========= USEFUL **
