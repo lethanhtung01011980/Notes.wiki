@@ -14,7 +14,8 @@ Scan through IPs
 * `        echo $ip`
 * `done`
 
-Scan port
+Scan ports
 * Port: nmap -p 80 x.x.x.x
 * OS: nmap -O x.x.x.x
+* Scan ports and get banners: `nmap -sV -sT x.x.x.x`
 
