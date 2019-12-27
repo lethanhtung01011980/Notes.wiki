@@ -19,5 +19,11 @@
 
 ## 3. SNMP Enumeration
 ### 3.1 snmpwalk
+* Entire MIB Tree: `snmpwalk -c public -v1 x.x.x.x`
+* Windows Users: `snmpwalk -c public -v1 x.x.x.x 1.3.6.1.4.1.77.1.2.25`
+* Running Windows Processes: `snmpwalk -c public -v1 x.x.x.x 1.3.6.1.2.1.25.4.2.1.2`
+* Open TCP Ports: `snmpwalk -c public -v1 x.x.x.x 1.3.6.1.2.1.6.13.1.3`
+* Installed Software: `snmpwalk -c public -v1 x.x.x.x 1.3.6.1.2.1.25.6.3.1.2`
+
 
 ### 3.2 snmp-check
