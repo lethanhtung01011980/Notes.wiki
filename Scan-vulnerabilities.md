@@ -5,15 +5,15 @@
 * https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator
 
 ## Scan all exploits
-* nmap -v --script exploit -Pn 10.11.1.1-254 -oG exploit-sweep.txt
-* nmap -Pn -n -sV --script vuln victim_ip ===> Read the OS version, too.
+* **nmap -v --script exploit -Pn x.x.x.1-254 -oG exploit-sweep.txt**
+* **nmap -Pn -n -sV --script vuln victim_ip** ===> Read the OS version, too.
 
 ## Scan SMB vulnerabilities
 * nmap -p 139,445 -script=*vuln* victim_ip
 
 ## Scan LFI for PHP
 * git clone https://github.com/kurobeats/fimap
-* `./fimap.py -H -u 'http://10.11.1.71' -d 3 -w /tmp/urllist`
+* `./fimap.py -H -u 'http://x.x.x.71' -d 3 -w /tmp/urllist`
 * `./fimap.py -m -l /tmp/urllist`
 
 ## Scan LFI for webmin
