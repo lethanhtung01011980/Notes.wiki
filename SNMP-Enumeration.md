@@ -27,3 +27,5 @@
 
 
 ### 3.2 snmp-check
+* `snmp-check -c public -v1 x.x.x.x`
+* `snmp-check -c public -v2c x.x.x.x`
