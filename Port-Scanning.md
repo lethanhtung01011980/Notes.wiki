@@ -19,3 +19,5 @@ Scan ports
 * OS: nmap -O x.x.x.x
 * Scan ports and get banners: `nmap -sV -sT x.x.x.x`
 
+Scan SMB
+* `nmap x.x.x.1-254 --script smb-os-discovery.nse`
