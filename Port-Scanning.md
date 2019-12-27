@@ -8,9 +8,9 @@ Get IPs
 * `grep Up ping-sweep.txt | cut -d" " -f2 > ping-sweep-ip.txt`
 
 Scan through IPs
-* #!/bin/bash
-* for ip in $(cat ping-sweep-ip.txt)
-* do
-*         echo $ip
-* done
+* `#!/bin/bash`
+* `for ip in $(cat ping-sweep-ip.txt)`
+* `do
+* `        echo $ip`
+* `done`
 
