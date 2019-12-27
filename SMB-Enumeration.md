@@ -6,3 +6,4 @@ SMB Version
 
 Scanning for the NetBIOS
 * `nmap -v -p 139,445 -oG smb.txt x.x.x.1-254`
+* `nbtscan -r x.x.x.0/24`
