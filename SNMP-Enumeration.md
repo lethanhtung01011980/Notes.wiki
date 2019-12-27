@@ -27,5 +27,6 @@
 
 
 ### 3.2 snmp-check
+Need to wait a while for information
 * `snmp-check -c public -v1 x.x.x.x`
 * `snmp-check -c public -v2c x.x.x.x`
