@@ -10,6 +10,7 @@ SMB Version
 Scanning for the NetBIOS
 * `nmap -v -p 139,445 -oG smb.txt x.x.x.1-254`
 * Show NETBIOS users: `nbtscan -r x.x.x.0/24`
+* Scan for OS: `nmap -v -p 139, 445 --script=smb-os-discovery x.x.x.x`
 
 Null Session Enumeration.
 * in SMB1
