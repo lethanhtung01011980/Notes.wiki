@@ -14,3 +14,7 @@ Scan through IPs
 * `        echo $ip`
 * `done`
 
+Scan port
+* Port: nmap -p 80 x.x.x.x
+* OS: nmap -O x.x.x.x
+
