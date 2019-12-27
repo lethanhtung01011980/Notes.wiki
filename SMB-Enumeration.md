@@ -16,3 +16,6 @@ Null Session Enumeration.
 * in SMB1
 * To allow unauthenticated hackers to obtain large amounts of information
 * `enum4linux -a victim-ip` **<========= USEFUL **
+
+Check for vulnerabilites
+* unsafe=1 may harm the victim PC: `nmap -v -p 139,445 --script=smb-vuln --script-args=unsafe=1 victim-ip`
