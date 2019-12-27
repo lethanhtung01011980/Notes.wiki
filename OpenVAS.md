@@ -1,2 +1,2 @@
 Notes
-* ** NOT ALLOWED IN EXAM**
+* **NOT ALLOWED IN EXAM**
