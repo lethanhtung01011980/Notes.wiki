@@ -21,3 +21,4 @@ Scan ports
 
 Scan SMB
 * `nmap x.x.x.1-254 --script smb-os-discovery.nse`
+* `nmap -p 139,445 -script=smb-vuln*  x.x.x.1-254 -oG smb-vul.txt`
