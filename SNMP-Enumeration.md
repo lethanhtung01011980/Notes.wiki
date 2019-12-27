@@ -7,12 +7,17 @@
 * http://publib.boulder.ibm.com/infocenter/pseries/v5r3/index.jsp?topic=/com.ibm
 
 ## SNMP Scan
-Nmap
+### Nmap
 * `nmap -sU --open -p 161 x.x.x.1-254 -oG mega-snmp.txt`
 
-onesixtyone
+### onesixtyone
 * `echo public > community`
 * `echo private >> community`
 * `echo manager >> community`
 * `for ip in $(seq 1 254);do echo x.x.x.$ip;done > ips`
 * `onesixtyone -c community -i ips`
+
+## SNMP Enumeration
+### snmpwalk
+
+### snmp-check
