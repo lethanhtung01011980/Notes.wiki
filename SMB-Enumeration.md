@@ -1,3 +1,6 @@
+Nmap script
+* /usr/share/nmap/scripts/smb*
+
 SMB Version
 * SMB1 – Windows 2000, XP and Windows 2003.
 * SMB2 – Windows Vista SP1 and Windows 2008
