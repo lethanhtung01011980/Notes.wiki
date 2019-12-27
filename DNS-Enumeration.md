@@ -8,3 +8,6 @@
 ## DNS Zone transfer
 Copying of the zone file from a master DNS server to a hacker server.
 * `host -l <domain name> <dns server address>`
+
+## DNSRecon
+* `dnsrecon -d abc.com -t axfr`
