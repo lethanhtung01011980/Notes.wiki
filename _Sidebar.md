@@ -3,12 +3,15 @@
 
 ## [1. Scan Info](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 ### [1.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
-### [1.2 Info harvesting](https://github.com/lethanhtung01011980/Notes/wiki/info-harvesting)
-### [1.3 DNS Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/DNS-Enumeration)
-### [1.4 Port Scanning](https://github.com/lethanhtung01011980/Notes/wiki/Port-Scanning)
-### [1.5 SMB Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SMB-Enumeration)
-### [1.6 SMTP Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SMTP-Enumeration)
-### [1.7 SNMP Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SNMP-Enumeration)
+### 1.2 Passive Gathering
+#### [1.2.1 Info harvesting](https://github.com/lethanhtung01011980/Notes/wiki/info-harvesting)
+
+### 1.3 Active Gathering
+#### [1.3.1 DNS Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/DNS-Enumeration)
+#### [1.3.2 Port Scanning](https://github.com/lethanhtung01011980/Notes/wiki/Port-Scanning)
+#### [1.3.3 SMB Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SMB-Enumeration)
+#### [1.3.4 SMTP Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SMTP-Enumeration)
+#### [1.3.5 SNMP Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SNMP-Enumeration)
 
 ## 2. Pre-attack
 ### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Scan-vulnerabilities)
