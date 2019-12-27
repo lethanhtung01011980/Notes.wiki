@@ -10,7 +10,7 @@ Get IPs
 Scan through IPs
 * `#!/bin/bash`
 * `for ip in $(cat ping-sweep-ip.txt)`
-* `do
+* `do`
 * `        echo $ip`
 * `done`
 
