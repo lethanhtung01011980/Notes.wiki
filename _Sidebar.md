@@ -15,6 +15,8 @@
 
 ## 2. Pre-attack
 ### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Scan-vulnerabilities)
+### [2.1 OpenVAS](https://github.com/lethanhtung01011980/Notes/wiki/OpenVAS)
+
 ### 2.2 File transfer
 #### [2.2.1 Linux victims](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-Linux)
 #### [2.2.2 TFTP](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-TFTP)
