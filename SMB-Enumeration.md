@@ -6,4 +6,9 @@ SMB Version
 
 Scanning for the NetBIOS
 * `nmap -v -p 139,445 -oG smb.txt x.x.x.1-254`
-* `nbtscan -r x.x.x.0/24`
+* Show NETBIOS users: `nbtscan -r x.x.x.0/24`
+
+Null Session Enumeration.
+* in SMB1
+* To allow unauthenticated hackers to obtain large amounts of information
+* `enum4linux -a victim-ip`
