@@ -1,3 +1,7 @@
 ## Scanning
 * TCP Scanning: `nc -nvv -w 1 -z x.x.x.x 3388-3390`
 * UDP Scanning: `nc -nv -u -z -w 1 x.x.x.x 160-162`
+
+## Nmap scan
+* `nmap -v -sn x.x.x.11-254 -oG ping-sweep.txt`
+* `grep Up ping-sweep.txt | cut -d" " -f2 > ping-sweep-ip.txt`
