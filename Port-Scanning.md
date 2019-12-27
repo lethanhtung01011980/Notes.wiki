@@ -3,5 +3,14 @@
 * UDP Scanning: `nc -nv -u -z -w 1 x.x.x.x 160-162`
 
 ## Nmap scan
+Get IPs
 * `nmap -v -sn x.x.x.11-254 -oG ping-sweep.txt`
 * `grep Up ping-sweep.txt | cut -d" " -f2 > ping-sweep-ip.txt`
+
+Scan through IPs
+* #!/bin/bash
+* for ip in $(cat ping-sweep-ip.txt)
+* do
+*         echo $ip
+* done
+
