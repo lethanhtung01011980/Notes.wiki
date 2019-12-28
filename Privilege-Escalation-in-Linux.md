@@ -2,6 +2,7 @@
 * To get admin / root privilege in Linux
 
 ## Get more info after getting low-privilege shell
+* https://null-byte.wonderhowto.com/how-to/use-misconfigured-suid-bit-escalate-privileges-get-root-0173929/
 * `find / -user root -perm -4000 -print 2>/dev/null`
 
 ## Upload scripts to victim
