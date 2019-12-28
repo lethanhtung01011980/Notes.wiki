@@ -54,3 +54,6 @@ Setup
 
 View traffic
 * iptables -L TRAFFIC_ACCT -n -v -x
+
+Reset the traffic counters
+* iptables -Z TRAFFIC_ACCT
