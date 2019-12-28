@@ -2,6 +2,8 @@
 * To get admin / root privilege in Linux
 
 ## Get more info after getting low-privilege shell
+* `find / -user root -perm -4000 -print 2>/dev/null`
+
 ## Upload scripts to victim
 * scp script.c victim_user@victim_server:/home/victim_user
 
