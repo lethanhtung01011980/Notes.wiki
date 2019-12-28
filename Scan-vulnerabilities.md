@@ -4,9 +4,12 @@
 ## Scan using nmapAutomator
 * https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator
 
+## Scan all vuln
+* `nmap -v --script=vuln victim-ip`
+
 ## Scan all exploits
 * **nmap -v --script exploit -Pn x.x.x.1-254 -oG exploit-sweep.txt**
-* **nmap -Pn -n -sV --script vuln victim_ip** ===> Read the OS version, too.
+* nmap -Pn -n -sV --script vuln victim_ip ===> Read the OS version, too.
 
 ## Scan SMB vulnerabilities
 * `nmap -p 139,445 --script=vuln victim_ip`
