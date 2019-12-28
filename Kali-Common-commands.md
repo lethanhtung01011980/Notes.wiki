@@ -43,3 +43,10 @@ Enable root login
 ## Install OpenVAS
 * apt install openvas
 * openvas-setup
+
+## Traffic accounting using iptables
+* iptables -N TRAFFIC_ACCT
+* iptables -I FORWARD -j TRAFFIC_ACCT
+* iptables -A TRAFFIC_ACCT -p tcp
+* iptables -A TRAFFIC_ACCT -p udp
+* iptables -A TRAFFIC_ACCT -p icmp
