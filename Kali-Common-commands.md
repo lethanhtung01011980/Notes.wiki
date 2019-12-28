@@ -45,17 +45,13 @@ Enable root login
 * openvas-setup
 
 ## Traffic accounting using iptables
-Ref: https://catonmat.net/traffic-accounting-with-iptables
-
 Setup
-* iptables -N TRAFFIC_ACCT
-* iptables -I FORWARD -j TRAFFIC_ACCT
-* iptables -A TRAFFIC_ACCT -p tcp
-* iptables -A TRAFFIC_ACCT -p udp
-* iptables -A TRAFFIC_ACCT -p icmp
-
-View traffic
-* iptables -L TRAFFIC_ACCT -n -v -x
+* iptables -I INPUT 1 -s victim-ip -j ACCEPT
+* iptables -I OUTPUT 1 -d victim-ip -j ACCEPT
 
 Reset the traffic counters
-* iptables -Z TRAFFIC_ACCT
+* iptables -Z
+
+View traffic
+* watch iptables -vn -L
+
