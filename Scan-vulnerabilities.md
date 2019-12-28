@@ -9,7 +9,7 @@
 * **nmap -Pn -n -sV --script vuln victim_ip** ===> Read the OS version, too.
 
 ## Scan SMB vulnerabilities
-* `nmap -p 139,445 --script=*vuln* victim_ip`
+* `nmap -p 139,445 --script=vuln victim_ip`
 
 ## Scan LFI for PHP
 * git clone https://github.com/kurobeats/fimap
