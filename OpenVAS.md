@@ -5,4 +5,7 @@
 * openvas-setup
 * To change admin password: `openvasmd --user=admin --new-password=xxxxxx`
 
+## Run
+* systemctl start openvas-scanner
+* systemctl start openvas-manager
 * Open: `firefox https://127.0.0.1:9392`
