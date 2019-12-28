@@ -45,8 +45,12 @@ Enable root login
 * openvas-setup
 
 ## Traffic accounting using iptables
+Setup
 * iptables -N TRAFFIC_ACCT
 * iptables -I FORWARD -j TRAFFIC_ACCT
 * iptables -A TRAFFIC_ACCT -p tcp
 * iptables -A TRAFFIC_ACCT -p udp
 * iptables -A TRAFFIC_ACCT -p icmp
+
+View traffic
+* iptables -L TRAFFIC_ACCT -n -v -x
