@@ -2,4 +2,5 @@
 * **NOT ALLOWED IN EXAM**
 
 ## Setup
-* openvas-setup ==> Take note the password
+* openvas-setup
+* To change admin password: `openvasmd --user=admin --new-password=xxxxxx`
