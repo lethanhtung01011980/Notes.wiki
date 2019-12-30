@@ -4,19 +4,19 @@
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 * https://blog.bssi.fr/evaluation-des-performances-doutils-de-bruteforce-url/
 
-## nmap
-* `nmap -sV --script=http-enum -p80 -n victim-ip`
-
-## gobuster
+## gobuster - fast - need word file
 * To search for hidden urls
 * Can enumerate on DNS subdomains
 * `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip`
 * -t num-threads
 
+## Uniscan - fast - no need word file
+* `uniscan -qweds -u http://victim-ip`
+
 ## nikto
 * To check the security of HTTP headers
 * `nikto -host http://victim-ip`
 
-## Uniscan
-* `uniscan -qweds -u http://victim-ip`
-* Quite fast. No need word file.
+## nmap - Slow
+* `nmap -sV --script=http-enum -p80 -n victim-ip`
+
