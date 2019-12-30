@@ -7,7 +7,7 @@ Attack on htaccess protected web directory
 
 ## HTTP Password form Brute force 
 * https://www.aldeid.com/wiki/Medusa
-* `$ medusa \`
+* `medusa \`
 *  `-h victim-ip \`
 *  `-u admin \`
 *  `-P /usr/share/wordlists/rockyou.txt \`
