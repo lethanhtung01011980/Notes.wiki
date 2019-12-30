@@ -16,3 +16,8 @@
 ## nikto
 * To check the security of HTTP headers
 * `nikto -host http://victim-ip`
+
+##
+* `dirb http://victim-ip /usr/share/wordlists/dirb/common.txt`
+* Single thread
+* -c cookie
