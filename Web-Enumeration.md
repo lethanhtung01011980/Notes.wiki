@@ -9,3 +9,7 @@
 ## gobuster
 * `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip`
 * -t num-threads
+
+## nikto
+* To check the security of HTTP headers
+* `nikto -host http://victim-ip`
