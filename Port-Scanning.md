@@ -6,6 +6,9 @@
 * UDP Scanning: `nc -nv -u -z -w 1 x.x.x.x 160-162`
 
 ## Nmap scan
+Scan all ports
+* `nmap -p- victim_ip`
+
 Get IPs
 * `nmap -v -sn x.x.x.11-254 -oG ping-sweep.txt`
 * `grep Up ping-sweep.txt | cut -d" " -f2 > ping-sweep-ip.txt`
