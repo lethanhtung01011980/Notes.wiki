@@ -23,3 +23,8 @@
 ## dirb - Slow - Single thread
 * `dirb http://victim-ip /usr/share/wordlists/dirb/common.txt`
 
+## wfuzz - Flexible with parameter
+* `wfuzz -c -w /usr/share/wordlists/dirb/common.txt --hc 404 victim-ip/FUZZ`
+* -w: -z file,wordlist
+* -z key,file.txt : `wfuzz -c -z file,users.txt -z file,pass.txt --sc 200 http://www.site.com/log.asp?user=FUZZ&pass=FUZ2Z`
+
