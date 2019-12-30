@@ -8,7 +8,7 @@
 * -z key,file.txt : `wfuzz -c -z file,users.txt -z file,pass.txt --sc 200 http://www.site.com/log.asp?user=FUZZ&pass=FUZ2Z`
 * Search for wordfile: `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 victim-ip/FUZZ`
 * -R: Recursive / depth.
-* -t: number of threads
+* -t: number of threads => `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 -t 40 victim-ip/FUZZ`
 
 ## nikto - HTTP security
 * To check the security of HTTP headers
