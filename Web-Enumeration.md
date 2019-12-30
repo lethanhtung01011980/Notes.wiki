@@ -4,6 +4,16 @@
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 * https://blog.bssi.fr/evaluation-des-performances-doutils-de-bruteforce-url/
 
+## wfuzz - Fast and Flexible with parameter
+* -z key,file.txt : `wfuzz -c -z file,users.txt -z file,pass.txt --sc 200 http://www.site.com/log.asp?user=FUZZ&pass=FUZ2Z`
+* Search for wordfile: `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 victim-ip/FUZZ`
+* -R: Recursive / depth.
+* -t: number of threads
+
+## nikto - HTTP security
+* To check the security of HTTP headers
+* `nikto -host http://victim-ip`
+
 ## gobuster - fast - need word file
 * To search for hidden urls
 * Can enumerate on DNS subdomains
@@ -13,16 +23,10 @@
 ## Uniscan - fast - no need word file
 * `uniscan -qweds -u http://victim-ip`
 
-## nikto
-* To check the security of HTTP headers
-* `nikto -host http://victim-ip`
-
 ## nmap - Slow
 * `nmap -sV --script=http-enum -p80 -n victim-ip`
 
 ## dirb - Slow - Single thread
 * `dirb http://victim-ip /usr/share/wordlists/dirb/common.txt`
 
-## wfuzz - Flexible with parameter
-* -z key,file.txt : `wfuzz -c -z file,users.txt -z file,pass.txt --sc 200 http://www.site.com/log.asp?user=FUZZ&pass=FUZ2Z`
-* Search for wordfile: `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 victim-ip/FUZZ`
+
