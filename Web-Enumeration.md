@@ -19,3 +19,4 @@
 
 ## Uniscan
 * `uniscan -qweds -u http://victim-ip`
+* Quite fast. No need word file.
