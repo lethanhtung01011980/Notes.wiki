@@ -20,3 +20,6 @@
 ## nmap - Slow
 * `nmap -sV --script=http-enum -p80 -n victim-ip`
 
+## dirb - Slow - Single thread
+* `dirb http://victim-ip /usr/share/wordlists/dirb/common.txt`
+
