@@ -1,7 +1,8 @@
 ## Goals
 * Search for hidden urls
-* Look for HTTP codes: 200 (OK), 301 (Moved), 302 (Moved), 403 (Unauthorized)
+* Look for HTTP codes: 200,204,301,302,307,401,403
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
 ## gobuster
-* `gobuster dir -w /usr/share/wordlists/dirb/common.txt -u http://victim-ip`
+* `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip`
+* -t num-threads
