@@ -3,6 +3,9 @@
 * Look for HTTP codes: 200,204,301,302,307,401,403
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
+## nmap
+* `nmap --script=http-enum -p80 -n victim-ip`
+
 ## gobuster
 * `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip`
 * -t num-threads
