@@ -4,9 +4,10 @@
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 
 ## nmap
-* `nmap --script=http-enum -p80 -n victim-ip`
+* `nmap -sV --script=http-enum -p80 -n victim-ip`
 
 ## gobuster
+* To search for hidden urls
 * `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip`
 * -t num-threads
 
