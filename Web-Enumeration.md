@@ -10,6 +10,10 @@
 * -R: Recursive / depth.
 * -t: number of threads => `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 -t 40 victim-ip/FUZZ`
 
+## dirbuster - GUI
+* `dirbuster`
+![image](https://user-images.githubusercontent.com/55306768/71583137-c10cd880-2b3f-11ea-8182-65fc279c53b7.png)
+
 ## nikto - HTTP security
 * To check the security of HTTP headers
 * `nikto -host http://victim-ip`
