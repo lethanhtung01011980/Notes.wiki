@@ -1,6 +1,7 @@
 ## Goals
 * To create MSF payloads
 * Allowed in exam
+* Web full shell: https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload
 
 ## Staged vs. non-staged payloads
 * Default in MSF is staged payload.
