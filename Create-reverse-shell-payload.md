@@ -8,10 +8,10 @@
 * -v shell_code_variable
 
 
-### Program payload and executable payload
+### 1. Program payload and executable payload
 * View here: https://github.com/lethanhtung01011980/Notes/wiki/msf-payloads
 
-### Web payloads
+### 2. Web full shell
 Refs:
 * https://medium.com/@PenTest_duck/offensive-msfvenom-from-generating-shellcode-to-creating-trojans-4be10179bb86
 
