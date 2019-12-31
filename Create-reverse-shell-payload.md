@@ -6,6 +6,8 @@
 * -i 10: 10 iterations
 * -s maximum_bytes.
 * -v shell_code_variable
+* **-f raw => full functional code**
+* **-f python/c => payload only** 
 
 Refs:
 * https://medium.com/@PenTest_duck/offensive-msfvenom-from-generating-shellcode-to-creating-trojans-4be10179bb86
