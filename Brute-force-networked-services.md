@@ -1,6 +1,6 @@
 ## Goals
 * To use prepared password file and brute force network services such as HTTP, SSH, FTP...
-* Directory for wordfile: /usr/share/wordlists
+* Directory for wordfile: /usr/share/wordlists or **/usr/share/wordlists/metasploit**
 * Short one: /usr/share/wordlists/fasttrack.txt
 * Long one: /usr/share/wordlists/rockyou.txt
 
