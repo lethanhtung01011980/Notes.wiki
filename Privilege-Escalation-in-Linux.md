@@ -1,5 +1,6 @@
 # Goal:
 * To get admin / root privilege in Linux
+* Ref: https://blog.g0tmi1k.com/2011/08/basic-linux-privilege-escalation/
 
 ## Get more info after getting low-privilege shell
 * https://null-byte.wonderhowto.com/how-to/use-misconfigured-suid-bit-escalate-privileges-get-root-0173929/
