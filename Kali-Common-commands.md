@@ -26,6 +26,10 @@ Enable root login
 * Download and upload WinSCP to Windows client: https://winscp.net/download/WinSCP-5.15.4-Setup.exe
 * Copy nc files: cp nc.exe /var/www/html
 
+## SimpleHTTPServer
+To show current file in current directory
+* `python -m SimpleHTTPServer 80`
+
 ## Search files
 * updatedb
 * locate xyz.txt
