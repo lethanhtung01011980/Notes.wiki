@@ -50,6 +50,7 @@
 #### [4.5.2 Linux BO](https://github.com/lethanhtung01011980/Notes/wiki/Linux-Buffer-Overflow)
 
 ### 4.6 Web attacks
+#### [4.6.0 Injected codes](https://github.com/lethanhtung01011980/Notes/wiki/Web-injected-codes)
 #### [4.6.1 Tools](https://github.com/lethanhtung01011980/Notes/wiki/Web_tools)
 #### [4.6.2 XSS](https://github.com/lethanhtung01011980/Notes/wiki/Web_XSS)
 #### [4.6.3 LFI](https://github.com/lethanhtung01011980/Notes/wiki/Web_LFI)
