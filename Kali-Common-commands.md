@@ -27,7 +27,7 @@ Enable root login
 * Copy nc files: cp nc.exe /var/www/html
 
 ## SimpleHTTPServer
-To show current file in current directory
+To show current file in current directory. Able to display access log, too.
 * `python -m SimpleHTTPServer 80`
 
 ## Search files
