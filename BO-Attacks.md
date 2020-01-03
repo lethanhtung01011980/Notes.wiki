@@ -19,3 +19,7 @@ In Kali, to use the below mode in GDB to make the process debug the forked proce
 ## Socket reuse
 In case the firewall blocks outgoing connection
 * https://d3fa1t.ninja/2017/09/17/linux-x86-one-way-shellcode-socket-reuse/
+
+## Exploit payload framework
+To write payload program fast
+* https://github.com/lethanhtung01011980/pwntools
