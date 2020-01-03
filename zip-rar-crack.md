@@ -1,0 +1,12 @@
+## Goals
+8 To crack password of zip and rar files
+
+## Crack zip
+* cd /usr/share/wordlists
+* gunzip rockyou.txt.gz
+* fcrackzip -u -D -p '/usr/share/wordlists/rockyou.txt' bank-account.zip
+* unzip bank-account.zip
+
+## Crack rar
+* `rar2john keys.rar > keys.hash`
+* `john keys.hash --wordlist=wordlist.txt`
