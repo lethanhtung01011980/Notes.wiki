@@ -45,6 +45,7 @@
 #### [4.4.1 Password file](https://github.com/lethanhtung01011980/Notes/wiki/Password-file)
 #### [4.4.2 Brute force networked services](https://github.com/lethanhtung01011980/Notes/wiki/Brute-force-networked-services)
 #### [4.4.3 Password hash attack](https://github.com/lethanhtung01011980/Notes/wiki/Password-hash-attack)
+#### [4.4.4 Zip and rar password crack](https://github.com/lethanhtung01011980/Notes/wiki/zip-rar-crack)
 
 ### 4.5 Buffer Overflow
 #### [4.5.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
