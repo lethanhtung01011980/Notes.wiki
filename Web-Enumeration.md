@@ -1,6 +1,7 @@
 ## Goals
 * Search for hidden urls
 * Look for HTTP codes: 200,204,301,302,307,401,403
+* **Common directory list: /usr/share/wordlists/dirb/common.txt**
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 * https://blog.bssi.fr/evaluation-des-performances-doutils-de-bruteforce-url/
 
