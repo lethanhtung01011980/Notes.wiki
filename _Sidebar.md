@@ -49,8 +49,8 @@
 
 ### 4.5 Buffer Overflow
 #### [4.5.1 BO Attacks](https://github.com/lethanhtung01011980/Notes/wiki/BO-Attacks)
-#### [4.5.1 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
-#### [4.5.2 Linux BO](https://github.com/lethanhtung01011980/Notes/wiki/Linux-Buffer-Overflow)
+#### [4.5.2 Windows BO](https://github.com/lethanhtung01011980/Notes/wiki/Windows-Buffer-Overflow)
+#### [4.5.3 Linux BO](https://github.com/lethanhtung01011980/Notes/wiki/Linux-Buffer-Overflow)
 
 ### 4.6 Web attacks
 #### [4.6.0 Injected codes](https://github.com/lethanhtung01011980/Notes/wiki/Web-injected-codes)
