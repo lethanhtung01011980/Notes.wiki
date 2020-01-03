@@ -9,3 +9,8 @@
 * service jail stop
 * cp jail /usr/local/bin/jail
 * service jail start
+
+## To debug for Linux executable
+In Kali, to use the below mode in GDB to make the process debug the forked process
+* `(gdb) set follow-fork-mode child`
+* `(gdb) set detach-on-fork off`
