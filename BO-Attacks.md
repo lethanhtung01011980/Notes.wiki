@@ -1,5 +1,6 @@
 ## Goals
 * To exploit BO
+* Good ref: https://reboare.github.io/htb/htb-jail.html
 
 ## What to look for
 * Source code with array[xx]
