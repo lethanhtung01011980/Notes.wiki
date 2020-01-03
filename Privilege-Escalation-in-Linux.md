@@ -5,6 +5,7 @@
 ## Get more info after getting low-privilege shell
 * https://null-byte.wonderhowto.com/how-to/use-misconfigured-suid-bit-escalate-privileges-get-root-0173929/
 * `find / -user root -perm -4000 -print 2>/dev/null`
+* Check which commands can execute: `sudo -l`
 
 ## Upload scripts to victim
 * scp script.c victim_user@victim_server:/home/victim_user
