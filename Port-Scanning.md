@@ -8,6 +8,7 @@
 ## Nmap scan
 Scan all ports
 * `nmap -p- victim_ip`
+* **`nmap -p- -T4 -A -v victim-ip`** : All ports, OS, version detection with faster speed.
 
 Get IPs
 * `nmap -v -sn x.x.x.11-254 -oG ping-sweep.txt`
