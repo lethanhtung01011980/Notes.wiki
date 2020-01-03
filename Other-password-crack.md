@@ -10,3 +10,7 @@
 ## Crack rar
 * `rar2john keys.rar > keys.hash`
 * `john keys.hash --wordlist=wordlist.txt`
+
+## Crack weak public key
+* https://github.com/lethanhtung01011980/RsaCtfTool
+* `RsaCtfTool.py --publickey ./rootauthorizedsshkey.pub --private`
