@@ -15,3 +15,7 @@
 In Kali, to use the below mode in GDB to make the process debug the forked process
 * `(gdb) set follow-fork-mode child`
 * `(gdb) set detach-on-fork off`
+
+## Socket reuse
+In case the firewall blocks outgoing connection
+* https://d3fa1t.ninja/2017/09/17/linux-x86-one-way-shellcode-socket-reuse/
