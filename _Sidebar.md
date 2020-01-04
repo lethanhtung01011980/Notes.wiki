@@ -73,7 +73,8 @@
 
 ### 6.2 Escalate in Linux
 #### [6.2.1 Overview](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
-#### [6.2.3 Escape restricted shell](https://github.com/lethanhtung01011980/Notes/wiki/Escape-restricted-shell)
+#### [6.2.2 Escape restricted shell](https://github.com/lethanhtung01011980/Notes/wiki/Escape-restricted-shell)
+#### [6.2.3 Escalate steps](https://github.com/lethanhtung01011980/Notes/wiki/Linux-escalate-steps)
 
 ## 7. Access and further attacks
 ### [7.1 Access servers and get proofs](https://github.com/lethanhtung01011980/Notes/wiki/Access-servers-and-get-proofs)
