@@ -1,5 +1,6 @@
 # Goal
 * Search for open ports and public services
+* More on Nmap scan: https://github.com/lethanhtung01011980/Notes/wiki/Port-Scanning
 
 ## Scan for OS
 * Seldom have good result: nmap -O -Pn victim_ip
