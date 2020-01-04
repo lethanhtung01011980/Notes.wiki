@@ -10,7 +10,7 @@ Methods
 To use setuid
 * Sample code https://github.com/lethanhtung01011980/Notes/blob/master/runAsOtherLinuxUser.c
 * su - frank
-* vim setuid.c
-* gcc setuid.c -o setuid
-* chmod u+s setuid
-* In victim PC, ./ setuid
+* vim runAsOtherLinuxUser.c
+* gcc runAsOtherLinuxUser.c -o runAsOtherLinuxUser
+* chmod u+s runAsOtherLinuxUser
+* In victim PC, ./ runAsOtherLinuxUser
