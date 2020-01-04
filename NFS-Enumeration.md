@@ -2,7 +2,7 @@
 * To scan for NFS share
 
 ## To scan all NFS info
-* `nmap -sV --script=nfs* victim-ip`
+* `nmap -sV --script=nfs* victim-ip -T4`
 
 ## Enumerate NFS share
 * `nmap -sV --script=nfs-ls victim-ip`
