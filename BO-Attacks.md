@@ -12,9 +12,12 @@
 * service jail start
 
 ## To debug for Linux executable
-In Kali, to use the below mode in GDB to make the process debug the forked process
+In Kali, to use the below mode in GDB to make the process debug the forked process (optionally). "jail" is the executable to run.
+* `gdb jail`
+* `info inferiors`
 * `(gdb) set follow-fork-mode child`
 * `(gdb) set detach-on-fork off`
+* `run`
 
 ## Socket reuse (Optional)
 In case the firewall blocks outgoing connection
