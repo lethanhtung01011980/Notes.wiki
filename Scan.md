@@ -2,7 +2,7 @@
 * Search for open ports and public services
 * More on Nmap scan: https://github.com/lethanhtung01011980/Notes/wiki/Port-Scanning
 
-## Quick scan
+## Quick scan ALL ports!!!
 * **`nmap -p- -T4 -A -v victim-ip`**
 
 ## Scan for OS
