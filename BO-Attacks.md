@@ -13,6 +13,7 @@
 
 ## To debug for Linux executable
 In Kali, to use the below mode in GDB to make the process debug the forked process (optionally). "jail" is the executable to run.
+* https://web.eecs.umich.edu/~sugih/pointers/summary.html
 * `gdb jail`
 * `info inferiors`
 * `(gdb) set follow-fork-mode child`
