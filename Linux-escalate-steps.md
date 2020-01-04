@@ -16,4 +16,7 @@ To use setuid
 * In victim PC, ./ runAsOtherLinuxUser
 
 ## From user to root
-* To check sudo persmission: sudo -l
+* To if can run sudo with "NOPASSWD": sudo -l
+* `User frank may run the following commands on this host:`
+* `   (frank) NOPASSWD: /opt/logreader/logreader.sh`
+* `   (adm) NOPASSWD: /usr/bin/rvim /var/www/html/jailuser/dev/jail.c`
