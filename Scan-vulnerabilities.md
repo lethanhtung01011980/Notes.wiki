@@ -5,7 +5,7 @@
 * https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator
 
 ## Scan all vuln
-* **`nmap -v --script=vuln victim-ip`**
+* **`nmap -v --script=vuln victim-ip -T4`** 
 
 ## Scan all exploits
 * **nmap -v --script exploit -Pn x.x.x.1-254 -oG exploit-sweep.txt**
