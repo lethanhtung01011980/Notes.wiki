@@ -14,3 +14,6 @@ To use setuid
 * gcc runAsOtherLinuxUser.c -o runAsOtherLinuxUser
 * chmod u+s runAsOtherLinuxUser
 * In victim PC, ./ runAsOtherLinuxUser
+
+## From user to root
+* To check sudo persmission: sudo -l
