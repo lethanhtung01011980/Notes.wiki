@@ -6,7 +6,9 @@
 * `showmount -e victim-ip`
 
 ## Check for no_all_squash
-By enabling the root_squash we can’t just get root privileges on the remote filesystem. However, no_all_squash is enabled we can be authorized as any other user.
+By enabling the root_squash, we can’t just get root privileges on the remote filesystem. 
+
+However, no_all_squash is enabled we can be authorized as any other user.
 * If already in the system: `cat exports`
 * `/var/nfsshare *(rw,sync,root_squash,no_all_squash)`
 * `/opt *(rw,sync,root_squash,no_all_squash)`
