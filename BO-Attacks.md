@@ -23,11 +23,3 @@ In case the firewall blocks outgoing connection
 ## Exploit payload framework
 To write payload program fast and return shell to the same socket.
 * https://github.com/lethanhtung01011980/pwntools
-
-## Escalate
-### Linux
-From nobody to normal user via setuid https://github.com/lethanhtung01011980/Notes/blob/master/runAsOtherLinuxUser.c
-* su - frank
-* vim setuid.c
-* gcc setuid.c -o setuid
-* chmod u+s setuid
