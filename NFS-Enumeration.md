@@ -1,6 +1,9 @@
 ## Goals
 * To scan for NFS share
 
+## To scan all NFS info
+* `nmap -sV --script=nfs victim-ip`
+
 ## Enumerate NFS share
 * `nmap -sV --script=nfs-ls victim-ip`
 * `showmount -e victim-ip`
