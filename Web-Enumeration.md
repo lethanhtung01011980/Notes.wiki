@@ -22,7 +22,7 @@
 ## gobuster - fast - need word file
 * To search for hidden urls
 * Can enumerate on DNS subdomains
-* `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip`
+* `gobuster dir -w /usr/share/wordlists/dirb/common.txt -o victim-output.txt -u http://victim-ip -t 20`
 * -t num-threads
 
 ## Uniscan - fast - no need word file
