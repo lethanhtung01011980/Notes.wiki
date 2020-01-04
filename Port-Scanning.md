@@ -2,7 +2,7 @@
 * --min-parallelism, --max-parallelism
 
 ## Quick scan ALL ports!!!
-* **`nmap -p- -T4 -A -v victim-ip`**
+* **`nmap -p- -T4 -A -v victim-ip`** <======= MUST DO THIS FIRST
 
 ## Scanning
 * TCP Scanning: `nc -nvv -w 1 -z x.x.x.x 3388-3390`
