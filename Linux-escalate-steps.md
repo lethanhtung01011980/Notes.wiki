@@ -13,3 +13,4 @@ To use setuid
 * vim setuid.c
 * gcc setuid.c -o setuid
 * chmod u+s setuid
+* In victim PC, ./ setuid
