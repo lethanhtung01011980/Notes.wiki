@@ -12,3 +12,8 @@ However, no_all_squash is enabled we can be authorized as any other user.
 * If already in the system: `cat exports`
 * `/var/nfsshare *(rw,sync,root_squash,no_all_squash)`
 * `/opt *(rw,sync,root_squash,no_all_squash)`
+
+## Mount NFS
+To create user with uid and gid as owner of NFS folder in Victim PC.
+* mkdir /tmp/nfsshare
+* mount -t nfs 10.10.10.34:/var/nfsshare /tmp/nfsshare
