@@ -1,6 +1,9 @@
 ## Goals
 * To scan for NFS share
 
+## Install client
+* apt-get install nfs-common
+
 ## To scan all NFS info
 * `nmap -sV --script=nfs* victim-ip -T4`
 
