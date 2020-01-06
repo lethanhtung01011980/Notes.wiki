@@ -10,3 +10,7 @@
 * Sample code: https://raw.githubusercontent.com/lethanhtung01011980/Notes/master/pwn_sample.py
 * wget https://raw.githubusercontent.com/lethanhtung01011980/Notes/master/pwn_sample.py
 * python pwn_sample.py
+
+`payload = "A"*28 + struct.pack("<I",0xffffd610 + 32) + shellcode`
+* `< little-endian`
+* `> big-endian`
