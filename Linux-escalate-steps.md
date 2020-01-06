@@ -23,4 +23,5 @@ To if can run sudo with "NOPASSWD" aka as **root**: sudo -l
 
 Or run LinEnum
 * https://github.com/rebootuser/LinEnum
+* wget https://github.com/rebootuser/LinEnum/blob/master/LinEnum.sh
 * ./LinEnum.sh -t
