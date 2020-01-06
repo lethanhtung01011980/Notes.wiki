@@ -20,3 +20,7 @@ To if can run sudo with "NOPASSWD" aka as **root**: sudo -l
 * `User frank may run the following commands on this host:`
 * `   (frank) NOPASSWD: /opt/logreader/logreader.sh`
 * `   (adm) NOPASSWD: /usr/bin/rvim /var/www/html/jailuser/dev/jail.c`
+
+Or run LinEnum
+* https://github.com/rebootuser/LinEnum
+* ./LinEnum.sh -t
