@@ -1,6 +1,9 @@
 # Sidebar
 ## [HOME](https://github.com/lethanhtung01011980/Notes/wiki)
 
+## 0. Tools
+### [0.1 Useful tools](https://forums.offensive-security.com/showthread.php?5961-List-of-Recommended-Tools)
+
 ## 1. Scan Info
 ### [1.1 nmnap Scan](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 #### [1.1.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
