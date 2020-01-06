@@ -35,3 +35,4 @@ To write payload program fast and return shell to the same socket.
 
 ## Pattern
 * `/usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 50`
+* EIP Address is at 0x62413961 `/usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l 50 -q 0x62413961`
