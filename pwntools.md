@@ -18,4 +18,5 @@
 * I: unsigned int
 
 `payload = "A"*28 + p32(0xffffd610) + shellcode`
+* OR struct.pack("<I",0xffffd610 + 32)
 * p32: 32 bit?
