@@ -21,7 +21,9 @@ In Kali, to use the below mode in GDB to make the process debug the forked proce
 * `info inferiors`
 * `(gdb) set follow-fork-mode child`
 * `(gdb) set detach-on-fork off`
-* `run`
+* `break 22`
+* `run &`
+* `continue &`
 
 ## Socket reuse (Optional)
 In case the firewall blocks outgoing connection
