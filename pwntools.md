@@ -16,3 +16,6 @@
 * `< little-endian`
 * `> big-endian`
 * I: unsigned int
+
+`payload = "A"*28 + p32(0xffffd610) + shellcode`
+* p32: 32 bit?
