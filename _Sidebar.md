@@ -1,9 +1,6 @@
 # Sidebar
 ## [HOME](https://github.com/lethanhtung01011980/Notes/wiki)
 
-## 0. Tools
-### [0.1 Useful tools](https://forums.offensive-security.com/showthread.php?5961-List-of-Recommended-Tools)
-
 ## 1. Scan Info
 ### [1.1 nmnap Scan](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
 #### [1.1.1 nmnap scripts](https://github.com/lethanhtung01011980/Notes/wiki/nmap-scripts)
@@ -111,8 +108,10 @@
 ### [10.7 TCPDump](https://github.com/lethanhtung01011980/Notes/wiki/tcpdump)
 
 ## 11. Thirdparty scripts
-### [11.1 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
-### [11.2 Impacket MS17-010](https://github.com/lethanhtung01011980/Notes/wiki/impacket_ms17_010)
+### [11.1 Useful tools](https://forums.offensive-security.com/showthread.php?5961-List-of-Recommended-Tools)
+### [11.2 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
+### [11.3 Impacket MS17-010](https://github.com/lethanhtung01011980/Notes/wiki/impacket_ms17_010)
+### [11.4 pwntools](https://github.com/lethanhtung01011980/Notes/wiki/pwntools)
 
 ## [12. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 ## [14. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
