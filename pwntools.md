@@ -12,5 +12,6 @@
 * python pwn_sample.py
 
 `payload = "A"*28 + struct.pack("<I",0xffffd610 + 32) + shellcode`
+* https://docs.python.org/2/library/struct.html
 * `< little-endian`
 * `> big-endian`
