@@ -35,4 +35,4 @@ If see "Vim: Warning: Output is not to a terminal"
 Or run LinEnum
 * https://github.com/rebootuser/LinEnum
 * wget https://github.com/rebootuser/LinEnum/blob/master/LinEnum.sh
-* ./LinEnum.sh -t
+* `./LinEnum.sh -t -r LinEnumRpt`
