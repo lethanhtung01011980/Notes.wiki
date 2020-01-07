@@ -14,6 +14,7 @@ To use setuid
 * gcc runAsOtherLinuxUser.c -o runAsOtherLinuxUser
 * chmod u+s runAsOtherLinuxUser
 * In victim PC, ./runAsOtherLinuxUser
+* **We can edit /etc/passwd to change the uid and gid for a user**
 
 ## From user to root
 To if can run sudo with "NOPASSWD" aka as **root**: 
