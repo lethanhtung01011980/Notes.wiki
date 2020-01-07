@@ -13,7 +13,8 @@
 
 ## Crack rar
 * `rar2john keys.rar > keys.hash`
-* `john keys.hash --wordlist=wordlist.txt`
+* `john --wordlist=jail-wlist.txt keys.hash` OR `john --format=rar --wordlist=jail-wlist.txt keys.hash`
+* `john --show keys.hash`
 
 ## Crack weak public key
 * https://github.com/lethanhtung01011980/RsaCtfTool
