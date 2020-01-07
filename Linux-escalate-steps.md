@@ -22,6 +22,9 @@ To if can run sudo with "NOPASSWD" aka as **root**:
 * `   (frank) NOPASSWD: /opt/logreader/logreader.sh`
 * `   (adm) NOPASSWD: /usr/bin/rvim /var/www/html/jailuser/dev/jail.c`
 
+If see "Vim: Warning: Output is not to a terminal"
+* Type `ZQ`
+
 Or run LinEnum
 * https://github.com/rebootuser/LinEnum
 * wget https://github.com/rebootuser/LinEnum/blob/master/LinEnum.sh
