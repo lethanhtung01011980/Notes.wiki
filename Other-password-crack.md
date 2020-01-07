@@ -19,7 +19,9 @@
 
 ## Crack weak public key
 * https://github.com/lethanhtung01011980/RsaCtfTool
+* `wget wget https://raw.githubusercontent.com/Ganapati/RsaCtfTool/master/RsaCtfTool.py`
 * `RsaCtfTool.py --publickey ./rootauthorizedsshkey.pub --private > root.key`
 * `ssh root@victim-ip -i root.key`
+
 ## Cryptogram solver
 * To solve simple crypttogram: https://quipqiup.com/
