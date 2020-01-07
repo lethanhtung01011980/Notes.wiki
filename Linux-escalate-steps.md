@@ -13,7 +13,7 @@ To use setuid
 * vim runAsOtherLinuxUser.c
 * gcc runAsOtherLinuxUser.c -o runAsOtherLinuxUser
 * chmod u+s runAsOtherLinuxUser
-* In victim PC, ./ runAsOtherLinuxUser
+* In victim PC, ./runAsOtherLinuxUser
 
 ## From user to root
 To if can run sudo with "NOPASSWD" aka as **root**: sudo -l
