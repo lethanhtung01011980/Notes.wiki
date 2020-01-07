@@ -22,4 +22,5 @@ However, no_all_squash is enabled we can be authorized as any other user.
 ## Mount NFS
 To create user with uid and gid as owner of NFS folder in Victim PC.
 * mkdir /tmp/nfsshare
-* mount -t nfs victim-ip:/var/nfsshare /tmp/nfsshare
+* mount -t nfs -o vers=3 victim-ip:/var/nfsshare /tmp/nfsshare
+* NFS ver 3 don't have authentication.
