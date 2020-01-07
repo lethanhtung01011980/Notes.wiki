@@ -24,6 +24,7 @@ To install in Kali
 * `git clone https://github.com/Ganapati/RsaCtfTool.git`
 * `cd RsaCtfTool`
 * `sudo apt-get install libgmp3-dev libmpc-dev`
+* `apt-get install python3-venv`
 * `python3 -m venv .`
 * `. bin/activate`
 * `pip install -r "requirements.txt"`
