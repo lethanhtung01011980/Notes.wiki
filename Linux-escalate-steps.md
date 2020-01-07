@@ -17,8 +17,10 @@ To use setuid to execute as a user
 * **We can edit /etc/passwd to change the uid and gid for a user**
 
 Try to generate ssh key to login as a user
-* In attacker, ssh-keygen to generate private / public key
+* root is attacker user in Kali. frank is victim user in victim PC.
+* In attacker, ssh-keygen to generate private / public key with `id-frank` file name.
 * Copy public key of attackers to victim's `/home/frank/.ssh/authorized_keys`
+* Attacker to login as frank: `ssh -i /root/.ssh id-frank frank@victim-ip`
 
 ## From user to root
 To if can run sudo with "NOPASSWD" aka as **root**: 
