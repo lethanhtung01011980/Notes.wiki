@@ -7,7 +7,7 @@ Methods
 * Can attack using user with same uid and gid as with victim uer in victim PC
 * Via NFS root_squash,no_all_squash
 
-To use setuid
+To use setuid to execute as a user
 * Sample code https://github.com/lethanhtung01011980/Notes/blob/master/runAsOtherLinuxUser.c
 * su - frank
 * vim runAsOtherLinuxUser.c
@@ -15,6 +15,10 @@ To use setuid
 * chmod u+s runAsOtherLinuxUser
 * In victim PC, ./runAsOtherLinuxUser
 * **We can edit /etc/passwd to change the uid and gid for a user**
+
+Try to generate ssh key to login as a user
+* In attacker, ssh-keygen to generate private / public key
+* Copy public key of attackers to victim's `/home/frank/.ssh/authorized_keys`
 
 ## From user to root
 To if can run sudo with "NOPASSWD" aka as **root**: 
