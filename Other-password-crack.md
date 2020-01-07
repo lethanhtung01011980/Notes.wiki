@@ -15,6 +15,7 @@
 * `rar2john keys.rar > keys.hash`
 * `john --wordlist=jail-wlist.txt keys.hash` OR `john --format=rar --wordlist=jail-wlist.txt keys.hash`
 * `john --show keys.hash`
+* To unrar: unrar x keys.rar
 
 ## Crack weak public key
 * https://github.com/lethanhtung01011980/RsaCtfTool
