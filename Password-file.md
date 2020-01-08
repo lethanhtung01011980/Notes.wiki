@@ -1,6 +1,7 @@
 ## Goals
 * Already had shell
 * To get passwords and password hashes
+* Tomcat sample user-pass: https://raw.githubusercontent.com/danielmiessler/SecLists/master/Passwords/Default-Credentials/tomcat-betterdefaultpasslist.txt
 
 ## 1. Generate random password files to bruce force
 No shell or remote code execution yet.
