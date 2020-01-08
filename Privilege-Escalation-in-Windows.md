@@ -1,5 +1,6 @@
 # Goal:
 * To get admin / root privilege in Windows
+* Schedule task file is at C:\Windows\Tasks => `icacls C:\Windows\Tasks`
 
 ## Refences
 * https://guif.re/windowseop
