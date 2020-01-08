@@ -33,7 +33,7 @@
 ### [3.2 Create reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload)
 ### [3.3 Upload reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Upload-reverse-shell-payload)
 ### [3.4 Execute reverse shell payload](https://github.com/lethanhtung01011980/Notes/wiki/Execute-reverse-shell-payload)
-### [3.5 PowerShell ReverseShell](https://github.com/lethanhtung01011980/Notes/wiki/Pơwershell-reverse)
+### [3.5 PowerShell Reverse Shell](https://github.com/lethanhtung01011980/Notes/wiki/Pơwershell-reverse)
 
 ## 4. Exploits
 ### [4.1 Use exploit scripts](https://github.com/lethanhtung01011980/Notes/wiki/Use-exploit-scripts)
