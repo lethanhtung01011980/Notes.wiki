@@ -37,3 +37,6 @@ To install in Kali
 
 ## Cryptogram solver
 * To solve simple crypttogram: https://quipqiup.com/
+
+## Online hash crack
+* https://hashkiller.co.uk/Cracker
