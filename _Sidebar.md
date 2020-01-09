@@ -27,6 +27,7 @@
 #### [2.2.4 VBScript](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-VBScript)
 #### [2.2.5 PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-PowerShell)
 #### [2.2.6 Debug.exe](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-Debug)
+#### [2.2.7 Base64](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-base64)
 
 ## 3. Get Reverse Shell
 ### [3.1 Create reverse shell listener](https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-listener)
