@@ -2,6 +2,12 @@
 * From nobody to user
 * From User to root
 
+## LinEnum to check vulnerability
+Already have shell access
+* https://github.com/rebootuser/LinEnum
+* `wget https://github.com/rebootuser/LinEnum/blob/master/LinEnum.sh`
+* `./LinEnum.sh -t -r LinEnumRpt`
+
 ## From nobody to normal user 
 Methods
 * Can attack using user with same uid and gid as with victim uer in victim PC
