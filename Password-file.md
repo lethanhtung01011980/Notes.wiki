@@ -45,6 +45,8 @@ Use "type" to view the file
 * /usr/share/wce/wce64.exe
 * /usr/share/wce/wce-universial.exe
 * To dump cleartext passwords: `wce-universial.exe -w`
+* To list all the hashes of all users: `wce32.exe -h`
+* Retrieving the NTLM hash: `wce32.exe -g <password>`
 
 
 
