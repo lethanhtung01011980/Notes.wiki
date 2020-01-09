@@ -1,3 +1,7 @@
+## Goals
+* Already had admin
+* To turn off firewall for further attacks?
+
 ## Windows
 Ref:
 * https://www.windows-commandline.com/enable-disable-firewall-command-line/
