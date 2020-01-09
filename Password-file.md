@@ -10,7 +10,7 @@ Generate password file
 * Sample password files: /usr/share/wordlists/. 
 * Esp **/usr/share/wordlists/dirbuster/**
 
-* crunch min-chars max-chars allow-charset -o output.txt. `crunch 6 6 0123456789ABCDEF -o crunch1.txt`
+* **crunch min-chars max-chars allow-charset -o output.txt. `crunch 6 6 0123456789ABCDEF -o crunch1.txt`**
 * Pre-defined character-set: `crunch 4 4 -f /usr/share/crunch/charset.lst mixalpha -o crunch1.txt`
 * With fixed **Morris** at the beginning: `crunch 11 11 -o jail-wlist.txt -f /usr/share/crunch/charset.lst symbols-all -t Morris1962@ `
 
