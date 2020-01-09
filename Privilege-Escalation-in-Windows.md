@@ -40,6 +40,8 @@ Search for passwords
 
 ## Exploit file with insecure permission
 Check scheduled tasks and running processes and get related executing files. 
+* Get scheduled tasks: schtasks /query /fo LIST /v <================== FREQUENTLY USE
+* Get processes linking to sevices: tasklist /SVC  <================== FREQUENTLY USE
 
 Check the file permission executing files. Look for EVERYONE - Full permission
 * WinXP and lower: use **cacls**
