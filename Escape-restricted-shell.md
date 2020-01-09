@@ -19,4 +19,7 @@ Or
 * `nmap --interactive`
 ![image](https://user-images.githubusercontent.com/55306768/72060796-4134fa00-3307-11ea-96e9-d45662418843.png)
 
+## Vim basic
+* https://null-byte.wonderhowto.com/how-to/use-misconfigured-suid-bit-escalate-privileges-get-root-0173929/
+
 
