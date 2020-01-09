@@ -6,7 +6,7 @@
 * https://raw.githubusercontent.com/AonCyberLabs/Windows-Exploit-Suggester/master/windows-exploit-suggester.py
 * In attacker, `python windows-exploit-suggester.py --update`
 * In Victim: `systeminfo` and copy to win7sp1-systeminfo.txt
-* In attacker, `windows-exploit-suggester.py --database 2014-06-06-mssb.xlsx --systeminfo win7sp1-systeminfo.txt`
+* In attacker, `python windows-exploit-suggester.py --database 2014-06-06-mssb.xlsx --systeminfo win7sp1-systeminfo.txt`
 
 ## Refences
 * https://guif.re/windowseop
