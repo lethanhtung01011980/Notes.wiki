@@ -1,6 +1,7 @@
 ## Goals
 * To exploit BO
 * Good ref (Linux): https://reboare.github.io/htb/htb-jail.html
+* List of common BoF: https://www.vortex.id.au/2017/05/pwkoscp-stack-buffer-overflow-practice/
 
 ## What to look for
 * Source code with array[xx]
