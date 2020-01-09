@@ -19,7 +19,7 @@ Special charater placeholders
 * `crunch 8 8 -t ,@@^^%%%`: [Capital Letter] [2 x lower case letters] [2 x special chars] [3 x numeric]
 ![image](https://user-images.githubusercontent.com/55306768/71057583-c0636200-218f-11ea-810e-48b1d40ee6f7.png)
 
-## 2. Generate "guessed" password file
+## 2. Generate "guessed" / "mutated" password file
 Password profile: To get common words from website
 * Min words 6:  `cewl xyz.com -m 6 -w pwd-profile.txt`
 
