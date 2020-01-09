@@ -38,6 +38,7 @@ In case the firewall blocks outgoing connection
 ## Exploit payload framework
 To write payload program fast and return shell to the same socket.
 * https://github.com/lethanhtung01011980/pwntools
+* Sample pwn script: https://github.com/lethanhtung01011980/Notes/blob/master/pwn_sample.py
 
 ## Pattern
 * `/usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 50`
