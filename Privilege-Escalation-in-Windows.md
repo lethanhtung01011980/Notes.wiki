@@ -1,6 +1,8 @@
 # Goal:
 * To get admin / root privilege in Windows
-* Schedule task file is at C:\Windows\Tasks => `icacls C:\Windows\Tasks`
+* **Schedule task file is at C:\Windows\Tasks => `icacls C:\Windows\Tasks`**
+
+* **Tool to check Windows vulnerability*: https://raw.githubusercontent.com/AonCyberLabs/Windows-Exploit-Suggester/master/windows-exploit-suggester.py
 
 ## Refences
 * https://guif.re/windowseop
