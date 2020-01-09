@@ -27,7 +27,8 @@ In Kali, to use the below mode in GDB to make the process debug the forked proce
 * `i i`
 * `i r`
 
-* ** To find JMP ESP: `find /b <from addr>, <to addr>, 0xff, 0xe4`**
+To find JMP ESP: 
+* **`find /b <from addr>, <to addr>, 0xff, 0xe4`**
 
 ## Socket reuse (Optional)
 In case the firewall blocks outgoing connection
