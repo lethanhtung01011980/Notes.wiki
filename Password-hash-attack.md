@@ -2,7 +2,7 @@
 * To crack obtained password hash
 
 ## 1. Identify hash type
-* In Kali, `hash-identifier`
+* In Kali, **`hash-identifier`**
 * Then key in hash
 
 ## 2. Crack the hash dump
