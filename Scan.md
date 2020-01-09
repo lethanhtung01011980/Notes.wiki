@@ -18,6 +18,11 @@
 * nmap -p 10000 10.11.1.1-254 -oG webmin-sweep.txt
 * grep open webmin-sweep.txt | cut -d" " -f2
 
+## To scan for FTP with backdoor
+* ftp-proftpd-backdoor.nse
+* ftp-vsftpd-backdoor.nse
+* ftp-vuln-cve2010-4221.nse
+
 ## Scan for anonymous FTP
 * nmap -v -p 21 --script=ftp-anon.nse 10.11.1.1-254 -oG anon-ftp-sweep.txt
 * grep open anon-ftp-sweep.txt | cut -d" " -f2
