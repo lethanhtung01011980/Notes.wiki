@@ -43,7 +43,7 @@ To install in Kali
 * `apt-get install python3-dev`
 * `pip install -r "requirements.txt"`
 
-* `./RsaCtfTool.py --publickey ../rootauthorizedsshkey.pub --private > root.key`
+* `python RsaCtfTool.py --publickey ../rootauthorizedsshkey.pub --private > root.key`
 
 * `chmod 600 root.key`
 * `ssh root@victim-ip -i root.key`
