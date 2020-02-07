@@ -12,6 +12,8 @@
 * -t: number of threads => `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 -t 40 victim-ip/FUZZ`
 
 ## dirbuster - GUI
+* /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+* To check for FOLDERS first and files later
 * `dirbuster`
 ![image](https://user-images.githubusercontent.com/55306768/71583137-c10cd880-2b3f-11ea-8182-65fc279c53b7.png)
 
