@@ -9,6 +9,7 @@
 
 ## Run
 * `& "X:\FirstScript.ps1"`
+* 'cmd > powershell.exe > .\FirstScript.ps1'
 
 ## Editor
 ![image](https://user-images.githubusercontent.com/55306768/74001227-5b610700-499d-11ea-8405-de36992705d3.png)
