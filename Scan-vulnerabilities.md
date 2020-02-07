@@ -1,6 +1,9 @@
 # Goals
 * Scan vulnerabilities from open ports and public services
 
+## Search Google for software name
+* To search by images for initial ideas of attacked software
+
 ## Scan using nmapAutomator
 * https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator
 
