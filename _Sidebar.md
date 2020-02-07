@@ -117,6 +117,7 @@
 ### [11.3 Impacket MS17-010](https://github.com/lethanhtung01011980/Notes/wiki/impacket_ms17_010)
 ### [11.4 pwntools](https://github.com/lethanhtung01011980/Notes/wiki/pwntools)
 ### [11.5 PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/PowerShell)
+### [11.6 PowerSploit ](https://github.com/lethanhtung01011980/Notes/wiki/PowerSploit )
 
 ## [12. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 ## [14. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
