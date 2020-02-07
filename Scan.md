@@ -5,6 +5,7 @@
 
 ## Quick scan ALL ports!!!
 * **`nmap -p- -T4 -A -v victim-ip`** <======= MUST DO THIS FIRST
+* zenmap => Intensive scan, all TCP ports <======= OR MUST DO THIS FIRST
 
 ## Target a port !!!
 * `nmap -sC -sV -p$ports victim-ip` <========== TARGET A PORT
