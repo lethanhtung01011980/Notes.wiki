@@ -1,5 +1,6 @@
 # Sidebar
 ## [HOME](https://github.com/lethanhtung01011980/Notes/wiki)
+## [COMMON EXPLOITS](https://github.com/lethanhtung01011980/Notes/wiki/Common-exploits)
 
 ## 1. Scan Info
 ### [1.1 nmnap Scan](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
@@ -18,7 +19,7 @@
 
 ## 2. Pre-attack
 ### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Scan-vulnerabilities)
-### [2.1 OpenVAS](https://github.com/lethanhtung01011980/Notes/wiki/OpenVAS)
+### [2.2 OpenVAS](https://github.com/lethanhtung01011980/Notes/wiki/OpenVAS)
 
 ### 2.2 File transfer
 #### [2.2.1 Linux victims](https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-Linux)
