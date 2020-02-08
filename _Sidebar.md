@@ -1,6 +1,7 @@
 # Sidebar
 ## [HOME](https://github.com/lethanhtung01011980/Notes/wiki)
-## [COMMON EXPLOITS](https://github.com/lethanhtung01011980/Notes/wiki/Common-exploits)
+
+## [0. COMMON exploits](https://github.com/lethanhtung01011980/Notes/wiki/Common-exploits)
 
 ## 1. Scan Info
 ### [1.1 nmnap Scan](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
