@@ -123,6 +123,7 @@
 ### [11.4 pwntools](https://github.com/lethanhtung01011980/Notes/wiki/pwntools)
 ### [11.5 PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/PowerShell)
 ### [11.6 PowerSploit ](https://github.com/lethanhtung01011980/Notes/wiki/PowerSploit )
+### [11.7 HackTheBox ](https://github.com/lethanhtung01011980/Notes/wiki/HTB )
 
 ## [12. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 ## [14. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
