@@ -75,9 +75,10 @@
 ### 6.1 Escalate in Windows
 #### [6.1.1 Overview](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Windows)
 #### [6.1.2 EoP WinXP](https://github.com/lethanhtung01011980/Notes/wiki/EoP-for-WinXP-SP0,-SP1)
-#### [6.1.10 accesschk](https://github.com/lethanhtung01011980/Notes/wiki/accesschk)
-#### [6.1.11 sc-Service Control](https://github.com/lethanhtung01011980/Notes/wiki/sc---Service-control)
-#### [6.1.12 Add admin user](https://github.com/lethanhtung01011980/Notes/wiki/Add-admin-user)
+#### [6.1.3 accesschk](https://github.com/lethanhtung01011980/Notes/wiki/accesschk)
+#### [6.1.4 sc-Service Control](https://github.com/lethanhtung01011980/Notes/wiki/sc---Service-control)
+#### [6.1.5 Add admin user](https://github.com/lethanhtung01011980/Notes/wiki/Add-admin-user)
+#### [6.1.6 Migrate process](https://github.com/lethanhtung01011980/Notes/wiki/Migrate-windows-process)
 
 ### 6.2 Escalate in Linux
 #### [6.2.1 Overview](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
