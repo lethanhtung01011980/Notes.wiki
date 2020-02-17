@@ -10,7 +10,7 @@ In session,
 * sysinfo => Check if x64 and if meterpreter is x64
 
 Set Payload
-* x86 (default): windows/meterpreter/reverse_tcp
+* x86 (default): set payload windows/meterpreter/reverse_tcp
 * x64: set payload windows/x64/meterpreter/reverse_tcp
 
 Migrate to x64 process
