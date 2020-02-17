@@ -15,3 +15,7 @@ Set Payload
 
 Migrate to x64 process
 * In meterpreter session, `migrate [id]`
+
+Set target architecture
+* x86: set target 0
+* x64: set target 1
