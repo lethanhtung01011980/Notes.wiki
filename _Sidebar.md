@@ -125,7 +125,7 @@
 ### [11.6 PowerSploit ](https://github.com/lethanhtung01011980/Notes/wiki/PowerSploit )
 ### [11.7 HackTheBox ](https://github.com/lethanhtung01011980/Notes/wiki/HTB )
 ### [11.8 nishang PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/nishang_PS)
-### [11.9 Sherlock PowerShell](https://github.com/rasta-mouse/Sherlock_PS)
+### [11.9 Sherlock PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/Sherlock_PS)
 
 ## [12. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
 ## [14. Exam](https://github.com/lethanhtung01011980/Notes/wiki/Exam)
