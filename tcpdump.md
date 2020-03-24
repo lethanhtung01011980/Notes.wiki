@@ -1,3 +1,6 @@
+To listen on an interface
+* tcpdump - i tun0
+
 To create pcap
 * `tcpdump -s 0 port ftp or ssh -i eth0 -w mycap.pcap`
 * -s 0 will set the capture byte to its maximum i.e. 65535, after this capture file will not truncate.
