@@ -2,6 +2,7 @@
 * For those servers with Powershell
 * Link: https://github.com/samratashok/nishang
 * git clone https://github.com/samratashok/nishang
+* To open web server for download script: python -m SimpleHTTPServer 80
 
 ## Sample Usage
 Invoke-PowerShellTcp
