@@ -5,6 +5,9 @@
 * https://www.guru99.com/powershell-tutorial.html
 * https://www.tutorialspoint.com/powershell/index.htm
 
+## Directory
+* Win2012: C:\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe
+
 ## ExecutionPolicy
 ![image](https://user-images.githubusercontent.com/55306768/74001086-d0800c80-499c-11ea-9211-83c21155d7bb.png)
 
