@@ -1,6 +1,7 @@
 ## Goal
 * For those servers with Powershell
 * Link: https://github.com/samratashok/nishang
+* git clone https://github.com/samratashok/nishang
 
 ## Sample Usage
 Invoke-PowerShellTcp
