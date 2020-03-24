@@ -1,6 +1,7 @@
 ## Goals
 * Scan Vuln and CVE using PowerShell inside the target
 * https://github.com/rasta-mouse/Sherlock
+* NEWER version: **https://github.com/rasta-mouse/Watson**
 
 ## Sample usage
 * Should already in PS Shell
