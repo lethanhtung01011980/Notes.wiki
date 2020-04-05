@@ -5,6 +5,10 @@ Ref:
 Windows 2003+
 * Enable Remote Desktop: `reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f`
 
+Windows 2012
+* Enable Remote Desktop: `reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f`
+* Turn off firewall: `netsh advfirewall set allprofiles state off`
+
 ## SSH
 * systemctl ssh enable
 * service enable ssh
