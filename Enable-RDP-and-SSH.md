@@ -7,8 +7,8 @@ Windows 2003+
 
 Windows 2012
 * Enable Remote Desktop: `reg add "HKLM\SYSTEM\CurrentControlSet\Control\Terminal Server" /v fDenyTSConnections /t REG_DWORD /d 0 /f`
-* Enable Remote Desktop (without Network Authentication) : `reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v UserAuthentication /t REG_DWORD /d 0 /f`
-* Turn off firewall: `netsh advfirewall set allprofiles state off`
+* **Enable Remote Desktop (without Network Authentication) : `reg add "HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Control\Terminal Server\WinStations\RDP-Tcp" /v UserAuthentication /t REG_DWORD /d 0 /f`**
+* **Turn off firewall: `netsh advfirewall set allprofiles state off`**
 
 ## SSH
 * systemctl ssh enable
