@@ -2,6 +2,7 @@
 * Already had admin privilege
 
 ## 1. Check if has admin privilege
+* net user newuser newpass /add
 * mkdir C:\test
 
 ## 2A. If having a SYSTEM SHELL
