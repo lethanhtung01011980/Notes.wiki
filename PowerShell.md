@@ -24,5 +24,11 @@
 * `& "X:\FirstScript.ps1"`
 * 'cmd > powershell.exe > .\FirstScript.ps1'
 
+## Run CMD in PowerShell
+* PS > "dir | cmd"
+* `"net user newuser2 Password123 /add" | cmd`
+* `"net localgroup administrators newuser2 /add" | cmd`
+* `"netsh advfirewall set allprofiles state off" | cmd`
+
 ## Editor
 ![image](https://user-images.githubusercontent.com/55306768/74001227-5b610700-499d-11ea-8405-de36992705d3.png)
