@@ -42,6 +42,7 @@ Ref: https://www.guru99.com/powershell-tutorial.html
 * Create file: `New-Item "D:\hello2.ps1" -ItemType File`
 * Write to file: `Set-Content "D:\hello2.ps1" 'Welcome to TutorialsPoint'`
 * Read from file: `Get-Content "D:\hello2.ps1"`
+* Get current location: `Get-Location`
 
 Invoke a command
 * $Command = 'Get-Process'
