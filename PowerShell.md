@@ -39,7 +39,7 @@
 Ref: https://www.guru99.com/powershell-tutorial.html
 * Create folder: `New-Item -Path 'X:\Guru99' -ItemType Directory`
 * Echo: `Write-Host "Hello, Kevin"`
-* Create file: `New-Item "D:\hello2.ps1"`
+* Create file: `New-Item "D:\hello2.ps1" -ItemType File`
 * Write to file: `Set-Content "D:\hello2.ps1" 'Welcome to TutorialsPoint'`
 * Read from file: `Get-Content "D:\hello2.ps1"`
 
