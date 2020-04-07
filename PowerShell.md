@@ -43,5 +43,9 @@ Ref: https://www.guru99.com/powershell-tutorial.html
 * Write to file: `Set-Content "D:\hello2.ps1" 'Welcome to TutorialsPoint'`
 * Read from file: `Get-Content "D:\hello2.ps1"`
 
+Invoke a command
+* $Command = 'Get-Process'
+* Invoke-Expression $Command 
+
 ## Tutorial
 * Tutorial: https://www.tutorialspoint.com/powershell/index.htm
