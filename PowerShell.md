@@ -34,4 +34,5 @@
 ![image](https://user-images.githubusercontent.com/55306768/74001227-5b610700-499d-11ea-8405-de36992705d3.png)
 
 ## Common commands
+Ref: https://www.guru99.com/powershell-tutorial.html
 * Create folder: `New-Item -Path 'X:\Guru99' -ItemType Directory`
