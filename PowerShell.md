@@ -46,6 +46,7 @@ Ref: https://www.guru99.com/powershell-tutorial.html
 Invoke a command
 * $Command = 'Get-Process'
 * Invoke-Expression $Command 
+* IEX $Command
 
 ## Tutorial
 * Tutorial: https://www.tutorialspoint.com/powershell/index.htm
