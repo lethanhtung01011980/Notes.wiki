@@ -52,3 +52,4 @@ Invoke a command
 ## Tutorial
 * Tutorial: https://www.tutorialspoint.com/powershell/index.htm
 * Special variables: https://www.tutorialspoint.com/powershell/powershell_special_variables.htm
+* String: `@"This is a string"@`
