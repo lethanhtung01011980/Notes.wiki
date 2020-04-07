@@ -24,6 +24,7 @@
 * `.\FirstScript.ps1`
 * `& "X:\FirstScript.ps1"`
 * 'cmd > powershell.exe > .\FirstScript.ps1'
+* In cmd, **`powershell.exe .\hello.ps1`**
 
 ## Run CMD in PowerShell
 * PS > "dir" | cmd
