@@ -38,3 +38,6 @@
 ## Common commands
 Ref: https://www.guru99.com/powershell-tutorial.html
 * Create folder: `New-Item -Path 'X:\Guru99' -ItemType Directory`
+
+## Tutorial
+* Tutorial: https://www.tutorialspoint.com/powershell/index.htm
