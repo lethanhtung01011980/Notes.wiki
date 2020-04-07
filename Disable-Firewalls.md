@@ -10,7 +10,7 @@ Ref:
 Windows 10 / Windows 8/ Windows 7 / Server 2008 /Vista/Server 2012:
 * Turn off for all: **netsh advfirewall set  allprofiles state off**
 * Turn on for all: netsh advfirewall set  allprofiles state on
-* In powershell, to turn all ** `PS > Set-NetFirewallProfile -Profile Domain,Public,Private -Enabled False` **
+* In powershell, to turn all **`PS > Set-NetFirewallProfile -Profile Domain,Public,Private -Enabled False`**
 
 Older Windows versions – XP / Server 2003:
 * Turn off firewall: netsh firewall set opmode mode=DISABLE
