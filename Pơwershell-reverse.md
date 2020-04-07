@@ -1,5 +1,6 @@
 ## Goals
 * Get reverse shell using PowerShell
+* More here: https://github.com/lethanhtung01011980/Notes/wiki/nishang_PS
 
 ## Steps
 In Attacker PC
