@@ -11,6 +11,7 @@ Don't have root/SYSTEM privilege yet. Already have hash of password via LFI or R
 ### 2.1 Crach any hash (with known hash type)
 * Already known hash type in step 1.
 * http://pentestmonkey.net/cheat-sheet/john-the-ripper-hash-formats
+* Local stored format: https://github.com/lethanhtung01011980/Notes/wiki/john
 * **`john --fork=25 --wordlist=/usr/share/wordlists/rockyou.txt --format=raw-sha1 10.10.10.11.hash`**
 
 Need to put a * in front of hash for mysql-sha1?
