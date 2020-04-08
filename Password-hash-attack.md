@@ -11,7 +11,9 @@ Don't have root/SYSTEM privilege yet. Already have hash of password via LFI or R
 ### 2.1 Crach any hash (with known hash type)
 * Already known hash type in step 1.
 * http://pentestmonkey.net/cheat-sheet/john-the-ripper-hash-formats
-* john --format=mysql-sha1 10.10.10.11.hash
+
+Need to put a * in front of hash for mysql-sha1?
+* ** `john --fork=25 --wordlist=/usr/share/wordlists/rockyou.txt --format=mysql-sha1 10.10.10.11.hash`**
 
 ### 2.2 Crack Windows hash dump
 Need to get hash dump from pwdump and fgdump
