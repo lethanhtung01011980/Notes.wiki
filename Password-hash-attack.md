@@ -24,6 +24,10 @@ Have the content of /etc/passwd and /etc/shadow in password.txt and shadow.txt
 
 * 25 nodes: john --rules --fork=25 --wordlist=/usr/share/wordlists/rockyou.txt 141-unshadow.txt
 
+### 2.3 Crack hash online
+* https://crackstation.net/
+* https://hashtoolkit.com/decrypt-hash/
+
 ## 3. Passing the hash in Windows
 NTLM/LM password hashes are not salted and remain static between sessions and copmuters
 * We copy the local administrator NTLM hash of hacked machine
