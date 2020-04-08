@@ -8,14 +8,19 @@
 ## 2. Crack the hash dump
 Don't have root/SYSTEM privilege yet. Already have hash of password via LFI or RFI.
 
-### 2.1 Crack Windows hash dump
+### 2.1 Crach any hash (with known hash type)
+* Already known hash type in step 1.
+* http://pentestmonkey.net/cheat-sheet/john-the-ripper-hash-formats
+* john --format=mysql-sha1 10.10.10.11.hash
+
+### 2.2 Crack Windows hash dump
 Need to get hash dump from pwdump and fgdump
 * pwdump from Windows: `john 127.0.0.1.pwdump`
 * Use with wordlist: `john --wordlist=/usr/share/wordlists/rockyou.txt 127.0.0.1.pwdump`
 * Use with wordlist + mutation: `john --rules --wordlist=/usr/share/wordlists/rockyou.txt
 127.0.0.1.pwdump`
 
-### 2.2 Crack Linux shadow hash
+### 2.3 Crack Linux shadow hash
 Have the content of /etc/passwd and /etc/shadow in password.txt and shadow.txt
 * Should be MD5 ($1 in /etc/shadow)
 * unshadow 141-password.txt 141-shadow.txt > 141-unshadow.txt
@@ -24,7 +29,7 @@ Have the content of /etc/passwd and /etc/shadow in password.txt and shadow.txt
 
 * 25 nodes: john --rules --fork=25 --wordlist=/usr/share/wordlists/rockyou.txt 141-unshadow.txt
 
-### 2.3 Crack hash online
+### 2.4 Crack hash online
 * https://crackstation.net/
 * https://hashtoolkit.com/decrypt-hash/
 
