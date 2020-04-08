@@ -115,6 +115,7 @@
 ### [10.5 Ncat](https://github.com/lethanhtung01011980/Notes/wiki/ncat)
 ### [10.6 Wireshark](https://github.com/lethanhtung01011980/Notes/wiki/wireshark)
 ### [10.7 TCPDump](https://github.com/lethanhtung01011980/Notes/wiki/tcpdump)
+### [10.8 John](https://github.com/lethanhtung01011980/Notes/wiki/john)
 
 ## 11. Thirdparty scripts
 ### [11.1 Useful tools](https://forums.offensive-security.com/showthread.php?5961-List-of-Recommended-Tools)
