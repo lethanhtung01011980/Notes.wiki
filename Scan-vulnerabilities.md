@@ -16,6 +16,7 @@
 
 ## Scan SMB vulnerabilities
 * `nmap -p 139,445 --script=vuln victim_ip`
+* `nmap -v $ip --script smb-os-discovery.nse`
 
 ## Scan LFI for PHP
 * git clone https://github.com/kurobeats/fimap
@@ -65,9 +66,6 @@ Ref:
 * ftp> put index.html
 * ftp> delete index.html
 * ftp> get index.html
-
-## Scan for SMB
-* nmap -v $ip --script smb-os-discovery.nse
 
 ## Check SMTP name and version
 * nc victim_ip 25
