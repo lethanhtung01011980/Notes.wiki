@@ -63,6 +63,7 @@ Ref:
 * **`ftp -p $ip`**   => Passive mode
 * ftp> ls
 * ftp> cd uploads
+* **`ftp> binary`** **MUST CHANGE TO BINARY TO UPLOAD SHELL**
 * ftp> put index.html
 * ftp> delete index.html
 * ftp> get index.html
