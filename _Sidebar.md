@@ -2,8 +2,9 @@
 ## [HOME](https://github.com/lethanhtung01011980/Notes/wiki)
 
 ## 0. COMMON exploits
-### [0.1 Windows exploits](https://github.com/lethanhtung01011980/Notes/wiki/Common-Windows-exploits)
-### [0.2 Linux exploits](https://github.com/lethanhtung01011980/Notes/wiki/Common-Linux-exploits)
+### [0.1 Linux exploits](https://github.com/lethanhtung01011980/Notes/wiki/Quick-scan)
+### [0.2 Windows exploits](https://github.com/lethanhtung01011980/Notes/wiki/Common-Windows-exploits)
+### [0.3 Linux exploits](https://github.com/lethanhtung01011980/Notes/wiki/Common-Linux-exploits)
 
 ## 1. Scan Info
 ### [1.1 nmnap Scan](https://github.com/lethanhtung01011980/Notes/wiki/Scan)
