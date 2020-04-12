@@ -132,6 +132,7 @@
 ### [11.9 Sherlock PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/Sherlock_PS)
 ### [11.10 Watson PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/Watson_PS)
 ### [11.11 Empire PowerShell](https://github.com/lethanhtung01011980/Notes/wiki/Empire_PS)
+### [11.12 Win Exp Suggester](https://github.com/lethanhtung01011980/Notes/wiki/WinExpSuggester)
 
 
 ## [12. References](https://github.com/lethanhtung01011980/Notes/wiki/References)
