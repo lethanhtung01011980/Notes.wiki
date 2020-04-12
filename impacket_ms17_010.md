@@ -9,9 +9,9 @@ To upload reverse shell payload to server with SMB vulnerabilities.
 * pip install .
 
 ## MS17-010: 
-* https://github.com/worawit/MS17-010
+* https://github.com/worawit/MS17-010 => https://github.com/helviojunior/MS17-010
 * cd exploits
-* git clone https://github.com/worawit/MS17-010
+* git clone https://github.com/worawit/MS17-010 => https://github.com/helviojunior/MS17-010
 
 ## Check if server is patched
 * cd MS17-010
