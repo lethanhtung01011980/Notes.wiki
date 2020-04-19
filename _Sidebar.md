@@ -120,6 +120,9 @@
 ### [10.7 TCPDump](https://github.com/lethanhtung01011980/Notes/wiki/tcpdump)
 ### [10.8 John](https://github.com/lethanhtung01011980/Notes/wiki/john)
 
+### [10.9 Access DB mdbtools](https://github.com/lethanhtung01011980/Notes/wiki/Access-db-mdbtools)
+### [10.10 Email readpst](https://github.com/lethanhtung01011980/Notes/wiki/Email-readpst)
+
 ## 11. Thirdparty scripts
 ### [11.1 Useful tools](https://forums.offensive-security.com/showthread.php?5961-List-of-Recommended-Tools)
 ### [11.2 nmapAutomator](https://github.com/lethanhtung01011980/Notes/wiki/nmapAutomator)
