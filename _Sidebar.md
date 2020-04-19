@@ -122,6 +122,7 @@
 
 ### [10.9 Access DB mdbtools](https://github.com/lethanhtung01011980/Notes/wiki/Access-db-mdbtools)
 ### [10.10 Email readpst](https://github.com/lethanhtung01011980/Notes/wiki/Email-readpst)
+### [10.11 Unzip 7z](https://github.com/lethanhtung01011980/Notes/wiki/Unzip-7z)
 
 ## 11. Thirdparty scripts
 ### [11.1 Useful tools](https://forums.offensive-security.com/showthread.php?5961-List-of-Recommended-Tools)
