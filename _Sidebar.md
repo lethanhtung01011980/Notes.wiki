@@ -82,6 +82,7 @@
 #### [6.1.4 sc-Service Control](https://github.com/lethanhtung01011980/Notes/wiki/sc---Service-control)
 #### [6.1.5 Add admin user](https://github.com/lethanhtung01011980/Notes/wiki/Add-admin-user)
 #### [6.1.6 Migrate process](https://github.com/lethanhtung01011980/Notes/wiki/Migrate-windows-process)
+#### [6.1.7 Runas attack](https://github.com/lethanhtung01011980/Notes/wiki/Runas-attack)
 
 ### 6.2 Escalate in Linux
 #### [6.2.1 Overview](https://github.com/lethanhtung01011980/Notes/wiki/Privilege-Escalation-in-Linux)
