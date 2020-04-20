@@ -14,5 +14,8 @@ Get master key
 
 Get credentials
 * `credentials stored in %appdata%\Microsoft\Credentials\<credentials>`
+* `C:\Users\security\AppData\Roaming\Microsoft\Credentials>certutil -encode 51AB168BE4BDB3A603DADE4F8CA81290 C:\temp\pipi`
+* `C:\Users\security\AppData\Roaming\Microsoft\Credentials>type C:\temp\pipi`
+
 
 
