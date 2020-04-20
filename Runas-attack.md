@@ -6,4 +6,4 @@
 ## Sample usages
 * Ref: https://snowscan.io/htb-writeup-access/#
 * List saved vaults: `vaultcmd /list`
-* List saved creds in saved vaults: `vaultcmd /listcreds:"Windows Vault"`
+* List saved creds in saved vaults: `vaultcmd /listcreds:"Windows Vault"` => Check if having Administrator in saved creds
