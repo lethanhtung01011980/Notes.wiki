@@ -9,5 +9,6 @@
 * `C:\Users\security\AppData\Roaming\Microsoft\Protect\S-1-5-21-953262931-566350628-63446256-1001>dir /a`
 * Encode to base64 to easy copy: `C:\Users\security\AppData\Roaming\Microsoft\Protect\S-1-5-21-953262931-566350628-63446256-1001>certutil -encode 0792c32e-48a5-4fe3-8b43-d93d64590580 C:\temp\caca`
 * Read base64 to easy copy: `C:\Users\security\AppData\Roaming\Microsoft\Protect\S-1-5-21-953262931-566350628-63446256-1001>type C:\temp\caca`
+* `credentials stored in %appdata%\Microsoft\Credentials\<credentials>`
 
 
