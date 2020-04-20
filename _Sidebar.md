@@ -56,7 +56,8 @@
 #### [4.4.1 Password file / hash](https://github.com/lethanhtung01011980/Notes/wiki/Password-file)
 #### [4.4.2 Brute force networked services](https://github.com/lethanhtung01011980/Notes/wiki/Brute-force-networked-services)
 #### [4.4.3 Password hash attack](https://github.com/lethanhtung01011980/Notes/wiki/Password-hash-attack)
-#### [4.4.4 Other password crack](https://github.com/lethanhtung01011980/Notes/wiki/Other-password-crack)
+#### [4.4.4 Mimikart crack Win hash](https://github.com/lethanhtung01011980/Notes/wiki/mimikatz-crack-Win-hash)
+#### [4.4.5 Other password crack](https://github.com/lethanhtung01011980/Notes/wiki/Other-password-crack)
 
 ### 4.5 Buffer Overflow
 #### [4.5.1 BO Attack Steps](https://github.com/lethanhtung01011980/Notes/wiki/BO-Attacks)
