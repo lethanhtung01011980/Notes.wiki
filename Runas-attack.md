@@ -9,4 +9,4 @@
 * List saved creds in saved vaults: `vaultcmd /listcreds:"Windows Vault"` => Check if having Administrator in saved creds
 
 Runas
-* Run as admin: `runas /user:administrator /savecred c:\Users\sercurity\shell.bat`
+* Run as admin: `runas /user:administrator /savecred c:\Users\security\shell.bat`
