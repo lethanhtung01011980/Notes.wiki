@@ -21,5 +21,11 @@ Get credentials
 * Encode to base64 to easy copy `C:\Users\security\AppData\Roaming\Microsoft\Credentials>certutil -encode 51AB168BE4BDB3A603DADE4F8CA81290 C:\temp\pipi`
 * Read base64 to easy copy: `C:\Users\security\AppData\Roaming\Microsoft\Credentials>type C:\temp\pipi`
 
+Use mimikatz
+* Unzip the binary at https://github.com/lethanhtung01011980/Notes/blob/master/mimikatz_trunk.zip
+* Click on x64/mimikatz.exe
+![image](https://user-images.githubusercontent.com/55306768/79829153-8ff53400-83cc-11ea-8aa7-18e772beb045.png)
+
+
 
 
