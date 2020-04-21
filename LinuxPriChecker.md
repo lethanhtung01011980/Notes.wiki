@@ -1,8 +1,10 @@
 ## Goal
-* To PoE
+* To check for vulns and PoE
 
-## Ref
-* https://github.com/lethanhtung01011980/linuxprivchecker
+## LinEnum
+* https://github.com/rebootuser/LinEnum
 
-## Sample usage:
+## linuxprivchecker
+* https://github.com/sleventyeleven/linuxprivchecker
 * Run as normal user: linuxprivchecker.py
+
