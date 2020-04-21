@@ -13,3 +13,6 @@ FTP
 
 SMB
 * Scan for SMB: `nmap -v $ip --script smb-os-discovery.nse`
+
+Web
+* dirbuster: https://github.com/lethanhtung01011980/Notes/wiki/Web-Enumeration#dirbuster---gui
