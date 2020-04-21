@@ -39,5 +39,5 @@ If everything works as expected, mimikatz should place the decrypted masterkey i
 
 Now we can read the credentials file and extract the Administrator's password.
 * `dpapi::cred /in:D:\OSCP\HTB\101.Access\51AB168BE4BDB3A603DADE4F8CA81290`
-
+* Master password is at `CredentialBlob ` parameter
 
