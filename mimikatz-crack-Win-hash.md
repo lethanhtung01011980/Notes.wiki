@@ -2,6 +2,7 @@
 * Use mimikatz to crack Windows hash password
 * Ref: https://github.com/gentilkiwi/mimikatz
 * Download binary at: https://github.com/gentilkiwi/mimikatz/releases/tag/2.2.0-20200308-1
+* Tutorial: https://resources.infosecinstitute.com/mimikatz-walkthrough/#gref
 
 ## Sample usage
 * Ref: https://hipotermia.pw/htb/access
