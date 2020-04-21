@@ -28,7 +28,8 @@ Basics
 * Click on x64/mimikatz.exe
 ![image](https://user-images.githubusercontent.com/55306768/79829153-8ff53400-83cc-11ea-8aa7-18e772beb045.png)
 * Instructions can be in the form: `modulename::commandname arguments`
-
+* Modules: https://github.com/gentilkiwi/mimikatz/wiki#modules
+* Run  mimikatz in cmd: `C:\security\mimikatz\x64>mimikatz log version "crypto::certificates /systemstore:local_machine" exit`
 
 
 
