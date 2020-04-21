@@ -16,3 +16,5 @@ SMB
 
 Web
 * dirbuster: https://github.com/lethanhtung01011980/Notes/wiki/Web-Enumeration#dirbuster---gui
+* Linux extension to scan: php,sh,jsp,pl,py,txt
+* Windows extension to scan: asp,aspx,txt,jsp,bat
