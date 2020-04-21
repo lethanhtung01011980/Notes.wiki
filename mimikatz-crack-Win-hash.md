@@ -27,6 +27,7 @@ Basics
 * Unzip the binary at https://github.com/lethanhtung01011980/Notes/blob/master/mimikatz_trunk.zip
 * Click on x64/mimikatz.exe
 ![image](https://user-images.githubusercontent.com/55306768/79829153-8ff53400-83cc-11ea-8aa7-18e772beb045.png)
+* Instructions can be in the form: `modulename::commandname arguments`
 
 
 
