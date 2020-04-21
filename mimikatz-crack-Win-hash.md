@@ -1,6 +1,7 @@
 ## Goals
 * Use mimikatz to crack Windows hash password
 * Ref: https://github.com/gentilkiwi/mimikatz
+* Download binary at: https://github.com/gentilkiwi/mimikatz/releases/tag/2.2.0-20200308-1
 
 ## Sample usage
 * Ref: https://hipotermia.pw/htb/access
