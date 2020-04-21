@@ -3,6 +3,8 @@
 * Can use for **binary** file, too.
 
 ## Windows victim
+Encode file to a temp file
+* In Victim PC: `certutil -encode 0792c32e-48a5-4fe3-8b43-d93d64590580 C:\temp\caca`
 
 ## Linux victim
 Encode file using base64
