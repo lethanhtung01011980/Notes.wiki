@@ -9,6 +9,7 @@
 * `chmod 755 LinEnum.sh`
 * `./LinEnum.sh -s -k keyword -r report -e /tmp/ -t`
 * `less /tmp/report-*`
+* **`./LinEnum.sh -s -t`**
 
 ## linuxprivchecker
 * https://github.com/sleventyeleven/linuxprivchecker
