@@ -6,6 +6,7 @@
 * Tutorial: https://resources.infosecinstitute.com/mimikatz-walkthrough/#gref
 
 ## Sample usage
+* Mimikartz Quick Usage: https://github.com/gentilkiwi/mimikatz#quick-usage
 * Ref: https://hipotermia.pw/htb/access
 
 Get master key
