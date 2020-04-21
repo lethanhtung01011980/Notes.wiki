@@ -1,5 +1,6 @@
 ## Goals
 * Use mimikatz to crack Windows hash password
+* **Man tutorial: https://github.com/gentilkiwi/mimikatz/wiki/howto-~-credential-manager-saved-credentials**
 * Ref: https://github.com/gentilkiwi/mimikatz
 * Wiki: https://github.com/gentilkiwi/mimikatz/wiki
 * Download binary at: https://github.com/gentilkiwi/mimikatz/releases/tag/2.2.0-20200308-1
