@@ -31,5 +31,8 @@ Basics
 * Modules: https://github.com/gentilkiwi/mimikatz/wiki#modules
 * Run  mimikatz in cmd: `C:\security\mimikatz\x64>mimikatz log version "crypto::certificates /systemstore:local_machine" exit`
 
+Decrypt the masterkey indicating the known user's SID and password
+* `mimikatz # dpapi::masterkey /in:C:\Users\User\Documents\0792c32e-48a5-4fe3-8b43-d93d64590580 /sid:S-1-5-21-953262931-566350628-63446256-1001 /password:4Cc3ssC0ntr0ller`
+
 
 
