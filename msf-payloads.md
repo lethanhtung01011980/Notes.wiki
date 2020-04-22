@@ -3,6 +3,8 @@
 * Allowed in exam
 * **Web full shell**: https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload
 * To avoid AV: https://github.com/inquisb/shellcodeexec/blob/master/README.md
+
+We told msfencode that we took care of finding the shellcodes absolute address and we saved it in the register
 * BufferRegister: https://www.offensive-security.com/metasploit-unleashed/alphanumeric-shellcode/
 
 To avoid bad characters
