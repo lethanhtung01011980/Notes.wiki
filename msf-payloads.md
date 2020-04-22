@@ -3,6 +3,7 @@
 * Allowed in exam
 * **Web full shell**: https://github.com/lethanhtung01011980/Notes/wiki/Create-reverse-shell-payload
 * To avoid AV: https://github.com/inquisb/shellcodeexec/blob/master/README.md
+* BufferRegister: https://www.offensive-security.com/metasploit-unleashed/alphanumeric-shellcode/
 
 To avoid bad characters
 * `-b "\x00\x0a\x0d\x20"`
