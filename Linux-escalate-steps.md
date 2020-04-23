@@ -22,6 +22,10 @@ To use setuid to execute as a user
 * In victim PC, ./runAsOtherLinuxUser
 * **We can edit /etc/passwd to change the uid and gid for a user**
 
+![image](https://user-images.githubusercontent.com/55306768/80059306-e8a40880-8555-11ea-8099-05474f691911.png)
+
+![image](https://user-images.githubusercontent.com/55306768/80059319-ec378f80-8555-11ea-8e20-b50236b57577.png)
+
 Try to generate ssh key to login as a user
 * root is attacker user in Kali. frank is victim user in victim PC.
 * In attacker, ssh-keygen to generate private / public key with `id-frank` file name.
