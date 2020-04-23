@@ -42,6 +42,9 @@ To if can run sudo with "NOPASSWD" aka as **root**:
 If see "Vim: Warning: Output is not to a terminal"
 * Type `ZQ`
 
+keybase-redirector PoE
+* keybase-redirector PoE: https://hackerone.com/reports/426944
+
 Or run LinEnum
 * https://github.com/rebootuser/LinEnum
 * wget https://github.com/rebootuser/LinEnum/blob/master/LinEnum.sh
