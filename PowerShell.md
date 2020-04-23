@@ -9,6 +9,7 @@
 * Win2012: (64 bit) **`C:\Windows\SysNative\WindowsPowershell\v1.0\powershell.exe`**
 
 ## ExecutionPolicy
+* Allow to run remote signed: `set-ExecutionPolicy RemoteSigned`
 * **Bypass and run PS: `CMD > powershell -nologo -executionpolicy bypass -file test.ps1`**
 ![image](https://user-images.githubusercontent.com/55306768/74001086-d0800c80-499c-11ea-9211-83c21155d7bb.png)
 
