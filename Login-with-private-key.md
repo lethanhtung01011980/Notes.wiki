@@ -1,4 +1,13 @@
-Able to get public and/or private key via LFI
+## Goals
+* Able to get public and/or private key via LFI
+* To login using private key
+
+## Ref:
+* https://3mrgnc3.ninja/2017/04/d0not5top-ctf-walkthrough-by-digip/
+
+## If having private key, can login without password
+We login with the private key, no password needed:
+* **`ssh -i id_rsa.key root@victim_ip`** without password gustateamo
 
 ## Bruce force password using private key.
 * ssh2john id_rsa.key
@@ -9,9 +18,3 @@ Able to get public and/or private key via LFI
 * john --show hash
 => id_rsa.key:gustateamo
 
-## If having private key, can login without password
-We login with the private key, no password needed:
-* **`ssh -i id_rsa.key root@victim_ip`** without password gustateamo
-
-## Ref:
-* https://3mrgnc3.ninja/2017/04/d0not5top-ctf-walkthrough-by-digip/
