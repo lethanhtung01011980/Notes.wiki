@@ -4,6 +4,7 @@ Exploit and execute attacking command at a specific address
 * **EIP => JMP ESP => ESP containing payload**
 
 ## Sample SLMail exploit
+* Sample SLMail program and exploit: https://github.com/R4v3nG/Seattle-Lab-Mail-SLmail-5.5-POP3-PASS-Remote-Buffer-Overflow
 * URL: https://www.exploit-db.com/exploits/638. 
 * 0x783d6ddf is sample return address and sc is sample exploit code: `buffer = '\x41' * 4654 + struct.pack('<L', 0x783d6ddf) + '\x90'*32 + sc `
 * Reference 1: https://medium.com/@loopspell/10-easy-steps-to-exploit-basic-stack-based-buffer-overflow-3a0472a8a80e
