@@ -56,8 +56,8 @@ Exploit and execute attacking command at a specific address
 "\xf1\xf2\xf3\xf4\xf5\xf6\xf7\xf8\xf9\xfa\xfb\xfc\xfd\xfe\xff" )`
 
 ## 2. Locate EIP address
-* Create data with 5000-character UNIQUE string in ASCII: /usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000
-* Lookup the offset in HEX: /usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l 5000 -q 12345678 (Hex address)
+* Create data with 5000-character UNIQUE string in ASCII: **`/usr/share/metasploit-framework/tools/exploit/pattern_create.rb -l 5000~**
+* Lookup the offset in HEX: **`/usr/share/metasploit-framework/tools/exploit/pattern_offset.rb -l 5000 -q 12345678`** (Hex address)
 
 ![image](https://user-images.githubusercontent.com/55306768/67830335-d26c4100-fb0c-11e9-8eed-1716982f7307.png)
 
