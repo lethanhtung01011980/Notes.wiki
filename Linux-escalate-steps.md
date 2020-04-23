@@ -43,7 +43,7 @@ If see "Vim: Warning: Output is not to a terminal"
 * Type `ZQ`
 
 keybase-redirector PoE
-* keybase-redirector PoE: https://hackerone.com/reports/426944
+* keybase-redirector PoE: https://hackerone.com/reports/426944 and https://www.exploit-db.com/exploits/46044
 
 Or run LinEnum
 * https://github.com/rebootuser/LinEnum
