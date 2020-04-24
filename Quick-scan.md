@@ -8,7 +8,7 @@
 * Scan exploit for a port:  `nmap -v --script exploit -pXX ip`
 
 FTP
-* Scan for anonymous FPT: `nmap -v -p 21 --script=ftp-anon.nse ip`
+* Scan for anonymous FTP: `nmap -v -p 21 --script=ftp-anon.nse ip`
 * FTP with backdoor: ftp-proftpd-backdoor.nse, ftp-vsftpd-backdoor.nse and ftp-vuln-cve2010-4221.nse
 
 SMB
