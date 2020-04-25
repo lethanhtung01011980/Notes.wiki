@@ -46,5 +46,8 @@ Do wordlist password brute force on enumerated users using 50 threads ...
 Do wordlist password brute force on the 'admin' username only ...
 * `wpscan -u http://victim-ip --wordlist /usr/share/wordlists/rockyou.txt --username admin`
 
+## LFI scan
+* fimap?
+
 
 
