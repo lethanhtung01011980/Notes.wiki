@@ -1,7 +1,7 @@
 ## Goals
 * To attack PHPInfo
 
-## Ref
+## LFI + PHPINFO = SHELL
 * Ref: https://forum.hackthebox.eu/discussion/300/nineveh-write-up-by-alamot
 
 It's time for some simple maths:
