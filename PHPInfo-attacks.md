@@ -2,6 +2,7 @@
 * To attack PHPInfo
 
 ## LFI + PHPINFO = SHELL
+PHPINFO to upload and LFI to get back result.
 * Ref: https://forum.hackthebox.eu/discussion/300/nineveh-write-up-by-alamot
 
 It's time for some simple maths:
