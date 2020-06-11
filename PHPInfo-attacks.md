@@ -3,21 +3,17 @@
 
 ## Ref
 It's time for some simple maths:
-a) We have a LFI (http://nineveh.htb/department/manage.php?notes=)
-b) We have phpinfo() (http://nineveh.htb/info.php)
+* a) We have a LFI (http://nineveh.htb/department/manage.php?notes=)
+b)*  We have phpinfo() (http://nineveh.htb/info.php)
 
 LFI + phpinfo() = SHELL :D
-
-Read this: https://www.insomniasec.com/downloads/publications/LFI With PHPInfo Assistance.pdf
-
-So, we can get our shell using a script like that:
+* Read this: https://www.insomniasec.com/downloads/publications/LFI With PHPInfo Assistance.pdf
+* So, we can get our shell using a script like that:
 https://www.insomniasec.com/downloads/publications/phpinfolfi.py
-
-I have modified it a little to make it work for our case:
+* I have modified it a little to make it work for our case:
 https://github.com/Alamot/code-snippets/blob/master/hacking/lfiphpinfo.py
 
 Don't forget to change LHOST, LPORT inside the script and to setup your listener:
-
-$ nc -lvp 60001
-Usage : python2 ./lfiphpinfo.py 10.10.10.43 80 number_of_threads
-Because we deal with a racing condition, you may have to run this script a couple of times until it succeeds. But I have tested it and it definitely works. :D
+* $ nc -lvp 60001
+* Usage : python2 ./lfiphpinfo.py 10.10.10.43 80 number_of_threads
+* Because we deal with a racing condition, you may have to run this script a couple of times until it succeeds. But I have tested it and it definitely works. :D
