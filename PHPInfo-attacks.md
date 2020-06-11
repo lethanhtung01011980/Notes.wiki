@@ -13,7 +13,7 @@ LFI + phpinfo() = SHELL :D
 * So, we can get our shell using a script like that:
 https://www.insomniasec.com/downloads/publications/phpinfolfi.py
 * I have modified it a little to make it work for our case:
-https://github.com/Alamot/code-snippets/blob/master/hacking/lfiphpinfo.py
+https://github.com/Alamot/code-snippets/blob/master/hacking/HTB/Nineveh/lfiphpinfo.py
 
 Don't forget to change LHOST, LPORT inside the script and to setup your listener:
 * $ nc -lvp 60001
