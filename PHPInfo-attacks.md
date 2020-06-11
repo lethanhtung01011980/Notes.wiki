@@ -2,9 +2,11 @@
 * To attack PHPInfo
 
 ## Ref
+* Ref: https://forum.hackthebox.eu/discussion/300/nineveh-write-up-by-alamot
+
 It's time for some simple maths:
 * a) We have a LFI (http://nineveh.htb/department/manage.php?notes=)
-b)*  We have phpinfo() (http://nineveh.htb/info.php)
+* b) We have phpinfo() (http://nineveh.htb/info.php)
 
 LFI + phpinfo() = SHELL :D
 * Read this: https://www.insomniasec.com/downloads/publications/LFI With PHPInfo Assistance.pdf
