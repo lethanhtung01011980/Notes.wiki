@@ -17,6 +17,9 @@
 * `dirbuster`
 ![image](https://user-images.githubusercontent.com/55306768/71583137-c10cd880-2b3f-11ea-8182-65fc279c53b7.png)
 
+## dirsearch 
+* PHP + https: `dirsearch -u https://nineveh.htb -w /opt/DirBuster/directory-list-2.3-medium.txt -e php`
+
 ## nikto - HTTP security
 * To check the security of HTTP headers
 * `nikto -host http://victim-ip`
