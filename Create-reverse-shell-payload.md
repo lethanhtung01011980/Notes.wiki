@@ -14,6 +14,7 @@ Refs:
 
 **PHP special reverse shell**
 * https://github.com/pentestmonkey/php-reverse-shell/blob/master/php-reverse-shell.php
+* One liner code of the above at https://alamot.github.io/nineveh_writeup/#getting-shell
 * To change it and use LFI to remote execute it.
 
 Web:
