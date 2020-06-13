@@ -53,3 +53,6 @@ Reset the traffic counters
 View traffic
 * watch iptables -vn -L
 
+View images as string
+* strings nineveh.png
+
