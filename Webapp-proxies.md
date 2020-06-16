@@ -18,7 +18,7 @@
 ## Intercept HTTPS request
 Export Burp Cert
 * Turn on Burp and Intercept
-* Change proxy of Browser to HTTP Proxy and "Use this proxy server for all protocols
+* Change proxy of Browser to HTTP Proxy and "Use this proxy server for all protocols"
 ![image](https://user-images.githubusercontent.com/55306768/84763549-94b61d00-aff6-11ea-9e9f-5799d55e035a.png)
 * Go to http://burp/cert and download cacert.cer
 * Go to Certificate manager
