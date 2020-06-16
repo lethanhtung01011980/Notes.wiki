@@ -8,6 +8,9 @@
 * -v shell_code_variable
 * **Program payload and executable payload**: [here](https://github.com/lethanhtung01011980/Notes/wiki/msf-payloads)
 
+### Reverse shell one liner
+* http://pentestmonkey.net/cheat-sheet/shells/reverse-shell-cheat-sheet
+
 ### Web full shell
 Refs:
 * https://medium.com/@PenTest_duck/offensive-msfvenom-from-generating-shellcode-to-creating-trojans-4be10179bb86
