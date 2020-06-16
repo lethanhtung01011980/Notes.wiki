@@ -15,7 +15,7 @@
 * To change broswer to match Blurp 's proxy at port 8080
 ![image](https://user-images.githubusercontent.com/55306768/70845909-bd622c00-1e86-11ea-8dcb-2e5d0ec75395.png)
 
-## Intercept HTTPS
+## Intercept HTTPS request
 Export Burp Cert
 * Turn on Burp and Intercept
 * Change proxy of Browser to HTTP Proxy and "Use this proxy server for all protocols
