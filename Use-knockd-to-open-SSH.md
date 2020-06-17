@@ -3,4 +3,4 @@
 * Ref: https://alamot.github.io/nineveh_writeup/#getting-shell-using-phpliteadmin
 
 ## Steps
-* Check  vim /etc/knockd.conf 
+* Check sequence of ports: `less /etc/knockd.conf`
