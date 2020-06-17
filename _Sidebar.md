@@ -52,7 +52,7 @@
 
 ### 4.3 Linux Exploits
 #### [4.3.1 Login via private key](https://github.com/lethanhtung01011980/Notes/wiki/Login-with-private-key)
-#### [4.3.2 Knockd](https://github.com/lethanhtung01011980/Notes/wiki/Use-knockd-to-open-SSH)
+#### [4.3.2 Knockd to open SSH port](https://github.com/lethanhtung01011980/Notes/wiki/Use-knockd-to-open-SSH)
 
 ### 4.4 Password crack
 #### [4.4.1 Password file / hash](https://github.com/lethanhtung01011980/Notes/wiki/Password-file)
