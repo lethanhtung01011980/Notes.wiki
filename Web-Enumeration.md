@@ -5,6 +5,11 @@
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 * https://blog.bssi.fr/evaluation-des-performances-doutils-de-bruteforce-url/
 
+## Common places to check
+* /var/www/html
+* **/var/www/ssl**
+* XAMPP?
+
 ## wfuzz - Fast and Flexible with parameter
 * -z key,file.txt : `wfuzz -c -z file,users.txt -z file,pass.txt --sc 200 http://www.site.com/log.asp?user=FUZZ&pass=FUZ2Z`
 * Search for wordfile: `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 victim-ip/FUZZ`
