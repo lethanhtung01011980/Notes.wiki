@@ -4,6 +4,7 @@
 ## LFI + PHPINFO = SHELL
 PHPINFO (with upload function) to upload and LFI to get back result.
 * Ref: https://forum.hackthebox.eu/discussion/300/nineveh-write-up-by-alamot
+![image](https://user-images.githubusercontent.com/55306768/84974483-980fec80-b14d-11ea-8dab-ad77c79d57cb.png)
 
 It's time for some simple maths:
 * We have a LFI (http://nineveh.htb/department/manage.php?notes=)
