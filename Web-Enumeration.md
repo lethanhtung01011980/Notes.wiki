@@ -57,6 +57,7 @@ Check user
 Do wordlist password brute force on the 'admin' username only ...
 * `wpscan -u http://victim-ip --wordlist /usr/share/wordlists/rockyou.txt --username admin`
 * `wpscan --url http://apocalyst.htb -P /usr/share/wordlists/rockyou.txt --usernames falaraki`
+* **(Tested) Check usernames and scan for passwords `wpscan --url http://victim-ip -P /usr/share/wordlists/rockyou.tx`**
 
 Check for vulnerable plugins
 * https://tools.kali.org/web-applications/wpscan
