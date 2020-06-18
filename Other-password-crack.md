@@ -58,5 +58,6 @@ To install in Kali
 * strings image.png
 
 ## Steganography
+* apt-get install steghide 
 * steghide info htb2.jpg
 * steghide extract -sf htb2.jpg
