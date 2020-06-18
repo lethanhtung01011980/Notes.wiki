@@ -2,6 +2,7 @@
 * Search for hidden urls
 * Look for HTTP codes: 200,204,301,302,307,401,403
 * **Common directory list**: /usr/share/wordlists/dirb/common.txt and /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
+* **Generated directory list: cewl 10.10.10.46 > dirlist.txt**
 * https://en.wikipedia.org/wiki/List_of_HTTP_status_codes
 * https://blog.bssi.fr/evaluation-des-performances-doutils-de-bruteforce-url/
 
@@ -17,6 +18,7 @@
 * -t: number of threads => `wfuzz -c -z file,/usr/share/wordlists/dirb/common.txt --hc 404 -t 40 victim-ip/FUZZ`
 
 ## dirbuster - GUI
+* **Generated directory list: cewl 10.10.10.46 > dirlist.txt**
 * /usr/share/wordlists/dirbuster/directory-list-2.3-medium.txt
 * To check for FOLDERS first and files later
 * `dirbuster`
