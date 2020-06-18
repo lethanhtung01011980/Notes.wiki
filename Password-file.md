@@ -21,6 +21,7 @@ Special charater placeholders
 
 ## 2. Generate "guessed" / "mutated" password file
 Password profile: To get common words from website
+* **(Tested) Generate simple word file: `cewl 10.10.10.46 > list.txt`**
 * Min words 6:  `cewl xyz.com -m 6 -w pwd-profile.txt`
 
 Password mutation: To mix guessed words from password profile with random words
