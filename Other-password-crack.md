@@ -53,3 +53,10 @@ To install in Kali
 
 ## Online hash crack
 * https://hashkiller.co.uk/Cracker
+
+## Secret in images
+* strings image.png
+
+## Steganography
+* steghide info htb2.jpg
+* steghide extract -sf htb2.jpg
