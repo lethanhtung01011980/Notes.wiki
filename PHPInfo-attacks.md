@@ -12,9 +12,9 @@ It's time for some simple maths:
 
 LFI + phpinfo() = SHELL :D
 * Read this: https://www.insomniasec.com/downloads/publications/LFI With PHPInfo Assistance.pdf
-* So, we can get our shell using a script like that:
+* Original script:
 https://www.insomniasec.com/downloads/publications/phpinfolfi.py
-* I have modified it a little to make it work for our case:
+* Use Burp to modify the script to fit the case:
 https://github.com/Alamot/code-snippets/blob/master/hacking/HTB/Nineveh/lfiphpinfo.py
 
 Don't forget to change LHOST, LPORT inside the script and to setup your listener:
