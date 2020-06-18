@@ -55,7 +55,8 @@ Do wordlist password brute force on the 'admin' username only ...
 * `wpscan -u http://victim-ip --wordlist /usr/share/wordlists/rockyou.txt --username admin`
 
 Check for vulnerable plugins
-* `wpscan --url http://apocalyst.htb --enumerate p`
+* https://tools.kali.org/web-applications/wpscan
+* **`wpscan --url http://apocalyst.htb --enumerate p`**
 
 ## LFI scan
 * fimap?
