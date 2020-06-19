@@ -77,6 +77,7 @@
 #### [4.6.7 Automated SQL Injection Tools](https://github.com/lethanhtung01011980/Notes/wiki/Automated-Sql-Injection-Tools)
 #### [4.6.8 Client-side attacks](https://github.com/lethanhtung01011980/Notes/wiki/Client-side-attacks)
 #### [4.6.9 PHPInfo attacks](https://github.com/lethanhtung01011980/Notes/wiki/PHPInfo-attacks)
+#### [4.6.10 WordPress attacks](https://github.com/lethanhtung01011980/Notes/wiki/WordPress-attacks)
 
 ## 6. Escalate Privilege
 ### 6.1 Escalate in Windows
