@@ -20,6 +20,7 @@
 #### [1.3.5 SNMP Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/SNMP-Enumeration)
 #### [1.3.6 Web Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/Web-Enumeration)
 #### [1.3.7 NFS Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/NFS-Enumeration)
+#### [1.3.8 File Enumeration](https://github.com/lethanhtung01011980/Notes/wiki/File-Enumeration)
 
 ## 2. Pre-attack
 ### [2.1 Scan for Vuls](https://github.com/lethanhtung01011980/Notes/wiki/Scan-vulnerabilities)
