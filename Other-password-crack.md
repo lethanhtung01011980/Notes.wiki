@@ -61,3 +61,7 @@ To install in Kali
 * apt-get install steghide 
 * steghide info htb2.jpg
 * steghide extract -sf htb2.jpg
+
+## Base64 decode
+* S2VlcCBmb3JnZXR0aW5nIHBhc3N3b3JkIHNvIHRoaXMgd2lsbCBrZWVwIGl0IHNhZmUhDQpZMHVBSU50RzM3VGlOZ1RIIXNVemVyc1A0c3M=
+* https://www.base64decode.org/
